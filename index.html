@@ -234,6 +234,7 @@
       <div class="share-section">
         <div class="share-btns">
           <button class="share-btn share-save" id="saveCardBtn" data-i18n="share.saveCard">Save Story Card</button>
+          <button id="storyCardBtn" class="share-btn" data-story-tool="toxic-trait" type="button" style="min-height:44px;background:linear-gradient(135deg,#a855f7,#f43f5e);color:#fff;">Save 1080×1920 Story Card (PNG)</button>
           <button class="share-btn share-twitter" id="shareTwitterBtn" data-i18n="share.twitter">Share on X</button>
           <button class="share-btn share-copy" id="shareCopyBtn" data-i18n="share.copyUrl">Copy Link</button>
         </div>
@@ -341,6 +342,7 @@
 <script src="js/app.js"></script>
 <script src="/portal/js/cross-promo.js" defer></script>
   <script>if("serviceWorker"in navigator){navigator.serviceWorker.register("sw.js").catch(()=>{});}</script>
+    <script src="/portal/js/tool-story-card.js" defer></script>
     <script src="/portal/js/blog-monetization.js" defer></script>
 </body>
 </html>
