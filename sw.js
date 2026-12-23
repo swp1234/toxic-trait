@@ -1,4 +1,4 @@
-const CACHE_NAME = 'toxic-trait-v8-bridge225-storycard';
+const CACHE_NAME = 'toxic-trait-v9-love-theme';
 const ASSETS = [
   '/toxic-trait/',
   '/toxic-trait/index.html',

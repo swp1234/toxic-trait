@@ -890,3 +890,5 @@ footer a:hover { color: var(--primary); }
   .result-title { font-size: 20px; }
   .reaction-btn { width: 52px; height: 52px; font-size: 24px; }
 }
+
+[data-domain="love"] main > header { padding-top: 60px; }
