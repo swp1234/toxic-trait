@@ -84,8 +84,8 @@
   }
   </script>
 
-  <link rel="stylesheet" href="css/style.css">
-  <script src="js/i18n.js" defer></script>
+  <link rel="stylesheet" href="css/style.css?v=20261225">
+  <script src="js/i18n.js?v=20261225" defer></script>
     <!-- Schema.org - FAQPage -->
     <link rel="stylesheet" href="/portal/css/blog-monetization.css">
     <link rel="apple-touch-icon" href="https://dopabrain.com/portal/icon-512.png">
@@ -153,7 +153,7 @@
     <section id="quiz-screen" style="display:none;" aria-label="Tribunal">
       <div class="tox-meter-wrap">
         <div class="tox-meter-header">
-          <span class="tox-meter-label" data-i18n="meter.label">TOXICITY DETECTED</span>
+          <span class="tox-meter-label" data-i18n="meter.label">TRIAL PROGRESS</span>
           <span class="tox-meter-count" id="roundCount">1 / 12</span>
         </div>
         <div class="tox-meter-bar-bg">
@@ -174,38 +174,77 @@
         <p class="verdict-text" data-i18n="verdict.intro">The Tribunal has reached a verdict...</p>
       </div>
 
-      <div class="result-hero" id="resultHero">
-        <div class="verdict-stamp" data-i18n="verdict.guilty">GUILTY</div>
-        <div class="result-emoji" id="resultEmoji"></div>
-        <h2 class="result-title" id="resultTitle"></h2>
-        <p class="result-desc" id="resultDesc"></p>
-      </div>
-
-      <div class="toxicity-meter">
-        <h3 class="meter-label" data-i18n="result.toxicityLevel">TOXICITY LEVEL</h3>
-        <div class="meter-bar-bg">
-          <div class="meter-bar-fill" id="meterFill" style="width:0%"></div>
+      <div id="answerReading" data-answer-reading>
+        <div class="result-hero" id="resultHero">
+          <div class="verdict-stamp" id="resultStamp"></div>
+          <div class="result-emoji" id="resultEmoji" aria-hidden="true"></div>
+          <h2 class="result-title" id="resultTitle"></h2>
+          <p class="result-desc" id="resultDesc"></p>
         </div>
-        <div class="meter-value" id="meterValue">0%</div>
-      </div>
 
-      <div class="tox-breakdown" id="toxBreakdown">
-        <h3 class="tox-breakdown-title" data-i18n="result.breakdownTitle">TOXICITY BREAKDOWN</h3>
-        <div id="breakdownBars"></div>
-      </div>
+        <section class="reading-card count-card">
+          <div class="count-head">
+            <h3 class="reading-title" data-i18n="reading.count">Answers admitted as evidence</h3>
+            <strong class="count-value" id="countValue"></strong>
+          </div>
+          <div class="tox-dim-bar-bg count-track"><div class="tox-dim-bar" id="countFill"></div></div>
+          <p class="reading-note" data-i18n="reading.countNote">A plain count out of the 12 answers you chose. It is not a personality score.</p>
+        </section>
 
-      <div class="defense-brief" id="defenseBrief">
-        <div class="defense-title">
-          <span>&#x1F6E1;&#xFE0F;</span>
-          <span data-i18n="result.defenseTitle">DEFENSE BRIEF</span>
-        </div>
-        <p class="defense-text" id="defenseText"></p>
+        <section class="reading-card" id="pairSection" hidden>
+          <h3 class="reading-title" data-i18n="reading.pair">What showed up together</h3>
+          <p class="exhibit-label" id="pairLabel"></p>
+          <p class="pair-names" id="pairNames"></p>
+          <p class="reading-lead" id="pairText"></p>
+          <p class="reading-note" id="pairMode"></p>
+        </section>
+
+        <section class="reading-card" id="evidenceSection" hidden>
+          <h3 class="reading-title" data-i18n="reading.evidence">Your answers in evidence</h3>
+          <div id="evidenceList"></div>
+          <details class="reading-more" id="restEvidence" hidden>
+            <summary class="" data-i18n="reading.more">See the rest of the evidence</summary>
+            <div id="restEvidenceList"></div>
+          </details>
+        </section>
+
+        <section class="reading-card" id="oddSection" hidden>
+          <h3 class="reading-title" data-i18n="reading.odd">Evidence pointing elsewhere</h3>
+          <p class="reading-lead" id="oddNone"></p>
+          <div id="oddList"></div>
+        </section>
+
+        <section class="reading-card" id="whereSection" hidden>
+          <h3 class="reading-title" data-i18n="reading.where">Who was on the other end</h3>
+          <div id="whereRows"></div>
+          <p class="reading-lead" id="whereText"></p>
+        </section>
+
+        <section class="reading-card" id="cleanSection">
+          <h3 class="reading-title" data-i18n="reading.clean">In your favor</h3>
+          <p class="reading-lead" id="cleanNone" hidden></p>
+          <div id="cleanList"></div>
+          <details class="reading-more" id="restClean" hidden>
+            <summary class="" data-i18n="reading.moreClean">See more answers in your favor</summary>
+            <div id="restCleanList"></div>
+          </details>
+        </section>
+
+        <section class="reading-card order-card">
+          <h3 class="reading-title" data-i18n="reading.order">The Tribunal recommends</h3>
+          <p class="reading-lead" id="orderText"></p>
+        </section>
+
+        <details class="reading-card reading-more habit-card" id="habitSection" hidden>
+          <summary class="" data-i18n="reading.dims">Count by habit</summary>
+          <div id="habitRows"></div>
+          <p class="reading-note" data-i18n="reading.dimsNote">How many of the admitted answers showed each habit. One answer can count toward two.</p>
+        </details>
       </div>
 
       <div class="share-section">
         <div class="share-btns">
           <button class="share-btn share-save" id="saveCardBtn" data-i18n="share.saveCard">Save Story Card</button>
-          <button id="storyCardBtn" class="share-btn" data-story-tool="toxic-trait" type="button" style="min-height:44px;background:linear-gradient(135deg,#a855f7,#f43f5e);color:#fff;">Save 1080×1920 Story Card (PNG)</button>
           <button class="share-btn share-twitter" id="shareTwitterBtn" data-i18n="share.twitter">Share on X</button>
           <button class="share-btn share-copy" id="shareCopyBtn" data-i18n="share.copyUrl">Copy Link</button>
         </div>
@@ -309,10 +348,10 @@
   <a href="/portal/" data-i18n="nav.back">DopaBrain Home</a>
 </footer>
 
-<script src="js/app.js"></script>
+<script src="js/verdict.js?v=20261225"></script>
+<script src="js/app.js?v=20261225"></script>
 <script src="/portal/js/cross-promo.js" defer></script>
   <script>if("serviceWorker"in navigator){navigator.serviceWorker.register("sw.js").catch(()=>{});}</script>
-    <script src="/portal/js/tool-story-card.js" defer></script>
     <script src="/portal/js/blog-monetization.js" defer></script>
     <script src="/portal/js/viral-challenge-bar.js" defer></script>
 </body>

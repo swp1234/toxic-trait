@@ -1,8 +1,9 @@
-const CACHE_NAME = 'toxic-trait-v13-love-theme';
+const CACHE_NAME = 'toxic-trait-v14-answer-reading';
 const ASSETS = [
   '/toxic-trait/',
   '/toxic-trait/index.html',
   '/toxic-trait/css/style.css',
+  '/toxic-trait/js/verdict.js',
   '/toxic-trait/js/app.js',
   '/toxic-trait/js/i18n.js',
   '/toxic-trait/js/locales/ko.json',
@@ -56,6 +57,6 @@ self.addEventListener('fetch', (event) => {
         }
         return response;
       })
-      .catch(() => caches.match(event.request))
+      .catch(() => caches.match(event.request, { ignoreSearch: true }))
   );
 });

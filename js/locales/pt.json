@@ -20,7 +20,7 @@
     "btn": "Iniciar Tribunal"
   },
   "meter": {
-    "label": "TOXICIDADE DETECTADA",
+    "label": "ANDAMENTO DO JULGAMENTO",
     "count": "{current} / {total}"
   },
   "phase": {
@@ -32,7 +32,7 @@
     "today": "Hoje"
   },
   "stamp": {
-    "toxic": "TOXICIDADE DETECTADA",
+    "toxic": "PROVA",
     "clean": "LIMPO"
   },
   "scenarios": {
@@ -172,53 +172,57 @@
   "archetypes": {
     "puppeteer": {
       "title": "O/A Titereiro/a",
-      "desc": "Você puxa fios invisíveis em cada conversa. Culpa, manipulação sutil, vulnerabilidade estratégica — domina tudo.",
-      "defense": "Sua inteligência emocional é extraordinária. Use esse poder para conectar, não controlar."
+      "desc": "Entre as provas, aparecem mais respostas que mexem com o sentimento do outro ou passam a culpa adiante, em vez de dizer o que você quer. O Tribunal achou digitais nos fios."
     },
     "ghost": {
       "title": "O/A Fantasma",
-      "desc": "Quando as coisas ficam desconfortáveis, você desaparece como se nunca tivesse existido.",
-      "defense": "Você é mestre em proteger sua paz. Só não esqueça quem você deixa pra trás."
+      "desc": "Entre as provas, aparece mais o silêncio ou a saída quando algo incomoda, com a irritação escapando pelas beiradas. No local só restou um “visualizado”."
     },
     "victim": {
       "title": "A Vítima",
-      "desc": "Tudo acontece COM você, nunca por sua causa. O mundo conspira contra você e você tem provas.",
-      "defense": "Sua sensibilidade à injustiça é um superpoder. Canalize em defesa ao invés de autopiedade."
+      "desc": "Entre as provas, a sensação de injustiça chega primeiro e procura o motivo do outro lado. Você se sentou no banco dos réus e assinou como parte autora."
     },
     "prosecutor": {
       "title": "O/A Promotor/a",
-      "desc": "Você lembra de cada desfeita, cada promessa quebrada, cada mensagem sem resposta.",
-      "defense": "Sua atenção aos detalhes e senso de responsabilidade são forças genuinas."
+      "desc": "Entre as provas, aparecem mais alfinetadas e interrogatórios no lugar de um simples “isso me magoou”. O julgamento parou um instante: a cadeira da promotoria estava ocupada por você."
     },
     "spy": {
       "title": "O/A Espião/ã",
-      "desc": "Você checou seguidores, seguindo, fotos marcadas e stories dos amigos. Você chama de 'interesse.' Nós chamamos de vigilância.",
-      "defense": "Suas habilidades de pesquisa são incomparáveis. Redirecione para curiosidade."
+      "desc": "Entre as provas, aparece mais o hábito de conferir a vida dos outros e se medir por ela. A lista de provas praticamente já veio pronta de você."
     },
     "saboteur": {
       "title": "O/A Sabotador/a",
-      "desc": "Quando as coisas vão bem, você encontra como estragar. Profecia autorrealizável é sua arte.",
-      "defense": "Sua autoconsciência é rara e valiosa. Aprenda a confiar nas coisas boas."
+      "desc": "Entre as provas, aparece mais explodir ou escapar quando a tensão sobe. Você perguntou pela saída de emergência antes de ouvir o veredicto."
     },
     "mirror": {
       "title": "O/A Espelho",
-      "desc": "O que quer que te acusem, você reflete de volta. 'Você tá na defensiva!' 'Não, VOCÊ tá!' — você, sempre.",
-      "defense": "Sua capacidade de ver outras perspectivas é poderosa. Use com compaixão."
+      "desc": "Entre as provas, aparece mais devolver o incômodo e a suspeita do jeito que vieram. Consta nos autos que você respondeu à pergunta do juiz com outra pergunta."
     },
     "thermometer": {
       "title": "O/A Termômetro",
-      "desc": "Suas emoções controlam o ambiente. Uma mensagem te leva de alegria a furia a crise em 30 segundos.",
-      "defense": "Sua profundidade emocional é extraordinária. Essa paixão te faz incrivelmente autêntico/a."
+      "desc": "Entre as provas, aparecem mais sentimentos que esquentam rápido ou viram comparação. A temperatura da sala mudou três vezes durante a sessão."
+    },
+    "acquitted": {
+      "title": "Caso arquivado",
+      "desc": "Nenhuma das suas 12 respostas virou prova. Você perguntou, deu parabéns e deixou as coisas passarem, até a promotoria fechar a pasta em silêncio."
+    },
+    "insufficient": {
+      "title": "Provas insuficientes",
+      "desc": "Só uma ou duas respostas viraram prova. É pouco para dar nome a um tipo, então o Tribunal devolve essas respostas e sai para o almoço."
+    },
+    "hung": {
+      "title": "Júri dividido",
+      "desc": "Mais de um veredicto ficou com a maior pontuação. Em vez de escolher o primeiro da lista, o Tribunal anotou um empate."
     }
   },
   "verdict": {
     "intro": "O Tribunal chegou a um veredicto...",
-    "guilty": "CULPADO"
+    "guilty": "CULPADO",
+    "acquitted": "ABSOLVIÇÃO",
+    "insufficient": "PRESUNÇÃO DE INOCÊNCIA",
+    "hung": "EMPATE"
   },
   "result": {
-    "toxicityLevel": "NÍVEL DE TOXICIDADE",
-    "breakdownTitle": "ANÁLISE DE TOXICIDADE",
-    "defenseTitle": "RESUMO DA DEFESA",
     "retake": "Novo Julgamento",
     "moreTests": "Explorar mais testes"
   },
@@ -227,7 +231,10 @@
     "copied": "Copiado!",
     "twitter": "Compartilhar no X",
     "copyUrl": "Copiar link",
-    "saveCard": "Salvar Card Story"
+    "saveCard": "Salvar Card Story",
+    "acquitted": "O Tribunal de Traço Tóxico arquivou o meu caso 🕊️ Qual é o seu veredicto?",
+    "insufficient": "O Tribunal não juntou provas suficientes contra mim 🗂️ Qual é o seu veredicto?",
+    "hung": "Meu júri não chegou a um acordo: empate ⚖️ Qual é o seu veredicto?"
   },
   "nav": {
     "back": "DopaBrain Início"
@@ -289,6 +296,253 @@
       "title": "Apegados (Attached)",
       "author": "Amir Levine & Rachel Heller",
       "why": "Explica por que comportamentos de protesto e distanciamento surgem nas mensagens."
+    }
+  },
+  "reading": {
+    "count": "Respostas que viraram prova",
+    "countNote": "É só a contagem entre as 12 respostas que você escolheu, não uma nota de personalidade.",
+    "pair": "O que apareceu junto",
+    "clear": "Este veredicto ficou bem à frente do seguinte.",
+    "close": "O veredicto seguinte vinha colado. Uma ou duas respostas diferentes e o nome poderia ser outro.",
+    "tie": "Os dois veredictos têm a mesma pontuação e o mesmo número de respostas por trás.",
+    "many": "Três ou mais veredictos têm a mesma pontuação. Em vez de repetir um hábito, você mostrou o incômodo de um jeito diferente a cada vez.",
+    "second": "Segundo veredicto mais próximo",
+    "tied": "Veredictos com a mesma pontuação",
+    "secondMany": "Vários veredictos empataram em segundo lugar, então nenhum foi escolhido.",
+    "evidence": "Suas respostas que viraram prova",
+    "mine": "Sua resposta",
+    "reads": "Como isso pode soar",
+    "instead": "O que dá para tentar no lugar",
+    "odd": "Uma prova que aponta para outro lado",
+    "oddNone": "Todas as respostas que viraram prova têm ligação com este veredicto. As situações mudaram, mas o jeito de mostrar o incômodo foi parecido.",
+    "where": "Quem estava do outro lado",
+    "love": "Par, crush, ex",
+    "friends": "Amizades",
+    "others": "Trabalho, conhecidos",
+    "whereLove": "As conversas de amor renderam mais provas do que as de amizade. Nestas respostas, suas palavras ficaram mais afiadas com quem você queria ter certeza do que sente.",
+    "whereFriends": "As conversas de amizade renderam mais provas do que as de amor. Nestas respostas, a mágoa saiu com menos filtro onde existe mais intimidade.",
+    "whereEven": "Amor e amizade renderam quase o mesmo número de provas. Nestas respostas, a situação pesou mais do que a pessoa.",
+    "clean": "A seu favor",
+    "cleanNone": "Não houve nenhuma resposta para anotar a seu favor. Se você escolheu as mais duras de propósito, merece prêmio de atuação. Se não foi isso, pegue emprestada só uma das alternativas acima.",
+    "order": "O Tribunal recomenda",
+    "more": "Ver o resto das provas",
+    "moreClean": "Ver mais respostas a seu favor",
+    "dims": "Contagem por hábito",
+    "dimsNote": "Quantas das respostas que viraram prova mostraram cada hábito. Uma resposta pode contar em dois."
+  },
+  "pairs": {
+    "puppeteer_ghost": "Quando algo decepciona, você joga um pouco de culpa e, se não funciona, se cala. A outra pessoa precisa adivinhar duas vezes.",
+    "puppeteer_victim": "Você mostra a mágoa e espera o outro agir. A mágoa é real, mas sem um pedido junto pode soar como pressão.",
+    "puppeteer_prosecutor": "Você mexe as coisas por trás e deixa uma alfinetada na frente. Fica difícil saber se é raiva ou brincadeira.",
+    "puppeteer_spy": "Primeiro você observa, depois usa de leve o que descobriu. Uma pergunta direta talvez resolvesse antes.",
+    "puppeteer_saboteur": "Você tenta puxar o clima para o seu lado e, se ele não vem, explode ou escapa. De fora, parece uma mudança repentina.",
+    "puppeteer_mirror": "Você devolve a pergunta incômoda e segura o rumo da conversa. Dá para ganhar a discussão e deixar a primeira pergunta sem resposta.",
+    "puppeteer_thermometer": "As frases que empurram o outro saem quando seus sentimentos já estão no alto. Na pressa, você testou em vez de pedir.",
+    "ghost_victim": "Você sai da conversa ainda com a sensação de injustiça. Enquanto espera que entendam, tudo fica parado.",
+    "ghost_prosecutor": "Você evita o choque direto, mas deixa rastro com silêncio e indiretas. Dá para ver que algo incomodou, não dá para ver o quê.",
+    "ghost_spy": "Você fala menos e olha mais. Havia muita coisa que queria saber, e não perguntou para quem podia responder.",
+    "ghost_saboteur": "Quando chega uma conversa difícil, você fecha a porta. Só muda se é devagar ou com um estrondo.",
+    "ghost_mirror": "Você devolve a crítica e depois vai embora. A outra pessoa fica sem resposta e com o dobro de perguntas.",
+    "ghost_thermometer": "Você esquenta e de repente silencia. É difícil saber qual dos dois era para valer.",
+    "victim_prosecutor": "Você usa mágoas antigas para cobrar o outro. Mesmo com os fatos certos, ele prepara uma defesa antes de um pedido de desculpas.",
+    "victim_spy": "Nas novidades dos outros, você nota primeiro o lugar onde não está. Quanto mais confere, maior fica a lista de mágoas.",
+    "victim_saboteur": "Quando se magoa, você logo duvida da relação inteira. Um momento solto pode crescer até parecer o último.",
+    "victim_mirror": "Uma pergunta sobre você soa injusta, e você a devolve. Assim é fácil cair numa conversa em que os dois lados são a vítima.",
+    "victim_thermometer": "A mágoa sai toda de uma vez e no volume máximo. As pessoas ouvem o quanto dói antes de saber do que você precisa.",
+    "prosecutor_spy": "Você lembra, confere e traz de volta mais tarde. O dossiê está completo, só não diz o que você gostaria que acontecesse.",
+    "prosecutor_saboteur": "Você se segura nas alfinetadas até explodir ou ir embora. No meio faltou uma linha: “não gostei disso”.",
+    "prosecutor_mirror": "Você aponta primeiro o erro do outro e deixa o seu lado para depois. Mesmo com razão, a conversa vira uma disputa de quem errou mais.",
+    "prosecutor_thermometer": "Você reage na hora e ainda guarda por muito tempo. Uma queixa pequena pode soar como o arquivo inteiro.",
+    "spy_saboteur": "Você confere para se acalmar, fica com mais inquietação e aí explode ou foge. Tanto olhar não trouxe muita paz.",
+    "spy_mirror": "Você lê a própria inquietação como se o outro escondesse algo e procura pistas. Até uma pergunta sincera pode soar como interrogatório.",
+    "spy_thermometer": "Você vê, compara e esquenta na hora. A novidade de outra pessoa decidiu o seu humor.",
+    "saboteur_mirror": "Você deixa o problema do lado do outro e se afasta. Depois disso, não sobra ninguém para olhar com você o que aconteceu.",
+    "saboteur_thermometer": "Preocupação grande, reação grande. Você respondeu a um final que ainda não tinha acontecido, e isso pode assustar.",
+    "mirror_thermometer": "Você descreve o próprio calor como atitude do outro. “Qual é o seu problema?” saiu antes de “estou com medo agora”."
+  },
+  "orders": {
+    "manipulation": "Se hoje você quer algo de alguém, pule a indireta e escreva: “Eu gostaria que você fizesse isso”.",
+    "passive_aggression": "Escolha uma coisa que você disse com rodeios e reescreva como “isso me magoou”. Não precisa enviar.",
+    "deflection": "Na próxima vez que perguntarem algo, responda com uma frase antes de perguntar de volta.",
+    "avoidance": "Se alguém espera sua resposta, mande pelo menos um horário: “Agora não dá, respondo à noite”.",
+    "jealousy": "Quando a novidade de alguém der inveja, escreva para si “eu também quero isso” e só depois escolha a reação.",
+    "volatility": "Escreva a resposta quente primeiro nas notas. Leia de novo em dez minutos antes de enviar.",
+    "projection": "Quando a frase começar com “por que você sempre”, tente escrevê-la de novo começando com “eu”.",
+    "surveillance": "Antes de conferir mais uma vez ou tirar outro print, faça uma única pergunta direta a essa pessoa.",
+    "acquitted": "Nada a recomendar. Pense em qual destas respostas seria difícil de enviar na vida real. É ali que vale a pena treinar."
+  },
+  "evidence": {
+    "msg1": {
+      "0": {
+        "read": "Você aceitou o pedido de desculpas do jeito que veio e já pensou em outro dia. A amizade não fica devendo nada."
+      },
+      "1": {
+        "read": "“De novo” junto de “eu sempre” soa mais como placar do que como decepção.",
+        "alt": "Poxa, eu estava contando com isso. Você escolhe a próxima data!"
+      },
+      "2": {
+        "read": "Três pontinhos deixam o resto para a imaginação. A pessoa pode passar a noite tentando adivinhar o tamanho da sua raiva.",
+        "alt": "Fiquei um pouco triste, mas tudo bem. A gente se fala amanhã?"
+      }
+    },
+    "msg2": {
+      "0": {
+        "read": "Você mostrou que não havia nada a esconder, em vez de só dizer. A pergunta não teve espaço para virar suspeita."
+      },
+      "1": {
+        "read": "Você protege sua privacidade, mas barrar a pergunta pode dar a impressão de segredo.",
+        "alt": "Um amigo me mandou uma coisa engraçada. Só que ouvir essa pergunta toda vez pesa um pouco para mim."
+      },
+      "2": {
+        "read": "Em vez de responder, você devolveu a pergunta. A primeira continua aberta, e agora os dois sentem a desconfiança.",
+        "alt": "Era um amigo. Isso te incomodou? Também fiquei com curiosidade sobre ontem."
+      }
+    },
+    "msg3": {
+      "0": {
+        "read": "Você disse à própria pessoa que a ideia era sua. É desconfortável, mas dá a ela a chance de corrigir."
+      },
+      "1": {
+        "read": "Parabéns na frente, print por trás. O grupo pode ficar do seu lado, e a pessoa nunca descobre que há um problema.",
+        "alt": "Parabéns! Mas essa ideia partiu de mim, então eu gostaria que meu nome aparecesse também."
+      },
+      "2": {
+        "read": "Entre a frase educada e o sorriso aparece um espinho. O sarcasmo pode chegar antes do que você quer.",
+        "alt": "A gente criou esse conceito em conjunto. Temos dez minutos hoje para dividir os papéis?"
+      }
+    },
+    "msg4": {
+      "0": {
+        "read": "Sem responder, você deixou encerrado o que já tinha acabado. Aqui o silêncio foi uma resposta clara."
+      },
+      "1": {
+        "read": "Pode ser saudade, pode ser um teste. Com o sentido escondido atrás da risada, a pessoa pode ouvir “vamos recomeçar”.",
+        "alt": "Valeu pela mensagem. Mas não quero voltar."
+      },
+      "2": {
+        "read": "Você quis primeiro a reação dos amigos. Uma mensagem que exigiu coragem pode virar espetáculo.",
+        "alt": "Agora não consigo responder. Te falo quando entender o que sinto."
+      }
+    },
+    "msg5": {
+      "0": {
+        "read": "Você também se inscreveu e mesmo assim deu parabéns primeiro. Se houve inveja, ela não cobriu o momento."
+      },
+      "1": {
+        "read": "Você cobriu a decepção com “nem queria tanto”. A pessoa pode ficar na dúvida se pode comemorar.",
+        "alt": "Parabéns! Na real eu também queria, então dá uma invejinha. Mas estou muito feliz por você."
+      },
+      "2": {
+        "read": "Você falou como informação, mas num momento feliz soa como baixar o valor da conquista.",
+        "alt": "Parabéns! Quero ouvir tudo. Quando você pode?"
+      }
+    },
+    "msg6": {
+      "0": {
+        "read": "Você não inventou um motivo para o silêncio e voltou para o seu dia. A espera não tomou conta da tarde."
+      },
+      "1": {
+        "read": "Mesmo que fosse preocupação, três perguntas seguidas podem soar como pressa.",
+        "alt": "Você deve estar num dia cheio. Responde quando for melhor."
+      },
+      "2": {
+        "read": "Você colocou os stories ao lado da mensagem sem resposta e montou um caso. “Queria falar com você” pode chegar como controle de ponto.",
+        "alt": "Eu estava esperando sua mensagem. Tem um tempo para conversar esta semana?"
+      }
+    },
+    "msg7": {
+      "0": {
+        "read": "Você disse que viu e que quer ir junto. Eles sabem exatamente o que podem fazer."
+      },
+      "1": {
+        "read": "Você pagou a exclusão com outro grupo. Quando vira disputa de quem fica de fora, não sobra lugar para dizer que doeu.",
+        "alt": "Vi as fotos. Doeu um pouco não saber. Me chamam na próxima?"
+      },
+      "2": {
+        "read": "A mágoa chega, mas com “ninguém” e “sempre” os amigos correm para consolar e o motivo fica sem ser dito.",
+        "alt": "Eu me senti de fora quando vi que vocês saíram sem mim. Aconteceu alguma coisa?"
+      }
+    },
+    "msg8": {
+      "0": {
+        "read": "Você não adivinhou, pediu para ouvir. Diante de uma frase pesada, colocou primeiro o que a pessoa tinha a dizer."
+      },
+      "1": {
+        "read": "Você correu para o fim de uma história que ainda não ouviu. Agora a pessoa precisa te acalmar antes de falar.",
+        "alt": "Isso me dá um frio na barriga. Pode me dizer antes sobre o que é?"
+      },
+      "2": {
+        "read": "Três dias de silêncio falam mais alto do que “to ocupado”. A pessoa pode entender como um não.",
+        "alt": "Agora não estou em condições de conversar. Te ligo amanhã à noite."
+      }
+    },
+    "social1": {
+      "0": {
+        "read": "Você viu as férias do ex só como uma boa notícia, sem comparar com o passado de vocês."
+      },
+      "1": {
+        "read": "“A vida que mereço” talvez tenha soado como indireta. Uma reação de raiva só conta que isso ainda mexe com você.",
+        "alt": "Não reagir e silenciar essa conta por um mês"
+      },
+      "2": {
+        "read": "Os amigos em comum vão ver essa careta antes do ex. Ela avisa que você tem algo a dizer, sem dizer o quê.",
+        "alt": "Contar para uma pessoa próxima: “aquela postagem mexeu um pouco comigo”"
+      },
+      "3": {
+        "read": "Parece deixar para lá, com um pouco de distância e um pouco de deboche.",
+        "alt": "Passar reto e planejar hoje uma coisa para você"
+      }
+    },
+    "social2": {
+      "0": {
+        "read": "A postagem tinha um pouco de exibição, e você escolheu a parte que merece parabéns. O ritmo dos outros não é o seu boletim."
+      },
+      "1": {
+        "read": "Talvez o “outra” tenha incomodado mais do que a promoção. Para quem postou, é uma raiva sem motivo.",
+        "alt": "Anotar o que dá inveja: a promoção, o carro ou o reconhecimento"
+      },
+      "2": {
+        "read": "Você marcou a falsa modéstia. Mesmo com razão, embaixo de uma boa notícia isso pode parecer inveja.",
+        "alt": "Deixar uma linha de parabéns ou passar em silêncio"
+      },
+      "3": {
+        "read": "Pode parecer um “grande coisa”. Como é um emoji de piada, fica difícil responder a essa alfinetada.",
+        "alt": "Escrever: “Parabéns, aproveita o passeio”"
+      }
+    },
+    "social3": {
+      "0": {
+        "read": "Você deu um coração para uma postagem que mira em alguém sem nome. Pode ser apoio, mas pode contar como voto a favor da briga.",
+        "alt": "Perguntar no privado: “Aconteceu alguma coisa?”"
+      },
+      "1": {
+        "read": "Você achou que era com você e respondeu com raiva. Mesmo que fosse, em público parece uma confissão.",
+        "alt": "Mandar: “Se for comigo, me fala diretamente”"
+      },
+      "2": {
+        "read": "Você não entrou numa acusação sem nome e deu um passo atrás. Também não foi investigar de quem se tratava."
+      },
+      "3": {
+        "read": "A graça de assistir veio primeiro. A pessoa pode sentir que um momento difícil recebeu uma risada.",
+        "alt": "Se bater curiosidade, ligar em vez de comentar"
+      }
+    },
+    "social4": {
+      "0": {
+        "read": "Você não estava na foto e ainda assim viu uma noite boa da sua amizade. Não procurou o motivo de não ter recebido convite."
+      },
+      "1": {
+        "read": "Talvez você tenha visto primeiro que a “gente favorita” não incluía você. A pessoa não vai entender a raiva numa postagem alegre.",
+        "alt": "Comentar: “Que delícia, me chama na próxima!”"
+      },
+      "2": {
+        "read": "Finge que não liga, mas mostra que você reparou. A pessoa pode entender como deboche.",
+        "alt": "Tomar a iniciativa de marcar um dia para se verem na semana que vem"
+      },
+      "3": {
+        "read": "Parece um “é, eu não estou aí” em forma de piada. A mágoa não chega, só o clima estranho.",
+        "alt": "Dizer a essa pessoa que está com saudade"
+      }
     }
   }
 }

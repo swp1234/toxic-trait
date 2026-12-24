@@ -20,7 +20,7 @@
     "btn": "Mahkemeyi Başlat"
   },
   "meter": {
-    "label": "TOKSİSİTE TESPİT EDİLDİ",
+    "label": "DURUŞMA İLERLİYOR",
     "count": "{current} / {total}"
   },
   "phase": {
@@ -32,7 +32,7 @@
     "today": "Bugün"
   },
   "stamp": {
-    "toxic": "TOKSİSİTE TESPİT EDİLDİ",
+    "toxic": "DELİL",
     "clean": "TEMİZ"
   },
   "scenarios": {
@@ -172,53 +172,57 @@
   "archetypes": {
     "puppeteer": {
       "title": "Kuklacı",
-      "desc": "Her konuşmada görünmez ipler çekiyorsun. Suçluluk, ince manipülasyon, stratejik kırılganlık — hepsinde ustasın.",
-      "defense": "Duygusal zekan olağanüstü. Bu gücü bağ kurmak için kullan, kontrol etmek için değil."
+      "desc": "Delillerde, ne istediğini söylemek yerine karşındakinin duygularını harekete geçiren ya da suçu ona bırakan cevaplar öne çıktı. İplerin ucunda parmak izi bulundu."
     },
     "ghost": {
       "title": "Hayalet",
-      "desc": "İşler rahatsız edici olduğunda, hiç var olmamış gibi kaybolursun.",
-      "defense": "Huzurunu koruma konusunda ustasın. Sadece geride bıraktığın insanları unutma."
+      "desc": "Delillerde, ortam gerilince susmak ya da çekip gitmek, kalan kırgınlığı da dolaylı göstermek öne çıktı. Olay yerinde yalnızca bir görüldü işareti kalmış."
     },
     "victim": {
       "title": "Kurban",
-      "desc": "Her şey SANA oluyor, senin yüzünden değil. Dünya sana karşı komplo kuruyor ve kanıtların var.",
-      "defense": "Adaletsizliğe karşı duyarlılığın bir süper güç. Bunu savunuculuğa yönlendir, kendine acımaya değil."
+      "desc": "Delillerde, önce haksızlığa uğramış hissetmek, sonra nedeni karşı tarafta aramak öne çıktı. Sanık sandalyesine oturup davacı diye imza atmışsın."
     },
     "prosecutor": {
       "title": "Savcı",
-      "desc": "Her hakareti, her kırılan sözü, her cevaplanmayan mesajı hatırlıyorsun.",
-      "defense": "Detaylara dikkatın ve sorumluluk bilincing gerçek güçler."
+      "desc": "Delillerde, “buna kırıldım” demek yerine iğneli sözler ve sorgu öne çıktı. Sanık savcının koltuğuna oturduğu için duruşmaya kısa bir ara verildi."
     },
     "spy": {
       "title": "Casus",
-      "desc": "Takipçilerini, takip ettiklerini, etiketlendiği fotoğrafları ve arkadaşların hikayelerini kontrol ettin. Sen buna 'ilgi' diyorsun. Biz buna gözetleme diyoruz.",
-      "defense": "Araştırma yeteneklerin eşsiz. Bu aşırı uyanıklığı merak yönüne çevir."
+      "desc": "Delillerde, başkalarının haberlerine bakıp kendini onlarla ölçmek öne çıktı. Delil listesini neredeyse sen hazırlamışsın."
     },
     "saboteur": {
       "title": "Sabotajcı",
-      "desc": "Her şey yolunda giderken, bozmanın bir yolunu bulursun. Kendi kendini gerçekleştiren kehanet senin sanatın.",
-      "defense": "Kusur farkındalığın nadir ve değerli. İyi şeylere güvenmeyi öğren."
+      "desc": "Delillerde, gerilim artınca patlamak ya da sıvışmak öne çıktı. Karar okunmadan acil çıkışın yerini sormuşsun."
     },
     "mirror": {
       "title": "Ayna",
-      "desc": "Sana ne suçlama yapılırsa, geri yansıtırsın. 'Savunmacısın!' 'Hayır, SEN savunmacısın!' — sen, her zaman.",
-      "defense": "Farklı bakış açıları görme yeteneğin güçlü. Bu anlayışı şefkatle kullan."
+      "desc": "Delillerde, rahatsızlığı ve şüpheyi olduğu gibi geri göndermek öne çıktı. Tutanağa göre hâkimin sorusuna da soruyla cevap vermişsin."
     },
     "thermometer": {
       "title": "Termometre",
-      "desc": "Duyguların odayı kontrol ediyor. Bir mesaj seni 30 saniyede neşeden öfkeye, krizden krize sürüklüyor.",
-      "defense": "Duygusal derinliğin olağanüstü. Bu tutku seni inanılmaz canlı ve otantik kılıyor."
+      "desc": "Delillerde, tek bir haberle hızla ısınan ya da kıyaslamaya dönen duygular öne çıktı. Duruşma boyunca salonun sıcaklığı üç kez değişti."
+    },
+    "acquitted": {
+      "title": "Dava düştü",
+      "desc": "12 cevabından hiçbiri delil sayılmadı. Sordun, kutladın, olduğu gibi bıraktın; savcı da sonunda dosyayı sessizce kapattı."
+    },
+    "insufficient": {
+      "title": "Delil yetersiz",
+      "desc": "Yalnızca bir iki cevap delil sayıldı. Bir tip adı koymak için bu az, o yüzden mahkeme cevaplarını geri veriyor ve öğle arasına çıkıyor."
+    },
+    "hung": {
+      "title": "Jüri anlaşamadı",
+      "desc": "En yüksek puanı birden fazla karar aldı. Mahkeme listede ilk sırada olanı seçmek yerine beraberlik yazdı."
     }
   },
   "verdict": {
     "intro": "Mahkeme kararını verdi...",
-    "guilty": "SUÇLU"
+    "guilty": "SUÇLU",
+    "acquitted": "SUÇSUZ",
+    "insufficient": "MASUMİYET KARİNESİ",
+    "hung": "BERABERE"
   },
   "result": {
-    "toxicityLevel": "TOKSİSİTE SEVİYESİ",
-    "breakdownTitle": "TOKSİSİTE DAĞILIMI",
-    "defenseTitle": "SAVUNMA ÖZETİ",
     "retake": "Yeni Dava",
     "moreTests": "Daha fazla test keşfet"
   },
@@ -227,7 +231,10 @@
     "copied": "Kopyalandı!",
     "twitter": "X'te Paylaş",
     "copyUrl": "Linki Kopyala",
-    "saveCard": "Hikaye Kartını Kaydet"
+    "saveCard": "Hikaye Kartını Kaydet",
+    "acquitted": "Toksik Özellik Mahkemesi beni suçsuz buldu 🕊️ Senin kararın ne?",
+    "insufficient": "Mahkeme hakkımda yeterli delil bulamadı 🗂️ Senin kararın ne?",
+    "hung": "Jürim anlaşamadı, sonuç berabere ⚖️ Senin kararın ne?"
   },
   "nav": {
     "back": "DopaBrain Ana Sayfa"
@@ -289,6 +296,253 @@
       "title": "Bağlanma (Attached)",
       "author": "Amir Levine & Rachel Heller",
       "why": "Mesajlaşma ve ilişkilerde aşırı tetikte olma veya kaçınma tepkilerini açıklar."
+    }
+  },
+  "reading": {
+    "count": "Delil sayılan cevaplar",
+    "countNote": "Bu, seçtiğin 12 cevap içinden yapılan düz bir sayım. Kişilik puanı değil.",
+    "pair": "Birlikte görünenler",
+    "clear": "Bu karar, bir sonrakinin belirgin biçimde önünde bitti.",
+    "close": "Bir sonraki karar hemen arkasındaydı. Bir iki cevap farklı olsa isim değişebilirdi.",
+    "tie": "İki kararın hem puanı hem de dayandığı cevap sayısı aynı.",
+    "many": "Üç ya da daha fazla karar aynı puanı aldı. Tek bir alışkanlığı tekrarlamak yerine rahatsızlığını her durumda başka bir yolla göstermişsin.",
+    "second": "İkinci en yakın karar",
+    "tied": "Aynı puanı alan kararlar",
+    "secondMany": "İkinci sırada birkaç karar eşitlendi, bu yüzden biri seçilmedi.",
+    "evidence": "Delil sayılan cevapların",
+    "mine": "Senin cevabın",
+    "reads": "Şöyle anlaşılabilir",
+    "instead": "Yerine şunu deneyebilirsin",
+    "odd": "Başka yönü gösteren delil",
+    "oddNone": "Delil sayılan bütün cevaplar bu kararla bağlantılı. Durumlar değişse de rahatsızlığını gösterme biçimin benzer kaldı.",
+    "where": "Karşında kim vardı",
+    "love": "Sevgili, hoşlandığın kişi, eski",
+    "friends": "Arkadaşlar",
+    "others": "İş, tanıdıklar",
+    "whereLove": "Arkadaşlara göre aşk konuşmalarından daha çok delil çıktı. Bu cevaplarda sözlerin, duygusundan emin olmak istediğin kişilere karşı keskinleşti.",
+    "whereFriends": "Aşk konuşmalarına göre arkadaşlardan daha çok delil çıktı. Bu cevaplarda kırgınlık, en rahat olduğun kişilerin yanında süzülmeden çıktı.",
+    "whereEven": "Aşk ve arkadaşlık tarafından çıkan delil sayısı birbirine yakın. Bu cevaplarda kişiden çok durum belirleyici oldu.",
+    "clean": "Lehine olanlar",
+    "cleanNone": "Lehine yazılacak bir cevap çıkmadı. En sert cevapları bilerek seçtiysen oyunculuk ödülü senin. Değilse yukarıdaki alternatiflerden yalnızca birini ödünç al.",
+    "order": "Mahkemenin önerisi",
+    "more": "Diğer delilleri gör",
+    "moreClean": "Lehine olan diğer cevapları gör",
+    "dims": "Alışkanlığa göre sayım",
+    "dimsNote": "Delil sayılan cevapların kaçında bu alışkanlığın göründüğünü saydık. Bir cevap iki alışkanlığa birden girebilir."
+  },
+  "pairs": {
+    "puppeteer_ghost": "Hayal kırıklığında önce karşındakine suçluluk hissettiriyor, işe yaramazsa susuyorsun. O da neyi yanlış yaptığını iki kez tahmin etmek zorunda kalıyor.",
+    "puppeteer_victim": "Kırıldığını gösterip karşındakinin adım atmasını bekliyorsun. Kırgınlık gerçek ama isteğini söylemeyince baskı gibi duyulabilir.",
+    "puppeteer_prosecutor": "Arkadan işleri yönlendirip önde iğneli bir söz bırakıyorsun. Kızgın mısın, şaka mı yapıyorsun, anlaşılmayabilir.",
+    "puppeteer_spy": "Önce bakıyor, sonra öğrendiğini belli etmeden kullanıyorsun. Doğrudan bir soru işi çok daha önce bitirebilirdi.",
+    "puppeteer_saboteur": "Havayı kendi yönüne çevirmeye çalışıyor, olmayınca patlıyor ya da çıkıp gidiyorsun. Dışarıdan ani bir değişim gibi görünüyor.",
+    "puppeteer_mirror": "Zor soruyu geri gönderip konuşmanın yönünü elinde tutuyorsun. Tartışmayı kazansan da ilk soru cevapsız kalıyor.",
+    "puppeteer_thermometer": "Karşındakini iten sözler, duyguların en yüksekken çıkıyor. Sıkışınca istemek yerine yoklamayı seçmişsin.",
+    "ghost_victim": "Konuşmadan çekilirken içten içe haksızlık hissediyorsun. Anlaşılmayı beklerken konu olduğu yerde duruyor.",
+    "ghost_prosecutor": "Açıkça kavga etmiyorsun ama suskunluk ve imayla iz bırakıyorsun. Bozulduğun belli oluyor, nedeni belli olmuyor.",
+    "ghost_spy": "Daha az konuşup daha çok bakıyorsun. Merak ettiğin çok şey vardı ama cevabı bilen kişiye sormadın.",
+    "ghost_saboteur": "Zor bir konuşma gelince kapıyı kapatıyorsun. Tek fark, yavaşça mı yoksa çarparak mı kapattığın.",
+    "ghost_mirror": "Eleştiriyi geri verip oradan ayrılıyorsun. Karşındakine cevap değil, iki kat soru kalıyor.",
+    "ghost_thermometer": "Bir anda parlıyor, sonra birden susuyorsun. Hangisinin gerçek olduğunu anlamak zor.",
+    "victim_prosecutor": "Eski kırgınlıkları dayanak yapıp hesap soruyorsun. Haklı olsan bile karşındaki özürden önce savunma hazırlıyor.",
+    "victim_spy": "Başkalarının haberlerinde önce kendi boş yerini görüyorsun. Baktıkça kırgınlık listesi uzuyor.",
+    "victim_saboteur": "Kırılınca hemen bütün ilişkiden şüpheye düşüyorsun. Tek bir an, son anmış gibi büyüyebilir.",
+    "victim_mirror": "Sana gelen soruyu haksızlık sayıp geri gönderiyorsun. Böylece iki tarafın da mağdur olduğu bir konuşma çıkabiliyor.",
+    "victim_thermometer": "Kırgınlık bir anda ve en yüksek sesle çıkıyor. Neye ihtiyacın olduğundan önce ne kadar acıdığı duyuluyor.",
+    "prosecutor_spy": "Hatırlıyor, kontrol ediyor, sonra ortaya çıkarıyorsun. Dosya eksiksiz ama ne olmasını istediğin yazmıyor.",
+    "prosecutor_saboteur": "İğneli sözlerle dayanıyor, bir noktada patlıyor ya da gidiyorsun. Arada eksik olan satır şu: “Bu hoşuma gitmedi.”",
+    "prosecutor_mirror": "Önce karşındakinin hatasını söyleyip kendi tarafını sonraya bırakıyorsun. Haklı olsan da konu kimin daha hatalı olduğuna kayıyor.",
+    "prosecutor_thermometer": "Hem anında tepki veriyor hem uzun süre unutmuyorsun. Küçük bir sitem, bütün arşiv gibi duyulabilir.",
+    "spy_saboteur": "Rahatlamak için bakıyor, daha çok huzursuz oluyor, sonra patlıyor ya da kaçıyorsun. Bunca bakmak pek huzur getirmemiş.",
+    "spy_mirror": "Kendi huzursuzluğunu karşındakinin bir şey sakladığı şeklinde okuyup ipucu arıyorsun. Gerçek bir soru bile sorgu gibi duyulabilir.",
+    "spy_thermometer": "Görüyor, kıyaslıyor, hemen ısınıyorsun. Başkasının tek bir haberi ruh hâlini belirlemiş.",
+    "saboteur_mirror": "Sorunu karşı tarafa bırakıp uzaklaşıyorsun. Sonrasında ne olduğuna birlikte bakacak kimse kalmıyor.",
+    "saboteur_thermometer": "Büyük endişe, büyük tepki. Henüz yaşanmamış bir sona cevap vermişsin, bu karşındakini şaşırtabilir.",
+    "mirror_thermometer": "Kendi ateşini karşındakinin tavrı gibi anlatıyorsun. “Senin neyin var” sözü, “Şu an gerginim” sözünden önce çıkmış."
+  },
+  "orders": {
+    "manipulation": "Bugün birinden bir isteğin varsa ima etme, doğrudan yaz: “Bunu yaparsan sevinirim.”",
+    "passive_aggression": "Dolaylı söylediğin bir cümleyi seç ve “Buna kırıldım” diye yeniden yaz. Göndermen gerekmiyor.",
+    "deflection": "Bir dahaki sefere sana bir şey sorulduğunda, soruyla karşılık vermeden önce tek cümleyle cevap ver.",
+    "avoidance": "Bekleyen bir cevabın varsa en azından zaman yaz: “Şu an zor, akşam dönerim.”",
+    "jealousy": "Birinin haberi seni kıskandırdığında önce kendine “Bunu ben de istiyorum” yaz, tepkini sonra seç.",
+    "volatility": "Öfkeli cevabı önce notlarına yaz. On dakika sonra yeniden oku, sonra gönder.",
+    "projection": "Aklına “Sen neden hep” diye başlayan bir cümle gelirse onu bir de “Ben” diye başlayarak yaz.",
+    "surveillance": "Bir kez daha bakmadan ya da ekran görüntüsü almadan önce o kişiye doğrudan tek bir soru sor.",
+    "acquitted": "Önerilecek bir şey yok. Bunun yerine, bu cevaplardan hangisini gerçek hayatta göndermenin zor olacağını düşün. Asıl pratik yeri orası."
+  },
+  "evidence": {
+    "msg1": {
+      "0": {
+        "read": "Özrü olduğu gibi kabul edip başka bir güne baktın. Arkadaşının sana borcu kalmadı."
+      },
+      "1": {
+        "read": "“Yine mi” ile “ben hep” yan yana gelince üzüntüden çok skor tablosu gibi duyuluyor.",
+        "alt": "Tüh, çok bekliyordum. Bir sonraki tarihi sen seç!"
+      },
+      "2": {
+        "read": "Üç nokta gerisini hayal gücüne bırakıyor. Arkadaşın bütün akşam ne kadar kızdığını tahmin etmeye çalışabilir.",
+        "alt": "Biraz üzüldüm ama sorun değil. Yarın konuşalım mı?"
+      }
+    },
+    "msg2": {
+      "0": {
+        "read": "Saklayacak bir şey olmadığını söylemek yerine gösterdin. Soru, şüpheye dönüşecek yer bulamadı."
+      },
+      "1": {
+        "read": "Özel alanını koruyorsun ama soruyu kesmek, sakladığın bir şey varmış gibi duyulabilir.",
+        "alt": "Bir arkadaş komik bir şey yolladı. Ama her seferinde sorulunca biraz bunalıyorum."
+      },
+      "2": {
+        "read": "Cevap vermek yerine soruyu geri gönderdin. İlk soru hâlâ açık ve artık ikiniz de şüphe altında hissediyorsunuz.",
+        "alt": "Bir arkadaş. Canını mı sıktı? Dünü ben de biraz merak etmiştim."
+      }
+    },
+    "msg3": {
+      "0": {
+        "read": "Fikrin sana ait olduğunu doğrudan ilgili kişiye söyledin. Rahatsız edici ama düzeltmesi için ona fırsat veriyor."
+      },
+      "1": {
+        "read": "Önde tebrik, arkada ekran görüntüsü. Grup senden yana olabilir ama iş arkadaşın bir sorun olduğunu hiç öğrenmez.",
+        "alt": "Tebrikler! Yalnız o fikir benden çıkmıştı, benim adımın da geçmesini isterim."
+      },
+      "2": {
+        "read": "Kibar cümleyle gülümseme arasında bir diken var. Ne istediğinden önce alay hissedilebilir.",
+        "alt": "O fikri birlikte geliştirmiştik. Görevleri paylaşmak için bugün on dakikan var mı?"
+      }
+    },
+    "msg4": {
+      "0": {
+        "read": "Cevap vermeyerek bitmiş olanı bitmiş bıraktın. Burada suskunluk net bir cevaptı."
+      },
+      "1": {
+        "read": "Özlem de olabilir, yoklama da. Asıl niyet gülüşün arkasında kalınca “yeniden başlayalım” diye anlaşılabilir.",
+        "alt": "Yazdığın için teşekkürler. Ama yeniden birlikte olmayı düşünmüyorum."
+      },
+      "2": {
+        "read": "Önce arkadaşlarının tepkisini istemişsin. Cesaretle yazılmış bir mesaj seyirlik hâle gelebilir.",
+        "alt": "Şu an cevap veremiyorum. Ne hissettiğimi netleştirince yazarım."
+      }
+    },
+    "msg5": {
+      "0": {
+        "read": "Sen de başvurmuştun, yine de önce kutladın. İçinde kıskançlık olduysa bile onun anını gölgelemedi."
+      },
+      "1": {
+        "read": "Hayal kırıklığını “o kadar da istemiyordum” ile örttün. Arkadaşın sevinip sevinemeyeceğini bilemeyebilir.",
+        "alt": "Tebrikler! Açıkçası ben de istiyordum, biraz kıskandım. Ama senin adına çok sevindim."
+      },
+      "2": {
+        "read": "Bilgi gibi söyledin ama mutlu bir anda, kazandığı şeyin değerini düşürmek gibi duyulabilir.",
+        "alt": "Tebrikler! Hepsini dinlemek istiyorum. Ne zaman müsaitsin?"
+      }
+    },
+    "msg6": {
+      "0": {
+        "read": "Sessizliğe bir neden uydurmadın, kendi gününe döndün. Beklemek öğleden sonranı elinden almadı."
+      },
+      "1": {
+        "read": "Endişeden yazmış olsan da art arda üç soru sıkıştırma gibi gelebilir.",
+        "alt": "Yoğunsun galiba. Uygun olduğunda yazarsın."
+      },
+      "2": {
+        "read": "Hikâyesiyle cevapsız mesajını yan yana koyup hesap sordun. “Senden haber bekliyordum” yoklama kontrolü gibi ulaşabilir.",
+        "alt": "Senden haber bekliyordum. Bu hafta konuşacak vaktin var mı?"
+      }
+    },
+    "msg7": {
+      "0": {
+        "read": "Gördüğünü ve katılmak istediğini söyledin. Ne yapabileceklerini tam olarak biliyorlar."
+      },
+      "1": {
+        "read": "Dışarıda kalmanın karşılığını yeni bir grupla verdin. İş kimin dışlandığı yarışına dönünce “kırıldım” demeye yer kalmıyor.",
+        "alt": "Fotoğrafları gördüm. Haberim olmayınca biraz üzüldüm. Bir dahakine beni de çağırır mısınız?"
+      },
+      "2": {
+        "read": "Acı ulaşıyor ama “kimse” ve “hep” deyince arkadaşların teselli etmeye koşuyor, asıl neden konuşulmuyor.",
+        "alt": "Bensiz buluştuğunuzu görünce kırıldım. Bir şey mi oldu?"
+      }
+    },
+    "msg8": {
+      "0": {
+        "read": "Tahmin yürütmedin, dinlemek istedin. Ağır bir cümle karşısında önce onun anlatacaklarına yer açtın."
+      },
+      "1": {
+        "read": "Henüz duymadığın bir hikâyenin sonuna koştun. Şimdi konuşmadan önce seni sakinleştirmesi gerekiyor.",
+        "alt": "Bunu duyunca biraz gerildim. Önce ne hakkında olduğunu söyler misin?"
+      },
+      "2": {
+        "read": "Üç günlük sessizlik, “meşgulüm” sözünden daha yüksek duyuluyor. Bunu bir ret olarak alabilir.",
+        "alt": "Şu an konuşmaya hazır değilim. Yarın akşam ben ararım."
+      }
+    },
+    "social1": {
+      "0": {
+        "read": "Eski sevgilinin tatilini yalnızca iyi bir haber olarak gördün, geçmişinizle kıyaslamadın."
+      },
+      "1": {
+        "read": "“Hak ettiğim hayat” sözü sana laf gibi gelmiş olabilir. Kızgın tepki, en çok da hâlâ önemsediğini söyler.",
+        "alt": "Tepki bırakmamak ve o hesabı bir ay sessize almak"
+      },
+      "2": {
+        "read": "Bu göz devirmeyi eski sevgilinden önce ortak arkadaşlar görür. Söyleyecek bir şeyin olduğu anlaşılır, ne olduğu anlaşılmaz.",
+        "alt": "Yakın bir arkadaşına “O gönderi bana biraz dokundu” demek"
+      },
+      "3": {
+        "read": "Gülüp geçmek gibi görünüyor, içinde biraz mesafe, biraz da alay var.",
+        "alt": "Kaydırıp geçmek ve bugün kendin için bir şey planlamak"
+      }
+    },
+    "social2": {
+      "0": {
+        "read": "Gönderide biraz övünme vardı, sen kutlanacak kısmı seçtin. Başkasının hızı senin karnen değil."
+      },
+      "1": {
+        "read": "Terfiden çok “bir daha” sözüne takılmış olabilirsin. Onun gözünde bu, nedensiz bir öfke.",
+        "alt": "Neyi kıskandığını yazmak: terfi mi, araba mı, takdir mi"
+      },
+      "2": {
+        "read": "Sahte alçakgönüllülüğü işaretledin. Haklı olsan da iyi bir haberin altında haset gibi okunabilir.",
+        "alt": "Tek satır tebrik bırakmak ya da sessizce geçmek"
+      },
+      "3": {
+        "read": "“Ne var bunda” gibi görünebilir. Şaka emojisi olduğu için bu küçümsemeye cevap vermek zor.",
+        "alt": "“Tebrikler, iyi sürüşler” yazmak"
+      }
+    },
+    "social3": {
+      "0": {
+        "read": "Kimi hedeflediği belli olmayan bir gönderiye kalp bıraktın. Destek olabilir ama kavgaya verilmiş bir oy da sayılabilir.",
+        "alt": "Özelden “Bir şey mi oldu?” diye sormak"
+      },
+      "1": {
+        "read": "Sana söylendiğini hissedip öfkeyle cevap verdin. Öyle olsa bile herkesin önünde itiraf gibi görünüyor.",
+        "alt": "“Benimle ilgiliyse lütfen doğrudan söyle” diye mesaj atmak"
+      },
+      "2": {
+        "read": "İsimsiz bir suçlamaya karışmadın, bir adım geride durdun. Kimden söz edildiğini de kurcalamadın."
+      },
+      "3": {
+        "read": "İzlemenin keyfi öne geçti. Arkadaşın zor bir anına gülündüğünü düşünebilir.",
+        "alt": "Merak ediyorsan yorum yazmak yerine aramak"
+      }
+    },
+    "social4": {
+      "0": {
+        "read": "Fotoğrafta yoktun, yine de arkadaşının güzel bir gecesini gördün. Neden çağrılmadığını aramadın."
+      },
+      "1": {
+        "read": "Önce “en sevdiğim insanlar” arasında olmadığını fark etmiş olabilirsin. Arkadaşın mutlu bir gönderiye neden öfke geldiğini bilemez.",
+        "alt": "“Çok eğlenceli görünüyor, bir dahakine beni de çağır!” yazmak"
+      },
+      "2": {
+        "read": "Umursamaz görünüyor ama dikkatini çektiği de belli oluyor. Arkadaşın bunu alay sayabilir.",
+        "alt": "Gelecek hafta ikiniz için bir gün önermek"
+      },
+      "3": {
+        "read": "“Ben yokum galiba” sözünü şakaya vurmak gibi görünüyor. Kırgınlık ulaşmıyor, yalnızca tuhaflık kalıyor.",
+        "alt": "O arkadaşına onu özlediğini söylemek"
+      }
     }
   }
 }

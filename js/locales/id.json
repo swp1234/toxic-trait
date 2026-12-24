@@ -20,7 +20,7 @@
     "btn": "Mulai Pengadilan"
   },
   "meter": {
-    "label": "TOKSISITAS TERDETEKSI",
+    "label": "JALANNYA SIDANG",
     "count": "{current} / {total}"
   },
   "phase": {
@@ -32,7 +32,7 @@
     "today": "Hari Ini"
   },
   "stamp": {
-    "toxic": "TOKSISITAS TERDETEKSI",
+    "toxic": "BUKTI",
     "clean": "BERSIH"
   },
   "scenarios": {
@@ -172,53 +172,57 @@
   "archetypes": {
     "puppeteer": {
       "title": "Si Dalang",
-      "desc": "Kamu menarik benang tak terlihat di setiap percakapan. Rasa bersalah, manipulasi halus, kerentanan strategis — semua dikuasai.",
-      "defense": "Kecerdasan emosionalmu luar biasa. Gunakan kekuatan itu untuk terhubung, bukan mengendalikan."
+      "desc": "Buktinya lebih banyak berupa jawaban yang menggerakkan perasaan orang atau mengoper kesalahan, bukan menyebut apa yang kamu mau. Pengadilan menemukan sidik jari di ujung benang."
     },
     "ghost": {
       "title": "Si Hantu",
-      "desc": "Kalau udah gak nyaman, kamu hilang seolah gak pernah ada.",
-      "defense": "Kamu ahli menjaga kedamaianmu. Jangan lupa orang-orang yang kamu tinggalkan."
+      "desc": "Buktinya lebih banyak berupa diam atau pergi saat suasana tidak enak, lalu sisa kesalnya keluar lewat sindiran. Di lokasi hanya tertinggal tanda sudah dibaca."
     },
     "victim": {
       "title": "Si Korban",
-      "desc": "Semuanya terjadi PADA kamu, bukan karena kamu. Dunia berkonspirasi dan kamu punya buktinya.",
-      "defense": "Kepekaanmu terhadap ketidakadilan adalah superpower. Salurkan jadi advokasi, bukan belas diri."
+      "desc": "Buktinya lebih banyak berupa rasa tidak adil yang datang duluan, lalu sebabnya dicari di pihak lain. Duduknya di kursi terdakwa, tanda tangannya sebagai penggugat."
     },
     "prosecutor": {
       "title": "Si Jaksa",
-      "desc": "Kamu ingat setiap penghinaan, setiap janji yang dilanggar, setiap pesan yang gak dibales.",
-      "defense": "Perhatianmu terhadap detail dan rasa tanggung jawabmu adalah kekuatan nyata."
+      "desc": "Buktinya lebih banyak berupa kalimat tajam dan pertanyaan beruntun, bukan “aku sedih” yang sederhana. Sidang sempat berhenti karena terdakwa duduk di kursi jaksa."
     },
     "spy": {
       "title": "Si Mata-Mata",
-      "desc": "Kamu udah cek followers, following, foto ditag, dan story temen-temennya. Kamu bilang itu 'perhatian.' Kami bilang itu pengawasan.",
-      "defense": "Kemampuan investigasimu tak tertandingi. Alihkan kewaspadaan itu jadi rasa ingin tahu."
+      "desc": "Buktinya lebih banyak berupa mengecek kabar orang lalu membandingkannya dengan dirimu. Daftar bukti ini bisa dibilang kamu sendiri yang menyusun."
     },
     "saboteur": {
       "title": "Si Sabotir",
-      "desc": "Pas semuanya berjalan baik, kamu nemuin cara buat merusaknya. Self-fulfilling prophecy adalah senimu.",
-      "defense": "Kesadaran dirimu langka dan berharga. Belajar percaya pada hal-hal baik."
+      "desc": "Buktinya lebih banyak berupa meledak atau menghilang saat suasana menegang. Kamu menanyakan pintu darurat sebelum putusan dibacakan."
     },
     "mirror": {
       "title": "Si Cermin",
-      "desc": "Apapun yang dituduhkan, kamu pantulkan balik. 'Kamu defensif!' 'Bukan, KAMU yang defensif!' — kamu, selalu.",
-      "defense": "Kemampuanmu melihat perspektif lain sangat kuat. Gunakan dengan penuh empati."
+      "desc": "Buktinya lebih banyak berupa mengembalikan rasa tidak nyaman dan curiga apa adanya. Tercatat bahwa pertanyaan hakim pun kamu jawab dengan pertanyaan."
     },
     "thermometer": {
       "title": "Si Termometer",
-      "desc": "Emosimu mengendalikan ruangan. Satu pesan bisa bawa kamu dari senang ke marah ke krisis dalam 30 detik.",
-      "defense": "Kedalaman emosionalmu luar biasa. Gairah itu membuatmu sangat autentik dan hidup."
+      "desc": "Buktinya lebih banyak berupa perasaan yang cepat panas atau berubah jadi perbandingan. Suhu ruang sidang berganti tiga kali selama persidangan."
+    },
+    "acquitted": {
+      "title": "Kasus Ditutup",
+      "desc": "Tidak satu pun dari 12 jawabanmu diterima sebagai bukti. Kamu bertanya, memberi selamat, dan membiarkan hal lewat, sampai jaksa menutup mapnya pelan-pelan."
+    },
+    "insufficient": {
+      "title": "Bukti Tidak Cukup",
+      "desc": "Hanya satu atau dua jawaban yang jadi bukti. Itu terlalu sedikit untuk memberi nama tipe, jadi Pengadilan mengembalikannya dan pergi makan siang."
+    },
+    "hung": {
+      "title": "Juri Tidak Sepakat",
+      "desc": "Ada lebih dari satu putusan dengan skor tertinggi. Daripada memilih yang kebetulan paling atas di daftar, Pengadilan mencatatnya sebagai seri."
     }
   },
   "verdict": {
     "intro": "Pengadilan telah menjatuhkan putusan...",
-    "guilty": "BERSALAH"
+    "guilty": "BERSALAH",
+    "acquitted": "TIDAK BERSALAH",
+    "insufficient": "PRADUGA TAK BERSALAH",
+    "hung": "SERI"
   },
   "result": {
-    "toxicityLevel": "LEVEL TOKSISITAS",
-    "breakdownTitle": "RINCIAN TOKSISITAS",
-    "defenseTitle": "RINGKASAN PEMBELAAN",
     "retake": "Sidang Ulang",
     "moreTests": "Jelajahi tes lainnya"
   },
@@ -227,7 +231,10 @@
     "copied": "Tersalin!",
     "twitter": "Bagikan di X",
     "copyUrl": "Salin Link",
-    "saveCard": "Simpan Kartu Story"
+    "saveCard": "Simpan Kartu Story",
+    "acquitted": "Pengadilan Sifat Toksik membebaskanku 🕊️ Apa putusanmu?",
+    "insufficient": "Pengadilan tidak punya cukup bukti tentangku 🗂️ Apa putusanmu?",
+    "hung": "Juriku tidak sepakat, hasilnya seri ⚖️ Apa putusanmu?"
   },
   "nav": {
     "back": "DopaBrain Beranda"
@@ -289,6 +296,253 @@
       "title": "Attached",
       "author": "Amir Levine & Rachel Heller",
       "why": "Menjelaskan mengapa perilaku protes dan menjauh muncul saat berkirim pesan."
+    }
+  },
+  "reading": {
+    "count": "Jawaban yang jadi bukti",
+    "countNote": "Ini hanya hitungan dari 12 jawaban yang kamu pilih, bukan skor kepribadian.",
+    "pair": "Yang muncul bersamaan",
+    "clear": "Putusan ini unggul cukup jauh dari yang berikutnya.",
+    "close": "Putusan berikutnya menempel ketat. Satu atau dua jawaban berbeda bisa mengubah namanya.",
+    "tie": "Kedua putusan punya skor yang sama dan jumlah jawaban pendukung yang sama.",
+    "many": "Tiga putusan atau lebih punya skor yang sama. Bukan satu kebiasaan yang berulang, kamu menunjukkan rasa tidak nyaman dengan cara berbeda di tiap situasi.",
+    "second": "Putusan terdekat kedua",
+    "tied": "Putusan dengan skor sama",
+    "secondMany": "Beberapa putusan seri di posisi kedua, jadi tidak ada yang dipilih.",
+    "evidence": "Jawabanmu yang jadi bukti",
+    "mine": "Jawabanmu",
+    "reads": "Bisa terdengar seperti ini",
+    "instead": "Yang bisa dicoba sebagai gantinya",
+    "odd": "Bukti yang mengarah ke tempat lain",
+    "oddNone": "Semua jawaban yang jadi bukti berkaitan dengan putusan ini. Situasinya berganti, tapi caramu menunjukkan rasa tidak nyaman tetap mirip.",
+    "where": "Siapa di seberang sana",
+    "love": "Pasangan, gebetan, mantan",
+    "friends": "Teman",
+    "others": "Kerja, kenalan",
+    "whereLove": "Bukti lebih banyak datang dari chat asmara daripada dari teman. Di jawaban kali ini, kata-katamu lebih tajam pada orang yang perasaannya ingin kamu pastikan.",
+    "whereFriends": "Bukti lebih banyak datang dari teman daripada dari chat asmara. Di jawaban kali ini, rasa sakit hati keluar tanpa saringan justru pada orang yang sudah akrab.",
+    "whereEven": "Asmara dan teman menyumbang bukti yang hampir sama banyak. Jawaban kali ini lebih mengikuti situasinya daripada orangnya.",
+    "clean": "Yang meringankan",
+    "cleanNone": "Tidak ada jawaban yang bisa meringankan. Kalau kamu sengaja memilih yang paling pedas, kamu layak dapat piala akting. Kalau tidak, pinjam satu saja dari pilihan pengganti di atas.",
+    "order": "Saran Pengadilan",
+    "more": "Lihat bukti lainnya",
+    "moreClean": "Lihat jawaban lain yang meringankan",
+    "dims": "Hitungan per kebiasaan",
+    "dimsNote": "Berapa jawaban yang jadi bukti menunjukkan tiap kebiasaan. Satu jawaban bisa masuk ke dua kebiasaan."
+  },
+  "pairs": {
+    "puppeteer_ghost": "Saat kecewa, kamu lebih dulu membuat orang merasa bersalah, lalu diam kalau tidak mempan. Dia harus menebak dua kali salahnya apa.",
+    "puppeteer_victim": "Kamu menunjukkan luka lalu menunggu orang lain bergerak. Sakitnya nyata, tapi tanpa permintaan bisa terdengar seperti tekanan.",
+    "puppeteer_prosecutor": "Kamu mengatur keadaan dari belakang dan meninggalkan sindiran di depan. Orang bisa bingung apakah ini marah atau bercanda.",
+    "puppeteer_spy": "Kamu mengamati dulu, lalu memakai temuannya diam-diam. Satu pertanyaan langsung mungkin sudah menyelesaikannya.",
+    "puppeteer_saboteur": "Kamu mencoba menggeser suasana, dan kalau tidak berhasil, meledak atau menyelinap pergi. Dari luar tampak seperti perubahan mendadak.",
+    "puppeteer_mirror": "Pertanyaan yang tidak enak kamu kembalikan, arah obrolan tetap kamu pegang. Debatnya bisa menang, pertanyaan pertama tetap belum terjawab.",
+    "puppeteer_thermometer": "Kata-kata yang mendorong orang keluar saat perasaanmu sedang tinggi. Makin terdesak, kamu memilih menguji daripada meminta.",
+    "ghost_victim": "Kamu mundur dari obrolan sambil tetap merasa diperlakukan tidak adil. Selama menunggu dimengerti, ceritanya berhenti di tempat.",
+    "ghost_prosecutor": "Kamu tidak bertengkar langsung, tapi meninggalkan jejak lewat diam dan sindiran. Orang tahu kamu kesal, tidak tahu kenapa.",
+    "ghost_spy": "Bicara makin sedikit, melihat makin banyak. Banyak yang ingin kamu tahu, tapi orang yang bisa menjawab tidak kamu tanya.",
+    "ghost_saboteur": "Saat obrolan berat datang, kamu menutup pintu. Bedanya cuma ditutup pelan atau dibanting.",
+    "ghost_mirror": "Kritiknya kamu kembalikan, lalu kamu pergi. Orang itu tidak dapat jawaban, malah pertanyaannya jadi dua kali lipat.",
+    "ghost_thermometer": "Kamu menyala, lalu tiba-tiba senyap. Sulit bagi orang lain menebak mana yang sungguhan.",
+    "victim_prosecutor": "Luka lama kamu pakai untuk menagih tanggung jawab. Faktanya bisa benar, tapi orang menyiapkan pembelaan sebelum minta maaf.",
+    "victim_spy": "Di kabar orang lain, yang pertama kamu lihat adalah tempat kosongmu. Makin dicek, makin panjang daftar sakit hatinya.",
+    "victim_saboteur": "Begitu terluka, kamu cepat meragukan seluruh hubungan. Satu kejadian bisa membesar seperti kejadian terakhir.",
+    "victim_mirror": "Pertanyaan tentangmu terasa tidak adil, jadi kamu kembalikan. Obrolannya mudah berubah jadi dua orang yang sama-sama merasa korban.",
+    "victim_thermometer": "Sakit hatinya keluar sekaligus dan sekeras-kerasnya. Orang mendengar seberapa sakit sebelum tahu apa yang kamu butuhkan.",
+    "prosecutor_spy": "Kamu mengingat, mengecek, lalu mengeluarkannya nanti. Berkasnya lengkap, hanya saja tidak tertulis apa yang kamu harapkan.",
+    "prosecutor_saboteur": "Kamu bertahan dengan sindiran sampai akhirnya meledak atau pergi. Di tengahnya hilang satu kalimat: “aku tidak suka itu”.",
+    "prosecutor_mirror": "Kesalahan orang kamu sebut dulu, ceritamu belakangan. Walau benar, obrolannya bergeser ke siapa yang lebih salah.",
+    "prosecutor_thermometer": "Kamu langsung bereaksi dan juga lama mengingatnya. Keluhan kecil bisa terdengar seperti seluruh arsip dibuka.",
+    "spy_saboteur": "Kamu mengecek supaya tenang, malah makin gelisah, lalu meledak atau kabur. Semua pengecekan itu tidak banyak memberi rasa lega.",
+    "spy_mirror": "Rasa cemasmu terbaca seolah orang itu menyembunyikan sesuatu, lalu kamu mencari petunjuk. Pertanyaan biasa pun bisa terdengar seperti interogasi.",
+    "spy_thermometer": "Lihat, bandingkan, langsung panas. Satu kabar orang lain menentukan suasana hatimu.",
+    "saboteur_mirror": "Masalahnya kamu taruh di pihak lain, lalu kamu menjauh. Setelah itu tidak ada lagi yang bisa diajak melihat apa yang terjadi.",
+    "saboteur_thermometer": "Khawatirnya besar, reaksinya besar. Kamu menjawab akhir cerita yang belum terjadi, dan itu bisa mengagetkan.",
+    "mirror_thermometer": "Panas di hatimu kamu ceritakan sebagai sikap orang lain. “Kamu kenapa sih” keluar sebelum “aku lagi cemas”."
+  },
+  "orders": {
+    "manipulation": "Kalau hari ini kamu ingin sesuatu dari seseorang, jangan pakai kode. Kirim saja, “Aku senang kalau kamu bisa begini.”",
+    "passive_aggression": "Pilih satu kalimat yang kamu ucapkan memutar, tulis ulang jadi “aku sedih soal ini”. Tidak dikirim juga tidak apa-apa.",
+    "deflection": "Lain kali ada yang bertanya, jawab dulu satu kalimat sebelum balik bertanya.",
+    "avoidance": "Kalau ada pesan yang tertunda, kirim waktunya saja dulu: “Sekarang belum bisa, nanti malam aku balas.”",
+    "jealousy": "Saat kabar orang bikin iri, tulis untuk dirimu “aku juga mau itu”, baru pilih reaksinya.",
+    "volatility": "Tulis balasan yang panas di catatan dulu. Baca lagi sepuluh menit kemudian sebelum dikirim.",
+    "projection": "Kalau muncul kalimat yang dimulai “kenapa kamu selalu”, coba tulis sekali lagi dengan awalan “aku”.",
+    "surveillance": "Sebelum mengecek lagi atau screenshot lagi, tanyakan satu hal langsung ke orangnya.",
+    "acquitted": "Tidak ada saran. Coba pikirkan satu jawaban di sini yang paling susah dikirim di dunia nyata. Di situlah latihan sebenarnya."
+  },
+  "evidence": {
+    "msg1": {
+      "0": {
+        "read": "Kamu menerima maafnya apa adanya dan melihat ke hari lain. Temanmu tidak merasa berutang."
+      },
+      "1": {
+        "read": "“Lagi” ditambah “aku selalu” lebih terdengar seperti papan skor daripada rasa kecewa.",
+        "alt": "Yah, padahal aku udah nunggu. Tanggal berikutnya kamu yang pilih ya!"
+      },
+      "2": {
+        "read": "Tiga titik menyerahkan sisanya pada imajinasi. Temanmu bisa semalaman menebak seberapa marah kamu.",
+        "alt": "Agak sedih sih, tapi gak apa-apa. Besok ngobrol ya?"
+      }
+    },
+    "msg2": {
+      "0": {
+        "read": "Kamu tidak sekadar bilang tidak ada rahasia, kamu memperlihatkannya. Pertanyaannya tidak sempat jadi curiga."
+      },
+      "1": {
+        "read": "Kamu menjaga privasi, tapi menahan pertanyaannya bisa terdengar seperti ada yang disembunyikan.",
+        "alt": "Temenku kirim hal lucu. Tapi kalau ditanya tiap kali, aku agak capek."
+      },
+      "2": {
+        "read": "Kamu tidak menjawab, malah mengembalikan pertanyaannya. Yang pertama masih terbuka, dan kini dua-duanya merasa dicurigai.",
+        "alt": "Temen kok. Kamu kepikiran ya? Aku juga agak penasaran soal kemarin."
+      }
+    },
+    "msg3": {
+      "0": {
+        "read": "Kamu bilang langsung ke orangnya bahwa itu idemu. Tidak nyaman, tapi dia jadi punya kesempatan memperbaiki."
+      },
+      "1": {
+        "read": "Di depan selamat, di belakang screenshot. Grup mungkin membelamu, tapi rekanmu tidak pernah tahu ada masalah.",
+        "alt": "Selamat ya! Tapi ide itu dari aku, jadi aku ingin namaku juga dicantumkan."
+      },
+      "2": {
+        "read": "Ada duri di antara kalimat sopan dan senyumnya. Sindirannya bisa sampai lebih dulu daripada maumu.",
+        "alt": "Konsep itu kita buat bareng. Ada sepuluh menit hari ini buat bagi peran?"
+      }
+    },
+    "msg4": {
+      "0": {
+        "read": "Dengan tidak membalas, yang sudah selesai kamu biarkan selesai. Di sini diam adalah jawaban yang jelas."
+      },
+      "1": {
+        "read": "Bisa jadi rindu, bisa jadi menguji. Kalau maksudnya disembunyikan di balik tawa, dia bisa mendengarnya sebagai ajakan balikan.",
+        "alt": "Makasih udah nge-chat. Tapi aku gak mau balikan."
+      },
+      "2": {
+        "read": "Kamu lebih dulu butuh reaksi teman-teman. Pesan yang dikirim dengan berani bisa berubah jadi tontonan.",
+        "alt": "Aku belum bisa jawab sekarang. Nanti aku kabari kalau udah jelas perasaanku."
+      }
+    },
+    "msg5": {
+      "0": {
+        "read": "Kamu juga mendaftar, tapi tetap memberi selamat dulu. Kalaupun ada iri, itu tidak menutupi momennya."
+      },
+      "1": {
+        "read": "Kecewanya kamu tutup dengan “gak terlalu pengen”. Temanmu bisa ragu apakah dia boleh senang.",
+        "alt": "Selamat! Jujur aku juga pengen masuk, jadi agak iri. Tapi aku beneran ikut senang."
+      },
+      "2": {
+        "read": "Diucapkan seperti informasi, tapi di momen bahagia bisa terdengar seperti menawar harganya turun.",
+        "alt": "Selamat! Aku mau dengar cerita lengkapnya. Kapan kamu kosong?"
+      }
+    },
+    "msg6": {
+      "0": {
+        "read": "Kamu tidak mengarang alasan kenapa belum dibalas dan kembali ke kegiatanmu. Menunggu tidak menghabiskan harimu."
+      },
+      "1": {
+        "read": "Walau niatnya khawatir, tiga pertanyaan beruntun bisa terasa seperti didesak.",
+        "alt": "Kayaknya kamu lagi sibuk. Balas kapan aja kamu sempat ya."
+      },
+      "2": {
+        "read": "Kamu menaruh story-nya di sebelah pesan yang belum dibalas lalu menuntut penjelasan. Rasa kangen bisa sampai sebagai cek absensi.",
+        "alt": "Aku nungguin kabarmu. Minggu ini ada waktu buat ngobrol?"
+      }
+    },
+    "msg7": {
+      "0": {
+        "read": "Kamu bilang sudah lihat dan ingin ikut. Mereka langsung tahu apa yang bisa dilakukan."
+      },
+      "1": {
+        "read": "Kamu membalas rasa tersisih dengan grup baru. Kalau sudah lomba siapa yang ditinggal, tidak ada tempat lagi untuk bilang itu sakit.",
+        "alt": "Aku lihat fotonya. Agak sedih karena gak tahu. Lain kali ajak aku ya?"
+      },
+      "2": {
+        "read": "Sakitnya sampai, tapi kata “gak ada” dan “selalu” membuat teman-teman sibuk menghibur, dan alasannya tidak sempat diceritakan.",
+        "alt": "Aku merasa ditinggal waktu lihat kalian kumpul. Ada apa ya?"
+      }
+    },
+    "msg8": {
+      "0": {
+        "read": "Kamu tidak menebak, kamu mau mendengar. Di depan kalimat yang berat, ceritanya kamu dahulukan."
+      },
+      "1": {
+        "read": "Kamu berlari ke akhir cerita yang belum kamu dengar. Sekarang dia harus menenangkanmu dulu sebelum bicara.",
+        "alt": "Dengar itu aku jadi agak tegang. Boleh bilang dulu soal apa?"
+      },
+      "2": {
+        "read": "Tiga hari diam terdengar lebih keras daripada “sibuk”. Dia bisa menganggapnya penolakan.",
+        "alt": "Aku belum siap ngobrol sekarang. Besok malam aku yang telepon ya."
+      }
+    },
+    "social1": {
+      "0": {
+        "read": "Kamu melihat liburan mantan sebagai kabar baik biasa, tanpa membandingkannya dengan masa lalu kalian."
+      },
+      "1": {
+        "read": "“Hidup yang aku pantas dapat” mungkin terasa menyindirmu. Reaksi marah hanya memberi tahu bahwa kamu masih kepikiran.",
+        "alt": "Tidak bereaksi dan membisukan akun itu selama sebulan"
+      },
+      "2": {
+        "read": "Teman bersama akan melihat reaksi ini lebih dulu daripada mantanmu. Kelihatan ada yang ingin kamu bilang, tapi tidak jelas apa.",
+        "alt": "Bilang ke satu teman dekat, “postingan itu agak kena di aku”"
+      },
+      "3": {
+        "read": "Kelihatannya cuek, tapi ada jarak dan sedikit ejekan di dalamnya.",
+        "alt": "Lewati saja dan rencanakan satu hal untuk dirimu hari ini"
+      }
+    },
+    "social2": {
+      "0": {
+        "read": "Postingannya agak pamer, tapi kamu memilih bagian yang layak diberi selamat. Laju orang lain bukan rapormu."
+      },
+      "1": {
+        "read": "Mungkin yang mengganggu kata “lagi”, bukan promosinya. Bagi dia ini marah tanpa sebab.",
+        "alt": "Tulis apa yang bikin iri: promosinya, mobilnya, atau pengakuannya"
+      },
+      "2": {
+        "read": "Kamu menandai rendah hati yang dibuat-buat. Walau benar, di bawah kabar baik ini bisa terbaca sebagai iri.",
+        "alt": "Tinggalkan satu kalimat selamat, atau lewati dengan tenang"
+      },
+      "3": {
+        "read": "Bisa terbaca “ah, biasa aja”. Karena emoji bercanda, ejekan seperti ini susah dijawab.",
+        "alt": "Tulis “Selamat, nikmati jalan-jalannya”"
+      }
+    },
+    "social3": {
+      "0": {
+        "read": "Kamu memberi hati pada postingan yang menyasar orang tanpa nama. Mungkin dukungan, tapi bisa dihitung sebagai suara untuk ribut.",
+        "alt": "Tanya lewat chat pribadi, “ada apa?”"
+      },
+      "1": {
+        "read": "Kamu merasa itu tentangmu dan langsung membalas dengan marah. Walau benar, di depan umum ini terlihat seperti pengakuan.",
+        "alt": "Kirim pesan, “kalau ini soal aku, bilang langsung ya”"
+      },
+      "2": {
+        "read": "Kamu tidak ikut dalam tuduhan tanpa nama dan mundur selangkah. Kamu juga tidak mengorek siapa orangnya."
+      },
+      "3": {
+        "read": "Serunya menonton datang lebih dulu. Temanmu bisa merasa saat sulitnya malah ditertawakan.",
+        "alt": "Kalau penasaran, telepon saja, jangan komentar"
+      }
+    },
+    "social4": {
+      "0": {
+        "read": "Kamu tidak ada di foto, tapi tetap melihatnya sebagai malam yang baik untuk temanmu. Kamu tidak mencari alasan kenapa tidak diajak."
+      },
+      "1": {
+        "read": "Mungkin yang lebih dulu terlihat adalah “orang kesayangan” tanpa dirimu. Temanmu tidak paham kenapa postingan bahagia dibalas marah.",
+        "alt": "Komentar “Seru banget, lain kali ajak aku ya!”"
+      },
+      "2": {
+        "read": "Pura-pura tidak peduli, tapi kelihatan kamu memperhatikan. Temanmu bisa menganggapnya mencibir.",
+        "alt": "Ajak duluan ketemu berdua minggu depan"
+      },
+      "3": {
+        "read": "Terlihat seperti “oh, aku gak ada ya” yang dijadikan lelucon. Sedihnya tidak sampai, yang tersisa cuma canggung.",
+        "alt": "Bilang ke teman itu kamu kangen karena lama tidak ketemu"
+      }
     }
   }
 }

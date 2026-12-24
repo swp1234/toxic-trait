@@ -20,7 +20,7 @@
     "btn": "Begin Tribunal"
   },
   "meter": {
-    "label": "TOXICITY DETECTED",
+    "label": "TRIAL PROGRESS",
     "count": "{current} / {total}"
   },
   "phase": {
@@ -32,7 +32,7 @@
     "today": "Today"
   },
   "stamp": {
-    "toxic": "TOXICITY DETECTED",
+    "toxic": "EVIDENCE",
     "clean": "CLEAN"
   },
   "scenarios": {
@@ -172,53 +172,57 @@
   "archetypes": {
     "puppeteer": {
       "title": "The Puppeteer",
-      "desc": "You pull invisible strings in every conversation. Guilt trips, subtle manipulation, strategic vulnerability — you’ve mastered them all.",
-      "defense": "Your emotional intelligence is off the charts. You understand people deeply — you just need to use that power for connection, not control."
+      "desc": "Your evidence leans toward moving people's feelings, or passing the blame along, instead of saying what you want. The Tribunal found fingerprints on the strings."
     },
     "ghost": {
       "title": "The Ghost",
-      "desc": "When things get uncomfortable, you vanish like you never existed. Read receipts? Never heard of them. Confrontation? You’ve already left the building.",
-      "defense": "You’re a master of protecting your peace. Your ability to detach shows incredible self-preservation instincts — just don’t forget the people you leave behind."
+      "desc": "Your evidence leans toward going quiet or leaving when things get awkward, with the leftover annoyance showing sideways. All that remained at the scene was a read receipt."
     },
     "victim": {
       "title": "The Victim",
-      "desc": "Everything happens TO you, never because of you. The world is a conspiracy designed to make your life harder, and you have the receipts to prove it.",
-      "defense": "Your sensitivity to injustice is actually a superpower. You notice unfairness that others miss — channel it into advocacy instead of self-pity."
+      "desc": "Your evidence leans toward feeling wronged first and looking for the reason on the other side. You sat in the defendant's chair and still signed as the plaintiff."
     },
     "prosecutor": {
       "title": "The Prosecutor",
-      "desc": "You remember every slight, every broken promise, every unanswered text. Your mental filing cabinet of grievances is meticulously organized.",
-      "defense": "Your attention to detail and strong sense of accountability are genuine strengths. You hold people to high standards — including yourself."
+      "desc": "Your evidence leans toward pointed remarks and questioning instead of a plain “that hurt.” The trial paused briefly because the defendant had taken the prosecutor's seat."
     },
     "spy": {
       "title": "The Spy",
-      "desc": "You’ve checked their followers list, their following list, their tagged photos, and their friends’ stories. You call it “being aware.” We call it surveillance.",
-      "defense": "Your research skills are unmatched. That hypervigilance comes from caring deeply — redirect it toward curiosity rather than suspicion."
+      "desc": "Your evidence leans toward checking on other people and measuring yourself against them. You more or less compiled the evidence list yourself."
     },
     "saboteur": {
       "title": "The Saboteur",
-      "desc": "Just when things are going well, you find a way to blow it up. Too good to be true? You’ll prove yourself right. Self-fulfilling prophecy is your art form.",
-      "defense": "Your self-awareness about imperfection is rare and valuable. You test boundaries because you want to know what’s real — learn to trust the good things."
+      "desc": "Your evidence leans toward exploding or slipping away once tension builds. You asked where the fire exit was before the verdict had been read."
     },
     "mirror": {
       "title": "The Mirror",
-      "desc": "Whatever someone accuses you of, you reflect it right back at them. “You’re being defensive!” “No, YOU’re being defensive!” — you, always.",
-      "defense": "Your ability to see other perspectives is actually powerful. You instinctively understand that criticism often reveals the critic — use that insight compassionately."
+      "desc": "Your evidence leans toward handing discomfort and suspicion straight back. The record shows you answered the judge's question with a question."
     },
     "thermometer": {
       "title": "The Thermometer",
-      "desc": "Your emotions run the room. One text can send you from joy to rage to existential crisis in 30 seconds. Everyone around you is on constant weather alert.",
-      "defense": "Your emotional depth is extraordinary. You feel everything at full volume — that passion makes you incredibly alive and authentic when channeled well."
+      "desc": "Your evidence leans toward feelings that heat up fast or turn into comparison. The courtroom temperature changed three times during your hearing."
+    },
+    "acquitted": {
+      "title": "Case Dismissed",
+      "desc": "Not one of your 12 answers was admitted as evidence. You asked, congratulated and let things be, until the prosecutor quietly closed the folder."
+    },
+    "insufficient": {
+      "title": "Not Enough Evidence",
+      "desc": "Only one or two of your answers were admitted as evidence. That is too little to name a type, so the Tribunal hands those answers back and goes to lunch."
+    },
+    "hung": {
+      "title": "Hung Jury",
+      "desc": "Two or more verdicts share the top score. Instead of picking whichever came first in the file, the Tribunal wrote down a tie."
     }
   },
   "verdict": {
     "intro": "The Tribunal has reached a verdict...",
-    "guilty": "GUILTY"
+    "guilty": "GUILTY",
+    "acquitted": "NOT GUILTY",
+    "insufficient": "PRESUMED INNOCENT",
+    "hung": "TIE"
   },
   "result": {
-    "toxicityLevel": "TOXICITY LEVEL",
-    "breakdownTitle": "TOXICITY BREAKDOWN",
-    "defenseTitle": "DEFENSE BRIEF",
     "retake": "New Trial",
     "moreTests": "Explore More Tests"
   },
@@ -227,7 +231,10 @@
     "copied": "Copied!",
     "twitter": "Share on X",
     "copyUrl": "Copy Link",
-    "saveCard": "Save Story Card"
+    "saveCard": "Save Story Card",
+    "acquitted": "The Toxic Trait Tribunal let me go: not guilty 🕊️ What's your verdict?",
+    "insufficient": "The Tribunal couldn't find enough evidence on me 🗂️ What's your verdict?",
+    "hung": "My jury couldn't agree, so I got a tie ⚖️ What's your verdict?"
   },
   "nav": {
     "back": "DopaBrain Home"
@@ -289,6 +296,253 @@
       "title": "Attached",
       "author": "Amir Levine & Rachel Heller",
       "why": "Explains why protest behaviors, hypervigilance, and distancing surface in modern texting and love."
+    }
+  },
+  "reading": {
+    "count": "Answers admitted as evidence",
+    "countNote": "A plain count out of the 12 answers you chose. It is not a personality score.",
+    "pair": "What showed up together",
+    "clear": "This verdict finished comfortably ahead of the next one.",
+    "close": "The next verdict was right behind. One or two different answers could have changed the name.",
+    "tie": "The two verdicts matched in score and in the number of answers behind them.",
+    "many": "Three or more verdicts share the same score. Instead of one repeated habit, you showed discomfort in a different way each time.",
+    "second": "Next closest verdict",
+    "tied": "Verdicts with the same score",
+    "secondMany": "Several verdicts tied for second place, so none was picked.",
+    "evidence": "Your answers in evidence",
+    "mine": "Your answer",
+    "reads": "How it could come across",
+    "instead": "What you could try instead",
+    "odd": "Evidence pointing elsewhere",
+    "oddNone": "Every admitted answer connects to this verdict. The situations changed, but the way you showed discomfort stayed much the same.",
+    "where": "Who was on the other end",
+    "love": "Partner, crush, ex",
+    "friends": "Friends",
+    "others": "Work, acquaintances",
+    "whereLove": "More evidence came from romantic chats than from friends. In these answers, your words got sharper with people whose feelings you wanted to be sure of.",
+    "whereFriends": "More evidence came from friends than from romantic chats. In these answers, hurt came out less filtered with the people you're comfortable with.",
+    "whereEven": "Romantic chats and friends gave about the same amount of evidence. These answers followed the situation more than the person.",
+    "clean": "In your favor",
+    "cleanNone": "There was nothing to list in your favor. If you picked the harshest replies on purpose, you're up for best actor. If not, borrow just one of the alternatives above.",
+    "order": "The Tribunal recommends",
+    "more": "See the rest of the evidence",
+    "moreClean": "See more answers in your favor",
+    "dims": "Count by habit",
+    "dimsNote": "How many of the admitted answers showed each habit. One answer can count toward two."
+  },
+  "pairs": {
+    "puppeteer_ghost": "When you're let down, you try a little guilt first and go quiet if it doesn't work. The other person has to guess twice.",
+    "puppeteer_victim": "You show the hurt and wait for the other person to act. The hurt is real, but with no request attached it can feel like pressure.",
+    "puppeteer_prosecutor": "You arrange things behind the scenes and leave a barbed line out front. People may not know whether you're angry or joking.",
+    "puppeteer_spy": "You look first, then quietly use what you found. One direct question might have settled it sooner.",
+    "puppeteer_saboteur": "You try to steer the mood, and when it won't turn, you blow up or slip out. From outside it looks like a sudden switch.",
+    "puppeteer_mirror": "You send awkward questions back and keep hold of the direction. You can win the exchange while the original question sits there unanswered.",
+    "puppeteer_thermometer": "The nudging comes out when your feelings are already running high. Under pressure, you tested people instead of asking them.",
+    "ghost_victim": "You step back from the talk while still feeling wronged. The conversation stands still as you wait to be understood.",
+    "ghost_prosecutor": "You avoid a head-on argument but leave traces through silence and hints. They can tell you're upset, just not why.",
+    "ghost_spy": "You say less and watch more. There was plenty you wanted to know, and you didn't ask the one person who could tell you.",
+    "ghost_saboteur": "When a hard talk arrives, you close the door. The only difference is whether it clicks shut or slams.",
+    "ghost_mirror": "You return the criticism, then leave the room. The other person ends up with twice the questions and no answer.",
+    "ghost_thermometer": "You flare up, then suddenly go silent. It's hard for anyone to tell which of the two you meant.",
+    "victim_prosecutor": "You use past hurts to hold someone responsible. Even when the facts are right, they'll prepare a defense before an apology.",
+    "victim_spy": "You notice the spot where you're missing in other people's news. The more you check, the longer the list of hurts gets.",
+    "victim_saboteur": "Once you feel hurt, you quickly doubt the whole relationship. A single moment can grow into the last one.",
+    "victim_mirror": "A question about you lands as unfair, so you hand it back. That easily becomes a talk where both sides are the injured party.",
+    "victim_thermometer": "The hurt arrives all at once and at full size. People hear how much it aches before they hear what you need.",
+    "prosecutor_spy": "You remember, check, and bring it up later. The file is thorough, but nowhere does it say what you'd like to happen.",
+    "prosecutor_saboteur": "You hold on with pointed remarks until you burst or walk away. The line missing in the middle is “I didn't like that.”",
+    "prosecutor_mirror": "You name their fault first, which keeps your own story for later. Even a fair point turns the talk into who did worse.",
+    "prosecutor_thermometer": "You react on the spot and also remember for a long time. A small complaint can sound like the whole archive.",
+    "spy_saboteur": "You check to feel calmer, get more uneasy, and then erupt or escape. All that looking didn't buy much peace.",
+    "spy_mirror": "You read your own worry as something they're hiding, and look for clues. Even a real question can sound like an interrogation.",
+    "spy_thermometer": "You look, compare, and heat up right away. Someone else's news got to decide your mood.",
+    "saboteur_mirror": "You place the problem with the other person and step away. After that, nobody is left to look at it with you.",
+    "saboteur_thermometer": "You worry big and react big. You answered an ending that hadn't happened yet, which can startle the other person.",
+    "mirror_thermometer": "You describe your own heat as their attitude. “What's wrong with you” came out before “I'm nervous right now.”"
+  },
+  "orders": {
+    "manipulation": "If you want something from someone today, skip the hint and send “I'd like it if you did this.”",
+    "passive_aggression": "Pick one thing you said sideways and rewrite it as “this hurt my feelings.” You don't have to send it.",
+    "deflection": "Next time you're asked something, answer it in one sentence before you ask anything back.",
+    "avoidance": "If a reply is overdue, at least send a time: “Can't right now, I'll answer tonight.”",
+    "jealousy": "When someone's news makes you envious, write “I want that too” for yourself, then choose your reaction.",
+    "volatility": "Write the heated reply in your notes first. Read it again in ten minutes before you send it.",
+    "projection": "When a sentence starts with “why do you,” try writing it once more starting with “I.”",
+    "surveillance": "Before checking or taking another screenshot, ask that person one direct question.",
+    "acquitted": "Nothing to recommend. Instead, think of the one answer here that would have been hard to send in real life. That's the situation worth practicing."
+  },
+  "evidence": {
+    "msg1": {
+      "0": {
+        "read": "You took the apology as it was and looked ahead to another day. Your friend isn't left owing you anything."
+      },
+      "1": {
+        "read": "“Again” plus “I always” can sound more like a scoreboard than disappointment.",
+        "alt": "Aw, I was looking forward to it. You pick the next date!"
+      },
+      "2": {
+        "read": "Three dots leave the rest to the imagination. Your friend may spend the evening guessing how angry you are.",
+        "alt": "I'm a little bummed, but it's okay. Talk tomorrow?"
+      }
+    },
+    "msg2": {
+      "0": {
+        "read": "You showed there was nothing to hide by simply showing it. The question had no room to grow into suspicion."
+      },
+      "1": {
+        "read": "You're protecting your privacy, but blocking the question can make it sound like there's a secret.",
+        "alt": "A friend sent me something funny. It does feel like a lot when I get asked every time, though."
+      },
+      "2": {
+        "read": "You returned the question instead of answering. The first one is still open, and now you both feel suspected.",
+        "alt": "Just a friend. Did it bother you? I was a bit curious about yesterday too."
+      }
+    },
+    "msg3": {
+      "0": {
+        "read": "You told the person involved that it was your idea. Uncomfortable, but it gives them a chance to fix it."
+      },
+      "1": {
+        "read": "Congratulations in front, a screenshot behind. The group may take your side while your colleague never learns there's a problem.",
+        "alt": "Congrats! That idea came from me, though, so I'd like my name on it too."
+      },
+      "2": {
+        "read": "There's a thorn between the polite wording and the smile. They may notice the sarcasm before they notice what you want.",
+        "alt": "We built that concept together. Can we take ten minutes today to split the roles?"
+      }
+    },
+    "msg4": {
+      "0": {
+        "read": "By not replying, you let something finished stay finished. Here, silence was a clear answer."
+      },
+      "1": {
+        "read": "It could be missing them, or it could be testing them. With the meaning tucked behind a laugh, they may hear “let's start again.”",
+        "alt": "Thanks for writing. I'm not looking to get back together, though."
+      },
+      "2": {
+        "read": "You wanted your friends' reaction first. A message that took some nerve to send can end up as a show.",
+        "alt": "I can't answer this right now. I'll tell you when I've sorted out how I feel."
+      }
+    },
+    "msg5": {
+      "0": {
+        "read": "You had applied too, and you still congratulated them first. If there was envy, it didn't cover their moment."
+      },
+      "1": {
+        "read": "You covered disappointment with “I didn't want it anyway.” Your friend may wonder if they're allowed to be happy.",
+        "alt": "Congratulations! Honestly I wanted it too, so I'm a bit jealous. But I'm really glad for you."
+      },
+      "2": {
+        "read": "It was phrased as information, but in a happy moment it can sound like marking down the prize.",
+        "alt": "Congratulations! I want to hear all about it. When are you free?"
+      }
+    },
+    "msg6": {
+      "0": {
+        "read": "You didn't invent a reason for the silence and went back to your day. Waiting didn't get to run the afternoon."
+      },
+      "1": {
+        "read": "Even if you were worried, three questions in a row can feel like being hurried.",
+        "alt": "Looks like you're busy. Answer whenever it suits you."
+      },
+      "2": {
+        "read": "You put their stories next to your unread reply and made a case. “I wanted to hear from you” can arrive as a performance review.",
+        "alt": "I was hoping to hear from you. Do you have time to talk this week?"
+      }
+    },
+    "msg7": {
+      "0": {
+        "read": "You said you'd seen it and that you'd like to come. They know exactly what they can do about it."
+      },
+      "1": {
+        "read": "You paid back being left out with another chat. Once it's a contest over who's excluded, there's no place left to say it hurt.",
+        "alt": "I saw the photos. It stung a bit that I didn't know. Count me in next time?"
+      },
+      "2": {
+        "read": "The hurt comes through, but “no one” and “always” send your friends straight into comforting you, and the reason never gets said.",
+        "alt": "I felt left out when I saw you'd all met up. Did something happen?"
+      }
+    },
+    "msg8": {
+      "0": {
+        "read": "You didn't guess, you just asked to hear it. Faced with a heavy opening line, you put their story first."
+      },
+      "1": {
+        "read": "You raced to the end of a story you hadn't heard yet. Now they have to calm you down before they can say it.",
+        "alt": "That makes me a little nervous. Can you tell me what it's about first?"
+      },
+      "2": {
+        "read": "Three days of silence speaks louder than “busy.” They may take it as a no.",
+        "alt": "I'm not ready to talk right now. I'll call you tomorrow evening."
+      }
+    },
+    "social1": {
+      "0": {
+        "read": "You saw your ex's holiday as plain good news. You didn't hold it up against your own past with them."
+      },
+      "1": {
+        "read": "“The life I deserve” may have felt aimed at you. An angry reaction mostly tells them you still mind.",
+        "alt": "Leave no reaction and mute the account for a month"
+      },
+      "2": {
+        "read": "Mutual friends will see that eye roll before your ex does. It says you have something to say without saying it.",
+        "alt": "Tell one close friend, “that post got to me a little”"
+      },
+      "3": {
+        "read": "It looks like shrugging it off, with some distance and some mockery mixed in.",
+        "alt": "Scroll past and plan one thing for yourself today"
+      }
+    },
+    "social2": {
+      "0": {
+        "read": "The post had some bragging in it, and you picked out the part worth congratulating. Their pace isn't your report card."
+      },
+      "1": {
+        "read": "The word “again” may have bothered you more than the promotion. To them it's anger without a reason.",
+        "alt": "Write down which one you envy: the promotion, the car or the recognition"
+      },
+      "2": {
+        "read": "You marked the fake modesty. Even if you're right, under good news it can read as envy.",
+        "alt": "Leave one line of congratulations, or quietly scroll on"
+      },
+      "3": {
+        "read": "It can look like “big deal.” Because it's a joke emoji, it's a put-down that's hard to answer.",
+        "alt": "Write “Congrats, enjoy the drive”"
+      }
+    },
+    "social3": {
+      "0": {
+        "read": "You put a heart on a post aimed at someone unnamed. It may be support, but it can count as a vote for the fight.",
+        "alt": "Ask privately, “did something happen?”"
+      },
+      "1": {
+        "read": "You felt it was about you and answered with anger. Even if it was, in public it looks like a confession.",
+        "alt": "Message them: “If this is about me, please tell me directly”"
+      },
+      "2": {
+        "read": "You stayed out of an accusation with no name on it. You didn't go digging for who it was, either."
+      },
+      "3": {
+        "read": "Enjoying the show came first. Your friend may feel that a rough moment got a laugh.",
+        "alt": "If you're curious, call them instead of commenting"
+      }
+    },
+    "social4": {
+      "0": {
+        "read": "You weren't in the photo, and you still saw a friend's good night. You didn't go looking for why you weren't invited."
+      },
+      "1": {
+        "read": "You may have noticed first that “favorite people” didn't include you. Your friend won't know why a happy post got anger.",
+        "alt": "Comment “Looks fun, call me next time!”"
+      },
+      "2": {
+        "read": "It plays at not caring while showing that you noticed. Your friend could take it as a sneer.",
+        "alt": "Be the one to set a day for just the two of you"
+      },
+      "3": {
+        "read": "It looks like “guess I'm not in it” passed off as a joke. The hurt doesn't arrive, only the awkwardness.",
+        "alt": "Tell that friend you miss seeing them"
+      }
     }
   }
 }

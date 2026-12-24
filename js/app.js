@@ -29,170 +29,17 @@
     });
   }
 
-  // ============================================================
-  // ARCHETYPE DEFINITIONS
-  // ============================================================
-  // 8 Toxic Archetypes (mapped as "verdicts")
-  var ARCHETYPES = {
-    puppeteer:    { emoji: '\uD83C\uDFAD', dims: ['manipulation', 'deflection'] },
-    ghost:        { emoji: '\uD83D\uDC7B', dims: ['avoidance', 'passive_aggression'] },
-    victim:       { emoji: '\uD83D\uDE22', dims: ['deflection', 'volatility'] },
-    prosecutor:   { emoji: '\u2696\uFE0F', dims: ['passive_aggression', 'projection'] },
-    spy:          { emoji: '\uD83D\uDD75\uFE0F', dims: ['surveillance', 'jealousy'] },
-    saboteur:     { emoji: '\uD83D\uDCA3', dims: ['avoidance', 'volatility'] },
-    mirror:       { emoji: '\uD83E\uDE9E', dims: ['projection', 'manipulation'] },
-    thermometer:  { emoji: '\uD83C\uDF21\uFE0F', dims: ['volatility', 'jealousy'] }
-  };
-
-  var DIMENSIONS = [
-    'manipulation', 'passive_aggression', 'deflection',
-    'avoidance', 'jealousy', 'volatility', 'projection', 'surveillance'
-  ];
-
-  var DIM_CSS = {
-    manipulation: 'manipulation',
-    passive_aggression: 'passive-aggression',
-    deflection: 'deflection',
-    avoidance: 'avoidance',
-    jealousy: 'jealousy',
-    volatility: 'volatility',
-    projection: 'projection',
-    surveillance: 'surveillance'
-  };
-
-  // ============================================================
-  // SCENARIO DATA
-  // Phase 1: 8 text message conversations
-  // Each has 3 options, each mapped to dimension scores
-  // ============================================================
-  var TEXT_SCENARIOS = [
-    {
-      id: 'msg1',
-      avatar: '\uD83D\uDE4D',
-      options: [
-        { dims: {} },                                       // understanding (clean)
-        { dims: { manipulation: 2, passive_aggression: 1 } }, // guilt-trip
-        { dims: { avoidance: 2, passive_aggression: 1 } }    // silent treatment
-      ]
-    },
-    {
-      id: 'msg2',
-      avatar: '\uD83D\uDC91',
-      options: [
-        { dims: {} },                                         // open
-        { dims: { deflection: 2, volatility: 1 } },           // defensive
-        { dims: { projection: 2, deflection: 1 } }            // deflect with accusation
-      ]
-    },
-    {
-      id: 'msg3',
-      avatar: '\uD83D\uDCBC',
-      options: [
-        { dims: { volatility: 1 } },                          // confront (mild)
-        { dims: { passive_aggression: 2, manipulation: 1 } },  // gossip
-        { dims: { passive_aggression: 2, deflection: 1 } }     // passive-aggressive email
-      ]
-    },
-    {
-      id: 'msg4',
-      avatar: '\uD83D\uDC94',
-      options: [
-        { dims: { avoidance: 1 } },                           // ignore (mild avoidance)
-        { dims: { manipulation: 2, volatility: 1 } },         // play along
-        { dims: { surveillance: 1, projection: 1 } }           // screenshot to friends
-      ]
-    },
-    {
-      id: 'msg5',
-      avatar: '\uD83C\uDF89',
-      options: [
-        { dims: {} },                                         // celebrate (clean)
-        { dims: { jealousy: 2, projection: 1 } },             // compare
-        { dims: { passive_aggression: 1, jealousy: 1 } }       // minimize
-      ]
-    },
-    {
-      id: 'msg6',
-      avatar: '\uD83D\uDCF1',
-      options: [
-        { dims: {} },                                         // let it go (clean)
-        { dims: { surveillance: 1, volatility: 1 } },         // double text
-        { dims: { volatility: 2, projection: 1 } }             // confront aggressively
-      ]
-    },
-    {
-      id: 'msg7',
-      avatar: '\uD83D\uDCAC',
-      options: [
-        { dims: {} },                                         // ask why (clean)
-        { dims: { manipulation: 2, passive_aggression: 1 } },  // create rival chat
-        { dims: { deflection: 2, manipulation: 1 } }           // play victim
-      ]
-    },
-    {
-      id: 'msg8',
-      avatar: '\uD83D\uDE28',
-      options: [
-        { dims: {} },                                         // mature response (clean)
-        { dims: { volatility: 2, avoidance: 1 } },             // catastrophize
-        { dims: { avoidance: 2, deflection: 1 } }              // avoid
-      ]
-    }
-  ];
-
-  // Phase 2: 4 social media posts
-  // 4 emoji reactions each, mapped to dimensions
-  var SOCIAL_SCENARIOS = [
-    {
-      id: 'social1',
-      avatarEmoji: '\uD83C\uDFD6\uFE0F',
-      reactions: [
-        { emoji: '\uD83D\uDE0D', dims: {} },                           // heart eyes (clean)
-        { emoji: '\uD83D\uDE24', dims: { jealousy: 2, volatility: 1 } },  // angry
-        { emoji: '\uD83D\uDE44', dims: { passive_aggression: 2 } },       // eye roll
-        { emoji: '\uD83D\uDC80', dims: { projection: 1, avoidance: 1 } }  // skull
-      ]
-    },
-    {
-      id: 'social2',
-      avatarEmoji: '\uD83D\uDCAA',
-      reactions: [
-        { emoji: '\uD83D\uDE0D', dims: {} },                                  // genuinely happy
-        { emoji: '\uD83D\uDE24', dims: { jealousy: 2, volatility: 1 } },       // angry/envious
-        { emoji: '\uD83D\uDE44', dims: { passive_aggression: 1, projection: 1 } }, // eye roll
-        { emoji: '\uD83D\uDC80', dims: { manipulation: 1, deflection: 1 } }     // skull (dismissive)
-      ]
-    },
-    {
-      id: 'social3',
-      avatarEmoji: '\uD83D\uDE36',
-      reactions: [
-        { emoji: '\uD83D\uDE0D', dims: { manipulation: 1 } },                  // like it (sus)
-        { emoji: '\uD83D\uDE24', dims: { volatility: 2, projection: 1 } },       // it's about me!
-        { emoji: '\uD83D\uDE44', dims: {} },                                    // eye roll (healthy)
-        { emoji: '\uD83D\uDC80', dims: { passive_aggression: 1, surveillance: 1 } } // dead
-      ]
-    },
-    {
-      id: 'social4',
-      avatarEmoji: '\uD83D\uDC6B',
-      reactions: [
-        { emoji: '\uD83D\uDE0D', dims: {} },                                    // genuinely happy
-        { emoji: '\uD83D\uDE24', dims: { jealousy: 2, surveillance: 1 } },        // angry/jealous
-        { emoji: '\uD83D\uDE44', dims: { passive_aggression: 1, deflection: 1 } },// eye roll
-        { emoji: '\uD83D\uDC80', dims: { avoidance: 1, volatility: 1 } }          // skull
-      ]
-    }
-  ];
-
-  var TOTAL_ROUNDS = TEXT_SCENARIOS.length + SOCIAL_SCENARIOS.length; // 12
+  // Verdict rules and scenario data live in js/verdict.js.
+  var ARCHETYPES = ToxicVerdict.ARCHETYPES;
+  var SCENARIOS = ToxicVerdict.SCENARIOS;
+  var TOTAL_ROUNDS = SCENARIOS.length; // 8 chats + 4 posts
 
   // ============================================================
   // APP STATE
   // ============================================================
   var currentRound = 0;
-  var dimScores = {};
-  var toxicCount = 0; // how many "toxic" (non-clean) answers
+  var choices = [];   // option index per round; memory only, never sent, stored or put in a URL
+  var verdict = null; // what ToxicVerdict.judge made of the choices
 
   // ============================================================
   // DOM HELPERS
@@ -264,10 +111,7 @@
             updateLangLabel(btn);
             preserveLanguageLinks();
             renderCuratedResources();
-            if (lastVerdictPrimary) {
-              updateVerdictText(lastVerdictPrimary);
-              renderBreakdown();
-            }
+            if (verdict) renderVerdict();
           });
         }
         dropdown.classList.remove('open');
@@ -290,8 +134,6 @@
   // ============================================================
   // START
   // ============================================================
-  var lastVerdictPrimary = null;
-
   function initStart() {
     var btn = $('startBtn');
     if (btn) {
@@ -313,9 +155,9 @@
 
   function resetState() {
     currentRound = 0;
-    toxicCount = 0;
-    dimScores = {};
-    DIMENSIONS.forEach(function(d) { dimScores[d] = 0; });
+    choices = [];
+    verdict = null;
+    clearVerdict();
   }
 
   // ============================================================
@@ -329,16 +171,10 @@
     if (!container) return;
     container.innerHTML = '';
 
-    if (idx < TEXT_SCENARIOS.length) {
-      // Phase 1: Text Message
-      updatePhaseLabel('messages');
-      renderTextScenario(container, TEXT_SCENARIOS[idx], idx);
-    } else {
-      // Phase 2: Social Media
-      var sIdx = idx - TEXT_SCENARIOS.length;
-      updatePhaseLabel('social');
-      renderSocialScenario(container, SOCIAL_SCENARIOS[sIdx], idx);
-    }
+    var scenario = SCENARIOS[idx];
+    updatePhaseLabel(scenario.social ? 'social' : 'messages');
+    if (scenario.social) renderSocialScenario(container, scenario, idx);
+    else renderTextScenario(container, scenario, idx);
   }
 
   function updatePhaseLabel(phase) {
@@ -441,12 +277,8 @@
     myBubble.textContent = btn.textContent;
     body.appendChild(myBubble);
 
-    // Apply scores
-    applyDimScores(opt.dims);
-
-    // Determine if toxic
+    choices[roundIdx] = optIdx;
     var isToxic = Object.keys(opt.dims).length > 0;
-    if (isToxic) toxicCount++;
 
     // Show stamp
     setTimeout(function() {
@@ -474,7 +306,7 @@
     // Post header
     var header = document.createElement('div');
     header.className = 'social-post-header';
-    header.innerHTML = '<div class="social-avatar">' + scenario.avatarEmoji + '</div>' +
+    header.innerHTML = '<div class="social-avatar">' + scenario.avatar + '</div>' +
       '<div class="social-user-info">' +
       '<div class="social-username">' + t('scenarios.' + scenario.id + '.username') + '</div>' +
       '<div class="social-handle">' + t('scenarios.' + scenario.id + '.handle') + '</div>' +
@@ -506,13 +338,13 @@
     var reactionBar = document.createElement('div');
     reactionBar.className = 'reaction-bar';
 
-    scenario.reactions.forEach(function(reaction, i) {
+    scenario.options.forEach(function(reaction, i) {
       var btn = document.createElement('button');
       btn.className = 'reaction-btn';
       btn.textContent = reaction.emoji;
       btn.setAttribute('aria-label', reaction.emoji);
       btn.addEventListener('click', function() {
-        handleReaction(postDiv, reactionBar, btn, reaction, roundIdx);
+        handleReaction(postDiv, reactionBar, btn, reaction, roundIdx, i);
       });
       reactionBar.appendChild(btn);
     });
@@ -521,17 +353,14 @@
     container.appendChild(postDiv);
   }
 
-  function handleReaction(postDiv, reactionBar, btn, reaction, roundIdx) {
+  function handleReaction(postDiv, reactionBar, btn, reaction, roundIdx, optIdx) {
     // Disable all
     var allBtns = reactionBar.querySelectorAll('.reaction-btn');
     allBtns.forEach(function(b) { b.classList.add('disabled'); });
     btn.classList.add('selected');
 
-    // Apply scores
-    applyDimScores(reaction.dims);
-
+    choices[roundIdx] = optIdx;
     var isToxic = Object.keys(reaction.dims).length > 0;
-    if (isToxic) toxicCount++;
 
     // Show stamp
     setTimeout(function() {
@@ -547,16 +376,6 @@
         showVerdictScreen();
       }
     }, 1200);
-  }
-
-  // ============================================================
-  // SCORING
-  // ============================================================
-  function applyDimScores(dims) {
-    if (!dims) return;
-    Object.keys(dims).forEach(function(d) {
-      dimScores[d] = (dimScores[d] || 0) + dims[d];
-    });
   }
 
   // ============================================================
@@ -579,145 +398,179 @@
   // ============================================================
   // VERDICT / RESULT
   // ============================================================
-  function updateVerdictText(primary) {
-    var archData = ARCHETYPES[primary];
-    if (!archData) return;
-    var emojiEl = $('resultEmoji');
-    if (emojiEl) emojiEl.textContent = archData.emoji;
-    var titleEl = $('resultTitle');
-    if (titleEl) titleEl.textContent = t('archetypes.' + primary + '.title');
-    var descEl = $('resultDesc');
-    if (descEl) descEl.textContent = t('archetypes.' + primary + '.desc');
-    var defenseEl = $('defenseText');
-    if (defenseEl) defenseEl.textContent = t('archetypes.' + primary + '.defense');
+  function el(tag, className, text) {
+    var node = document.createElement(tag);
+    if (className) node.className = className;
+    if (text !== undefined) node.textContent = text;
+    return node;
+  }
+
+  function setText(id, text) {
+    var node = $(id);
+    if (node) node.textContent = text;
+  }
+
+  function show(id, visible) {
+    var node = $(id);
+    if (node) node.hidden = !visible;
+  }
+
+  // What the hero, the story card and the share text all say.
+  function headline() {
+    var key = verdict.primary || verdict.kind;
+    var emoji = { acquitted: '\uD83D\uDD4A\uFE0F', insufficient: '\uD83D\uDDC2\uFE0F', hung: '\u2696\uFE0F' };
+    return {
+      stamp: t('verdict.' + verdict.kind),
+      emoji: verdict.primary ? ARCHETYPES[verdict.primary].emoji : emoji[verdict.kind],
+      title: t('archetypes.' + key + '.title'),
+      desc: t('archetypes.' + key + '.desc')
+    };
+  }
+
+  // The sentence about the two verdicts that came up together.
+  function pairText() {
+    if (verdict.kind === 'hung') {
+      return verdict.mode === 'many' ? t('reading.many') : t('pairs.' + ToxicVerdict.pairKey(verdict.tied[0], verdict.tied[1]));
+    }
+    if (verdict.kind !== 'guilty') return '';
+    return verdict.second ? t('pairs.' + ToxicVerdict.pairKey(verdict.primary, verdict.second)) : t('reading.secondMany');
+  }
+
+  function situation(answer) {
+    var base = 'scenarios.' + answer.id;
+    if (answer.social) return { who: t(base + '.username'), said: t(base + '.content') };
+    var messages = t(base + '.messages');
+    return { who: t(base + '.name'), said: Array.isArray(messages) ? messages.join('\n') : messages };
+  }
+
+  function answerCard(answer, isEvidence) {
+    var read = 'evidence.' + answer.id + '.' + answer.option;
+    var context = situation(answer);
+    var card = el('article', 'exhibit' + (isEvidence ? '' : ' favor'));
+    card.dataset.answer = answer.id;
+    var said = el('p', 'exhibit-said');
+    said.appendChild(el('strong', '', context.who));
+    said.appendChild(el('span', '', context.said));
+    card.appendChild(said);
+    card.appendChild(el('p', 'exhibit-label', t('reading.mine')));
+    card.appendChild(el('div', 'exhibit-mine' + (answer.social ? ' is-emoji' : ' chat-bubble mine'),
+      answer.social ? SCENARIOS[answer.index].options[answer.option].emoji : t('scenarios.' + answer.id + '.options.' + answer.option)));
+    if (isEvidence) card.appendChild(el('p', 'exhibit-label', t('reading.reads')));
+    card.appendChild(el('p', 'exhibit-text', t(read + '.read')));
+    if (isEvidence) {
+      card.appendChild(el('p', 'exhibit-label', t('reading.instead')));
+      card.appendChild(el('p', 'exhibit-alt', t(read + '.alt')));
+    }
+    return card;
+  }
+
+  function fill(id, answers, isEvidence) {
+    var box = $(id);
+    if (!box) return;
+    box.textContent = '';
+    answers.forEach(function(answer) { box.appendChild(answerCard(answer, isEvidence)); });
+  }
+
+  function countRow(label, count, total) {
+    var row = el('div', 'tox-dimension');
+    var header = el('div', 'tox-dim-header');
+    header.appendChild(el('span', 'tox-dim-name', label));
+    header.appendChild(el('span', 'tox-dim-value', count + ' / ' + total));
+    var track = el('div', 'tox-dim-bar-bg');
+    var bar = el('div', 'tox-dim-bar');
+    bar.style.width = (count / total * 100) + '%';
+    track.appendChild(bar);
+    row.appendChild(header);
+    row.appendChild(track);
+    return row;
+  }
+
+  function renderVerdict() {
+    var v = verdict;
+    var top = headline();
+    var typed = v.kind === 'guilty' || v.kind === 'hung';
+    setText('resultStamp', top.stamp);
+    setText('resultEmoji', top.emoji);
+    setText('resultTitle', top.title);
+    setText('resultDesc', top.desc);
+
+    setText('countValue', v.charged.length + ' / ' + v.total);
+    var meter = $('countFill');
+    if (meter) meter.style.width = (v.charged.length / v.total * 100) + '%';
+
+    // Runner-up or tied verdicts
+    var names = v.kind === 'hung' ? v.tied : v.second ? [v.second] : [];
+    show('pairSection', typed);
+    show('pairLabel', names.length > 0);
+    show('pairNames', names.length > 0);
+    setText('pairLabel', t(v.kind === 'hung' ? 'reading.tied' : 'reading.second'));
+    setText('pairNames', names.map(function(n) { return ARCHETYPES[n].emoji + ' ' + t('archetypes.' + n + '.title'); }).join('  '));
+    setText('pairText', typed ? pairText() : '');
+    var mode = v.mode && v.mode !== 'many' ? t('reading.' + v.mode) : '';
+    setText('pairMode', mode);
+    show('pairMode', !!mode);
+
+    // Evidence, then the answer that does not fit, then the rest
+    show('evidenceSection', v.charged.length > 0);
+    fill('evidenceList', v.exhibits, true);
+    show('restEvidence', v.rest.length > 0);
+    fill('restEvidenceList', v.rest, true);
+    show('oddSection', typed && v.mode !== 'many');
+    fill('oddList', v.odd ? [v.odd] : [], true);
+    show('oddNone', !v.odd);
+    setText('oddNone', t('reading.oddNone'));
+
+    // Who was on the other end
+    show('whereSection', typed);
+    var rows = $('whereRows');
+    if (rows) {
+      rows.textContent = '';
+      ['love', 'friends', 'others'].forEach(function(g) {
+        rows.appendChild(countRow(t('reading.' + g), v.groups[g].hit, v.groups[g].all));
+      });
+    }
+    setText('whereText', v.where ? t('reading.' + v.where) : '');
+
+    // Answers in the person's favour
+    fill('cleanList', v.cleanTop, false);
+    show('cleanNone', v.clean.length === 0);
+    setText('cleanNone', t('reading.cleanNone'));
+    show('restClean', v.cleanRest.length > 0);
+    fill('restCleanList', v.cleanRest, false);
+
+    setText('orderText', t('orders.' + v.order));
+
+    show('habitSection', v.habits.length > 0);
+    var bars = $('habitRows');
+    if (bars) {
+      bars.textContent = '';
+      v.habits.forEach(function(h) { bars.appendChild(countRow(t('dimensions.' + h.dim), h.count, v.charged.length)); });
+    }
+  }
+
+  function clearVerdict() {
+    ['resultStamp', 'resultEmoji', 'resultTitle', 'resultDesc', 'countValue', 'pairNames', 'pairText', 'pairMode', 'oddNone', 'whereText',
+      'orderText', 'evidenceList', 'restEvidenceList', 'oddList', 'whereRows', 'cleanList', 'restCleanList', 'habitRows'].forEach(function(id) { setText(id, ''); });
+    document.querySelectorAll('#answerReading details').forEach(function(d) { d.open = false; });
   }
 
   function showVerdictScreen() {
+    verdict = ToxicVerdict.judge(choices);
+    renderVerdict();
     hideScreen('quiz-screen');
     showScreen('result-screen');
-
-    // Determine dominant archetype
-    var archetypeScores = {};
-    Object.keys(ARCHETYPES).forEach(function(key) {
-      var arch = ARCHETYPES[key];
-      var score = 0;
-      arch.dims.forEach(function(d) {
-        score += dimScores[d] || 0;
-      });
-      archetypeScores[key] = score;
-    });
-
-    var sorted = Object.keys(archetypeScores).sort(function(a, b) {
-      return archetypeScores[b] - archetypeScores[a];
-    });
-
-    var primary = sorted[0];
-    lastVerdictPrimary = primary;
-    updateVerdictText(primary);
-
-    // Overall toxicity percentage (40-90 range for drama)
-    var totalDim = 0;
-    var maxPossible = 0;
-    DIMENSIONS.forEach(function(d) {
-      totalDim += dimScores[d] || 0;
-    });
-    // Max possible ~36 (if every answer is maximally toxic)
-    maxPossible = 36;
-    var rawPct = totalDim / maxPossible * 100;
-    var toxicity = Math.round(35 + (rawPct / 100) * 55);
-    if (toxicity > 92) toxicity = 92;
-    if (toxicity < 35) toxicity = 35;
-
-    // Animate meter
-    var meterFill = $('meterFill');
-    var meterValue = $('meterValue');
-    if (meterFill) {
-      meterFill.style.width = '0%';
-      setTimeout(function() {
-        meterFill.style.width = toxicity + '%';
-      }, 300);
-    }
-    if (meterValue) {
-      animateCounter(meterValue, 0, toxicity, 1200);
-    }
-
-    // Breakdown bars & curated guides
-    renderBreakdown();
     renderCuratedResources();
     preserveLanguageLinks();
 
     window.scrollTo({ top: 0, behavior: 'smooth' });
 
-    // Clean GA4 event without numeric toxicity score leak
+    // Neither the answers nor the verdict go to analytics.
     if (typeof gtag !== 'undefined') {
       gtag('event', 'test_complete', {
         event_category: 'toxic_trait_tribunal',
-        app_name: 'toxic-trait',
-        result_type: primary
+        app_name: 'toxic-trait'
       });
     }
-  }
-
-  function renderBreakdown() {
-    var container = $('breakdownBars');
-    if (!container) return;
-    container.innerHTML = '';
-
-    // Sort dimensions by score
-    var sortedDims = DIMENSIONS.slice().sort(function(a, b) {
-      return (dimScores[b] || 0) - (dimScores[a] || 0);
-    });
-
-    sortedDims.forEach(function(dim) {
-      var score = dimScores[dim] || 0;
-      // Max single dim ~8
-      var pct = Math.min(Math.round((score / 8) * 100), 100);
-
-      var row = document.createElement('div');
-      row.className = 'tox-dimension';
-
-      var header = document.createElement('div');
-      header.className = 'tox-dim-header';
-
-      var name = document.createElement('span');
-      name.className = 'tox-dim-name';
-      name.textContent = t('dimensions.' + dim);
-
-      var value = document.createElement('span');
-      value.className = 'tox-dim-value';
-      value.textContent = pct + '%';
-
-      header.appendChild(name);
-      header.appendChild(value);
-
-      var barBg = document.createElement('div');
-      barBg.className = 'tox-dim-bar-bg';
-      var bar = document.createElement('div');
-      bar.className = 'tox-dim-bar ' + (DIM_CSS[dim] || dim);
-
-      row.appendChild(header);
-      barBg.appendChild(bar);
-      row.appendChild(barBg);
-      container.appendChild(row);
-
-      // Animate
-      setTimeout(function() {
-        bar.style.width = pct + '%';
-      }, 400);
-    });
-  }
-
-  function animateCounter(el, from, to, duration) {
-    var start = performance.now();
-    function tick(now) {
-      var elapsed = now - start;
-      var progress = Math.min(elapsed / duration, 1);
-      var eased = 1 - Math.pow(1 - progress, 3);
-      var current = Math.round(from + (to - from) * eased);
-      el.textContent = current + '%';
-      if (progress < 1) requestAnimationFrame(tick);
-    }
-    requestAnimationFrame(tick);
   }
 
   // ============================================================
@@ -832,19 +685,32 @@
     });
   }
 
-  function generateStoryCard() {
-    var primary = lastVerdictPrimary || 'puppeteer';
-    var archData = ARCHETYPES[primary];
-    var canvas = document.getElementById('share-canvas');
-    if (!canvas) {
-      canvas = document.createElement('canvas');
-      canvas.id = 'share-canvas';
-      canvas.style.display = 'none';
-      document.body.appendChild(canvas);
-    }
+  // Splits at spaces, or between characters where a line has none (Chinese, Japanese).
+  function wrapLines(ctx, text, maxWidth) {
+    var lines = [];
+    var line = '';
+    text.split(/(\s+)/).forEach(function(part) {
+      var pieces = ctx.measureText(part).width > maxWidth || /[\u3040-\u30ff\u4e00-\u9fff]/.test(part) ? Array.from(part) : [part];
+      pieces.forEach(function(piece) {
+        var noStart = /^[\u3001\u3002\uff0c\uff01\uff1f\uff1a\uff1b\u300d\u300f\u201d\u2019\u30fc\u3063\u3083\u3085\u3087\u30c3\u30e3\u30e5\u30e7)]$/.test(piece);
+        if (line.trim() && !noStart && ctx.measureText(line + piece).width > maxWidth) {
+          lines.push(line.trim());
+          line = '';
+        }
+        line += piece;
+      });
+    });
+    if (line.trim()) lines.push(line.trim());
+    return lines;
+  }
+
+  function drawStoryCard() {
+    var top = headline();
+    var canvas = document.createElement('canvas');
     canvas.width = 1080;
     canvas.height = 1920;
     var ctx = canvas.getContext('2d');
+    var family = ' -apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans KR", "Noto Sans Devanagari", sans-serif';
 
     var grad = ctx.createLinearGradient(0, 0, 1080, 1920);
     grad.addColorStop(0, '#0f0a1e');
@@ -852,57 +718,53 @@
     grad.addColorStop(1, '#2b0d26');
     ctx.fillStyle = grad;
     ctx.fillRect(0, 0, 1080, 1920);
-
     ctx.textAlign = 'center';
-    ctx.fillStyle = '#c084fc';
-    ctx.font = 'bold 34px -apple-system, BlinkMacSystemFont, sans-serif';
-    ctx.fillText('DOPABRAIN · TOXIC TRAIT TRIBUNAL', 540, 190);
 
-    ctx.font = '150px sans-serif';
-    ctx.fillText(archData.emoji, 540, 440);
+    var y = 0;
+    function block(text, font, color, lineHeight, gap) {
+      if (!text) return;
+      ctx.font = font + family;
+      ctx.fillStyle = color;
+      wrapLines(ctx, text, 860).forEach(function(line) {
+        y += lineHeight;
+        ctx.fillText(line, 540, y);
+      });
+      y += gap;
+    }
 
-    ctx.fillStyle = '#ffffff';
-    ctx.font = 'bold 58px -apple-system, BlinkMacSystemFont, sans-serif';
-    ctx.fillText(t('archetypes.' + primary + '.title'), 540, 580);
-
-    ctx.fillStyle = '#e2e8f0';
-    ctx.font = '600 32px -apple-system, BlinkMacSystemFont, sans-serif';
-    var words = t('archetypes.' + primary + '.desc').split(' ');
-    var lines = [];
-    var cur = '';
-    words.forEach(function(w) {
-      var test = cur ? cur + ' ' + w : w;
-      if (ctx.measureText(test).width > 840 && cur) {
-        lines.push(cur);
-        cur = w;
-      } else {
-        cur = test;
-      }
-    });
-    if (cur) lines.push(cur);
-    lines.slice(0, 7).forEach(function(line, i) {
-      ctx.fillText(line, 540, 700 + i * 54);
-    });
+    y = 170;
+    block(t('app.title'), 'bold 42px', '#c084fc', 54, 210);
+    ctx.font = '190px sans-serif';
+    ctx.fillText(top.emoji, 540, y + 40);
+    y += 110;
+    block(top.stamp, 'bold 40px', '#fb7185', 54, 14);
+    block(top.title, 'bold 72px', '#ffffff', 88, 40);
+    block(top.desc, '600 42px', '#e2e8f0', 62, 70);
+    block(t('reading.count') + '  ' + verdict.charged.length + ' / ' + verdict.total, 'bold 42px', '#c084fc', 58, 46);
+    block(pairText(), '600 42px', '#e2e8f0', 62, 0);
+    canvas.dataset.bottom = String(y);
 
     ctx.fillStyle = 'rgba(255,255,255,0.72)';
-    ctx.font = '600 30px -apple-system, BlinkMacSystemFont, sans-serif';
-    ctx.fillText('dopabrain.com/toxic-trait', 540, 1740);
+    ctx.font = '600 30px' + family;
+    ctx.fillText('dopabrain.com/toxic-trait', 540, 1790);
+    return canvas;
+  }
 
+  function generateStoryCard() {
+    if (!verdict) return;
     try {
       var a = document.createElement('a');
-      a.download = 'toxic-trait-' + primary + '.png';
-      a.href = canvas.toDataURL('image/png');
+      a.download = 'toxic-trait.png';
+      a.href = drawStoryCard().toDataURL('image/png');
       document.body.appendChild(a);
       a.click();
       a.remove();
-      showCopiedMsg();
     } catch (e) {}
 
     if (typeof gtag !== 'undefined') {
       gtag('event', 'save_image', {
         event_category: 'toxic_trait_tribunal',
         app_name: 'toxic-trait',
-        result_type: primary,
         save_surface: 'result_story_1080x1920'
       });
     }
@@ -917,12 +779,9 @@
     var twitterBtn = $('shareTwitterBtn');
     if (twitterBtn) {
       twitterBtn.addEventListener('click', function() {
-        var primary = lastVerdictPrimary || 'puppeteer';
-        var archData = ARCHETYPES[primary];
-        var shareTemplate = t('share.text');
-        if (shareTemplate === 'share.text') shareTemplate = 'The Tribunal found me guilty: {trait} {emoji} What\'s your verdict?';
-        var traitTitle = t('archetypes.' + primary + '.title');
-        var text = fmt(shareTemplate, { trait: traitTitle, emoji: archData.emoji });
+        if (!verdict) return;
+        var top = headline();
+        var text = verdict.primary ? fmt(t('share.text'), { trait: top.title, emoji: top.emoji }) : t('share.' + verdict.kind);
 
         var url = encodeURIComponent(getShareUrl());
         var tweetText = encodeURIComponent(text);
