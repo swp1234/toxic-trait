@@ -145,6 +145,8 @@
             app_name: 'toxic-trait'
           });
         }
+        // The guide and footer step aside until the verdict, so they do not jump with every question.
+        document.body.classList.add('playing');
         hideScreen('start-screen');
         showScreen('quiz-screen');
         renderRound(0);
@@ -517,6 +519,7 @@
     fill('restEvidenceList', v.rest, true);
     show('oddSection', typed && v.mode !== 'many');
     fill('oddList', v.odd ? [v.odd] : [], true);
+    show('oddNote', !!v.odd);
     show('oddNone', !v.odd);
     setText('oddNone', t('reading.oddNone'));
 
@@ -558,6 +561,7 @@
     verdict = ToxicVerdict.judge(choices);
     renderVerdict();
     hideScreen('quiz-screen');
+    document.body.classList.remove('playing');
     showScreen('result-screen');
     renderCuratedResources();
     preserveLanguageLinks();

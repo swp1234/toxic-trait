@@ -1,6 +1,6 @@
 {
   "meta": {
-    "title": "Pengadilan Sifat Toksik | DopaBrain",
+    "title": "Tes Sifat Toksik - Kebiasaanmu Saat Berkirim Pesan | DopaBrain",
     "description": "Pesanmu telah dipanggil. Pengadilan akan memeriksa perilaku pesanmu untuk mengungkap sifat toksikmu."
   },
   "a11y": {
@@ -204,11 +204,11 @@
     },
     "acquitted": {
       "title": "Kasus Ditutup",
-      "desc": "Tidak satu pun dari 12 jawabanmu diterima sebagai bukti. Kamu bertanya, memberi selamat, dan membiarkan hal lewat, sampai jaksa menutup mapnya pelan-pelan."
+      "desc": "Tidak satu pun dari 12 jawabanmu menunjukkan kebiasaan, jadi tidak ada bukti. Kamu bertanya, memberi selamat, dan membiarkan hal lewat, sampai jaksa menutup mapnya pelan-pelan."
     },
     "insufficient": {
       "title": "Bukti Tidak Cukup",
-      "desc": "Hanya satu atau dua jawaban yang jadi bukti. Itu terlalu sedikit untuk memberi nama tipe, jadi Pengadilan mengembalikannya dan pergi makan siang."
+      "desc": "Hanya satu atau dua jawaban yang menunjukkan kebiasaan dan jadi bukti. Itu terlalu sedikit untuk memberi nama tipe, jadi Pengadilan mengembalikannya dan pergi makan siang."
     },
     "hung": {
       "title": "Juri Tidak Sepakat",
@@ -251,35 +251,27 @@
     "hspTest": "Tes HSP"
   },
   "about": {
-    "summaryTitle": "Panduan Toxic Trait: Pertahanan Relasi & FAQ",
-    "scienceDesc": "Konflik relasional memicu mekanisme pertahanan bawah sadar. Seperti diuraikan Anna Freud dan George Vaillant, ghosting dan manipulasi rasa bersalah adalah perisai pelindung diri yang kerap menjadi racun dalam komunikasi digital.",
-    "boundary": "Batasan Mawas Diri: Uji ini adalah sarana refleksi santai mengenai kebiasaan berkirim pesan dan bukan diagnosis klinis.",
-    "archetypesHeading": "Delapan Pola Pertahanan Komunikasi",
-    "typePuppeteer": "Si Dalang (The Puppeteer):",
-    "descPuppeteer": "Manipulasi halus dan beban rasa bersalah demi mengendalikan alur percakapan.",
-    "typeGhost": "Si Hantu (The Ghost):",
-    "descGhost": "Menghindar, membiarkan pesan terbaca (read), dan lenyap saat konflik muncul.",
-    "typeVictim": "Si Korban (The Victim):",
-    "descVictim": "Menolak tanggung jawab dan selalu memposisikan diri sebagai pihak yang dirugikan.",
-    "typeProsecutor": "Si Jaksa (The Prosecutor):",
-    "descProsecutor": "Mengingat detail kesalahan masa lalu dan mengungkitnya dalam setiap debat.",
-    "typeSpy": "Si Mata-mata (The Spy):",
-    "descSpy": "Pengawasan berlebih terhadap status online, pengikut, dan jejak medsos orang lain.",
-    "typeSaboteur": "Si Penyabot (The Saboteur):",
-    "descSaboteur": "Menghancurkan hubungan baik lebih awal karena rasa takut akan ditinggalkan.",
-    "typeMirror": "Si Cermin (The Mirror):",
-    "descMirror": "Langsung membalikkan tuduhan dan mengkritik balik saat ditegur.",
-    "typeThermometer": "Si Termometer (The Thermometer):",
-    "descThermometer": "Perubahan emosi ekstrem yang langsung membekukan suasana perbincangan.",
-    "faqTitle": "Pertanyaan yang Sering Diajukan (FAQ)",
-    "faq1Q": "Q: Mengapa sifat beracun dalam komunikasi muncul?",
-    "faq1A": "A: Berakar dari mekanisme pertahanan ego untuk menghindari rasa malu atau penolakan.",
-    "faq2Q": "Q: Apakah mengenali sifat ini membantu hubungan?",
-    "faq2A": "A: Ya. Memahami pola penghindaran memungkinkan terciptanya komunikasi yang jujur.",
-    "faq3Q": "Q: Apakah ini penilaian medis klinis?",
-    "faq3A": "A: Bukan. Ini adalah panduan edukatif refleksi kebiasaan bertukar pesan.",
-    "faq4Q": "Q: Apakah riwayat pilihan saya disimpan?",
-    "faq4A": "A: Tidak pernah. Seluruh kalkulasi diproses lokal di peramban Anda.",
+    "summaryTitle": "Tentang Pengadilan: Cara Vonis Ditentukan & Tanya Jawab",
+    "howItWorks": "Pengadilan membaca 12 jawabanmu satu per satu: 8 obrolan dan 4 postingan. Setiap jawaban yang menunjukkan kebiasaan yang mudah disalahartikan dihitung sebagai bukti. Sisanya meringankanmu. Tanpa bukti berarti tidak bersalah, dan satu atau dua bukti belum cukup untuk menyebut tipe. Mulai dari tiga, setiap bukti menambah poin untuk kebiasaan yang terlihat, lalu tipe dengan poin tertinggi menjadi vonis. Kalau poinnya sama, dipilih tipe yang didukung lebih banyak jawaban. Kalau itu juga sama, kami tulis seri.",
+    "boundary": "Ini cara santai untuk melihat kebiasaanmu berkirim pesan. Tes ini tidak mendiagnosis kepribadian atau kesehatan mental. Adegannya rekaan, jadi pesan yang benar-benar kamu kirim bisa berbeda.",
+    "archetypesHeading": "Jawaban yang dihitung oleh delapan vonis",
+    "faqTitle": "Pertanyaan yang Sering Diajukan",
+    "faq1Q": "Q: Jawaban seperti apa yang jadi bukti?",
+    "faq1A": "A: Jawaban yang mudah ditangkap berbeda oleh lawan bicara. Setiap pertanyaan punya satu jawaban yang tidak dihitung. Besarnya poin adalah aturan buatan DopaBrain untuk permainan ini, bukan skala yang sudah diuji lewat penelitian.",
+    "faq2Q": "Q: Hasilnya bisa dipakai untuk apa?",
+    "faq2A": "A: Pilih satu jawaban dari daftar bukti, lalu baca bersama saran penggantinya. Kamu yang mengenal orang dan situasinya, jadi pesan yang benar-benar dikirim tetap keputusanmu.",
+    "faq3Q": "Q: Kalau bersalah, berarti aku orang yang toxic?",
+    "faq3A": "A: Tidak. Artinya satu jenis kebiasaan paling sering muncul di jawaban yang kamu pilih kali ini. Ini juga bukan diagnosis medis.",
+    "faq4Q": "Q: Apakah jawabanku disimpan?",
+    "faq4A": "A: Tidak. Jawaban dan vonis hanya dihitung di browser ini dan hilang saat kamu mulai lagi atau menutup halaman. Statistik kunjungan dan tombol juga tidak memuat jawaban atau vonismu.",
+    "descPuppeteer": "Menghitung jawaban yang memancing lewat sindiran halus atau membuat orang lain merasa bersalah, dan jawaban yang mencari alasan atau kesalahan di tempat lain.",
+    "descGhost": "Menghitung jawaban yang jadi irit bicara atau menjauh, dan jawaban yang menunjukkan rasa kesal secara tidak langsung.",
+    "descVictim": "Menghitung jawaban yang mencari alasan atau kesalahan di tempat lain, dan jawaban yang membiarkan emosi langsung meledak.",
+    "descProsecutor": "Menghitung jawaban yang menunjukkan rasa kesal secara tidak langsung, dan jawaban yang mengembalikan rasa tidak nyaman sebagai tuduhan.",
+    "descSpy": "Menghitung jawaban yang mengecek apa yang sedang dilakukan orang lain, dan jawaban yang membandingkan kabar orang lain dengan diri sendiri.",
+    "descSaboteur": "Menghitung jawaban yang jadi irit bicara atau menjauh, dan jawaban yang membiarkan emosi langsung meledak.",
+    "descMirror": "Menghitung jawaban yang mengembalikan rasa tidak nyaman sebagai tuduhan, dan jawaban yang memancing lewat sindiran halus atau membuat orang lain merasa bersalah.",
+    "descThermometer": "Menghitung jawaban yang membiarkan emosi langsung meledak, dan jawaban yang membandingkan kabar orang lain dengan diri sendiri.",
     "reviewDate": "Terakhir diperbarui: Desember 2026",
     "reviewTeam": "Redaksi DopaBrain"
   },
@@ -299,8 +291,8 @@
     }
   },
   "reading": {
-    "count": "Jawaban yang jadi bukti",
-    "countNote": "Ini hanya hitungan dari 12 jawaban yang kamu pilih, bukan skor kepribadian.",
+    "count": "Jawaban yang menunjukkan kebiasaan",
+    "countNote": "Dari 12 jawabanmu, ini menghitung semua yang menunjukkan kebiasaan apa pun yang mudah disalahartikan. Ini bukan skor kepribadian.",
     "pair": "Yang muncul bersamaan",
     "clear": "Putusan ini unggul cukup jauh dari yang berikutnya.",
     "close": "Putusan berikutnya menempel ketat. Satu atau dua jawaban berbeda bisa mengubah namanya.",
@@ -309,12 +301,13 @@
     "second": "Putusan terdekat kedua",
     "tied": "Putusan dengan skor sama",
     "secondMany": "Beberapa putusan seri di posisi kedua, jadi tidak ada yang dipilih.",
-    "evidence": "Jawabanmu yang jadi bukti",
+    "evidence": "Jawabanmu yang menunjukkan kebiasaan",
     "mine": "Jawabanmu",
     "reads": "Bisa terdengar seperti ini",
     "instead": "Yang bisa dicoba sebagai gantinya",
-    "odd": "Bukti yang mengarah ke tempat lain",
-    "oddNone": "Semua jawaban yang jadi bukti berkaitan dengan putusan ini. Situasinya berganti, tapi caramu menunjukkan rasa tidak nyaman tetap mirip.",
+    "odd": "Jawaban yang menunjukkan kebiasaan lain",
+    "oddNote": "Kebiasaan ini bukan yang menentukan putusan, tapi jawabannya tetap masuk hitungan di bagian atas.",
+    "oddNone": "Semua jawaban yang menunjukkan kebiasaan berkaitan dengan putusan ini. Situasinya berganti, tapi caramu menunjukkan rasa tidak nyaman tetap mirip.",
     "where": "Siapa di seberang sana",
     "love": "Pasangan, gebetan, mantan",
     "friends": "Teman",
@@ -325,10 +318,10 @@
     "clean": "Yang meringankan",
     "cleanNone": "Tidak ada jawaban yang bisa meringankan. Kalau kamu sengaja memilih yang paling pedas, kamu layak dapat piala akting. Kalau tidak, pinjam satu saja dari pilihan pengganti di atas.",
     "order": "Saran Pengadilan",
-    "more": "Lihat bukti lainnya",
+    "more": "Lihat jawaban lain yang menunjukkan kebiasaan",
     "moreClean": "Lihat jawaban lain yang meringankan",
     "dims": "Hitungan per kebiasaan",
-    "dimsNote": "Berapa jawaban yang jadi bukti menunjukkan tiap kebiasaan. Satu jawaban bisa masuk ke dua kebiasaan."
+    "dimsNote": "Berapa dari jawaban itu yang menunjukkan tiap kebiasaan. Satu jawaban bisa masuk ke dua kebiasaan."
   },
   "pairs": {
     "puppeteer_ghost": "Saat kecewa, kamu lebih dulu membuat orang merasa bersalah, lalu diam kalau tidak mempan. Dia harus menebak dua kali salahnya apa.",

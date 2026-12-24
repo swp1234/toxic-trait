@@ -600,6 +600,9 @@ header {
   margin: 0 auto;
 }
 
+/* ===== During the questions ===== */
+body.playing :is(.about-section, .curated-resources-card, .cp-section, footer) { display: none !important; }
+
 /* ===== Reading of the answers ===== */
 #answerReading [hidden] { display: none !important; }
 .reading-card {
@@ -612,6 +615,7 @@ header {
 .reading-title { font-size: 17px; font-weight: 700; color: var(--text); margin-bottom: 12px; line-height: 1.4; }
 .reading-lead { font-size: 15px; line-height: 1.7; color: var(--text); overflow-wrap: anywhere; }
 .reading-note { font-size: 13px; line-height: 1.6; color: var(--text-muted); margin-top: 10px; }
+#oddNote { margin: 0 0 14px; }
 .count-head { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; }
 .count-head .reading-title { min-width: 0; }
 .count-value { flex-shrink: 0; font-size: 26px; font-weight: 800; color: var(--t-accent-ink, var(--primary)); font-variant-numeric: tabular-nums; }

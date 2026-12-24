@@ -1,6 +1,6 @@
 {
   "meta": {
-    "title": "Toksik Özellik Mahkemesi | DopaBrain",
+    "title": "Toksik Özellik Testi - Mesajların senin hakkında ne diyor? | DopaBrain",
     "description": "Mesajlarına celp çıkarıldı. Mahkeme mesajlaşma davranışını inceleyerek toksik özelliğini açığa çıkaracak."
   },
   "a11y": {
@@ -204,11 +204,11 @@
     },
     "acquitted": {
       "title": "Dava düştü",
-      "desc": "12 cevabından hiçbiri delil sayılmadı. Sordun, kutladın, olduğu gibi bıraktın; savcı da sonunda dosyayı sessizce kapattı."
+      "desc": "12 cevabının hiçbirinde bir alışkanlık görülmedi, yani delil yok. Sordun, kutladın, olduğu gibi bıraktın; savcı da sonunda dosyayı sessizce kapattı."
     },
     "insufficient": {
       "title": "Delil yetersiz",
-      "desc": "Yalnızca bir iki cevap delil sayıldı. Bir tip adı koymak için bu az, o yüzden mahkeme cevaplarını geri veriyor ve öğle arasına çıkıyor."
+      "desc": "Yalnızca bir iki cevapta alışkanlık görüldü ve bunlar delil sayıldı. Bir tip adı koymak için bu az, o yüzden mahkeme cevaplarını geri veriyor ve öğle arasına çıkıyor."
     },
     "hung": {
       "title": "Jüri anlaşamadı",
@@ -251,35 +251,27 @@
     "hspTest": "HSP Hassasiyet Testi"
   },
   "about": {
-    "summaryTitle": "Toksik Özellikler Rehberi: İletişim Savunmaları & SSS",
-    "scienceDesc": "İlişkisel çatışmalar bilinçdışı savunma mekanizmalarını harekete geçirir. Anna Freud ve George Vaillant'ın açıkladığı gibi yanıtsız bırakma (ghosting) ve suçluluk hissettirme, incinmeye karşı gelişen ancak dijital sohbette toksikleşen tepkilerdir.",
-    "boundary": "Öz-Farkındalık Sınırı: Bu test mesajlaşma alışkanlıklarını hicveden eğitici bir öz-değerlendirmedir, tıbbi kişilik bozukluğu tanısı koymaz.",
-    "archetypesHeading": "Sekiz İletişim Savunması Arketipleri",
-    "typePuppeteer": "Kuklacı (The Puppeteer):",
-    "descPuppeteer": "İnce manipülasyon ve suçluluk duygusu yaratarak konuşmayı yönetme eğilimi.",
-    "typeGhost": "Hayalet (The Ghost):",
-    "descGhost": "Gerginlik anında görüldü atıp ortadan kaybolan kaçıngan tavır.",
-    "typeVictim": "Kurban (The Victim):",
-    "descVictim": "Tüm sorumluluğu reddedip sürekli haksızlığa uğradığını düşünen tutum.",
-    "typeProsecutor": "Savcı (The Prosecutor):",
-    "descProsecutor": "Geçmişteki tüm hataların çetelesini tutup tartışmalarda kanıt sunan yaklaşım.",
-    "typeSpy": "Ajan (The Spy):",
-    "descSpy": "Çevrimiçi durumları, takipçileri ve sosyal medya hareketlerini takıntılı izleme.",
-    "typeSaboteur": "Sabotajcı (The Saboteur):",
-    "descSaboteur": "Terk edilme korkusuyla iyi giden ilişkileri erkenden berhava etme eğilimi.",
-    "typeMirror": "Ayna (The Mirror):",
-    "descMirror": "Kendisine yöneltilen her eleştiriyi anında karşı tarafa yansıtıp suçu savuşturma.",
-    "typeThermometer": "Termometre (The Thermometer):",
-    "descThermometer": "Tek bir mesajla aşırı parlayıp ilişki atmosferini donduran duygusal dalgalanma.",
-    "faqTitle": "Sıkça Sorulan Sorular (SSS)",
-    "faq1Q": "Q: Bu toksik tepkiler neden ortaya çıkar?",
-    "faq1A": "A: Reddedilme ve yetersizlik duygularından korunmak için geliştirilen bilinçdışı benlik savunmalarıdır.",
-    "faq2Q": "Q: Bu kalıpları fark etmek iletişimi düzeltir mi?",
-    "faq2A": "A: Evet. Kaçma veya suçlama refleksini fark etmek, şeffaf ve yapıcı iletişimin yolunu açar.",
-    "faq3Q": "Q: Bu bir psikiyatrik değerlendirme midir?",
-    "faq3A": "A: Hayır. Günlük dijital yazışma reflekslerini anlamaya dönük eğitici bir araçtır.",
-    "faq4Q": "Q: Mesaj tercihlerim sunucuya iletiliyor mu?",
-    "faq4A": "A: Asla. Tüm değerlendirme sadece tarayıcınızda yerel olarak gerçekleşir.",
+    "summaryTitle": "Mahkeme Rehberi: Karar Nasıl Veriliyor ve Sık Sorulanlar",
+    "howItWorks": "Mahkeme 12 cevabını tek tek okur: 8 sohbet ve 4 gönderi. Yanlış anlaşılması kolay bir alışkanlığın göründüğü her cevap delil sayılır. Kalanlar lehine yazılır. Delil yoksa suçsuzsun; bir iki delil ise tip adı vermeye yetmez. Üç delilden itibaren her delil, gösterdiği alışkanlığa puan ekler ve en çok puanı alan tip karar olur. Puanlar eşitse daha çok cevaba dayanan tip seçilir. O da eşitse berabere yazarız.",
+    "boundary": "Bu, mesajlaşma alışkanlıklarına eğlenceli bir bakış. Kişiliğine ya da ruh sağlığına tanı koymaz. Sahneler kurgu olduğu için gerçekte göndereceğin mesaj farklı olabilir.",
+    "archetypesHeading": "Sekiz kararın saydığı cevaplar",
+    "faqTitle": "Sıkça Sorulan Sorular",
+    "faq1Q": "Q: Hangi cevaplar delil oluyor?",
+    "faq1A": "A: Karşındakinin kolayca başka türlü anlayabileceği cevaplar. Her soruda delil sayılmayan bir cevap var. Hangi cevabın kaç puan getireceği DopaBrain'in bu oyun için koyduğu bir kural; araştırmayla sınanmış bir ölçek değil.",
+    "faq2Q": "Q: Sonucu nasıl kullanabilirim?",
+    "faq2A": "A: Delillerden bir cevap seç ve altında önerilen cevapla yan yana oku. Kişiyi ve durumu bilen sensin, gerçekte ne göndereceğine de sen karar verirsin.",
+    "faq3Q": "Q: Suçlu çıkmam toksik biri olduğum anlamına mı geliyor?",
+    "faq3A": "A: Hayır. Bu sefer seçtiğin cevaplarda bir alışkanlığın diğerlerinden daha çok göründüğü anlamına geliyor. Tıbbi bir tanı da değil.",
+    "faq4Q": "Q: Cevaplarım kaydediliyor mu?",
+    "faq4A": "A: Hayır. Cevapların ve karar yalnızca bu tarayıcıda hesaplanır, yeniden başladığında ya da sayfayı kapattığında silinir. Ziyaret ve düğme istatistiklerinde de cevapların ve karar yer almaz.",
+    "descPuppeteer": "Ne istediğini ima eden ya da karşındakini suçlu hissettiren cevaplarla sebebi ya da suçu başka yerde arayan cevapları sayar.",
+    "descGhost": "Sözü kısa kesen ya da uzaklaşan cevaplarla kırgınlığı dolaylı yoldan gösteren cevapları sayar.",
+    "descVictim": "Sebebi ya da suçu başka yerde arayan cevaplarla duyguların bir anda parladığı cevapları sayar.",
+    "descProsecutor": "Kırgınlığı dolaylı yoldan gösteren cevaplarla rahatsızlığı suçlama olarak geri veren cevapları sayar.",
+    "descSpy": "Karşındakinin ne yaptığını kontrol eden cevaplarla başkalarının haberlerini kendinle kıyaslayan cevapları sayar.",
+    "descSaboteur": "Sözü kısa kesen ya da uzaklaşan cevaplarla duyguların bir anda parladığı cevapları sayar.",
+    "descMirror": "Rahatsızlığı suçlama olarak geri veren cevaplarla ne istediğini ima eden ya da karşındakini suçlu hissettiren cevapları sayar.",
+    "descThermometer": "Duyguların bir anda parladığı cevaplarla başkalarının haberlerini kendinle kıyaslayan cevapları sayar.",
     "reviewDate": "Son güncelleme: Aralık 2026",
     "reviewTeam": "DopaBrain editörlüğü"
   },
@@ -299,8 +291,8 @@
     }
   },
   "reading": {
-    "count": "Delil sayılan cevaplar",
-    "countNote": "Bu, seçtiğin 12 cevap içinden yapılan düz bir sayım. Kişilik puanı değil.",
+    "count": "Alışkanlık görülen cevaplar",
+    "countNote": "12 cevabın içinden, yanlış anlaşılması kolay herhangi bir alışkanlığın göründüğü bütün cevapları saydık. Kişilik puanı değil.",
     "pair": "Birlikte görünenler",
     "clear": "Bu karar, bir sonrakinin belirgin biçimde önünde bitti.",
     "close": "Bir sonraki karar hemen arkasındaydı. Bir iki cevap farklı olsa isim değişebilirdi.",
@@ -309,12 +301,13 @@
     "second": "İkinci en yakın karar",
     "tied": "Aynı puanı alan kararlar",
     "secondMany": "İkinci sırada birkaç karar eşitlendi, bu yüzden biri seçilmedi.",
-    "evidence": "Delil sayılan cevapların",
+    "evidence": "Alışkanlık görülen cevapların",
     "mine": "Senin cevabın",
     "reads": "Şöyle anlaşılabilir",
     "instead": "Yerine şunu deneyebilirsin",
-    "odd": "Başka yönü gösteren delil",
-    "oddNone": "Delil sayılan bütün cevaplar bu kararla bağlantılı. Durumlar değişse de rahatsızlığını gösterme biçimin benzer kaldı.",
+    "odd": "Başka bir alışkanlık görülen cevap",
+    "oddNote": "Kararı belirleyen alışkanlık bu değil, ama bu cevap da en üstteki sayıya dahil.",
+    "oddNone": "Alışkanlık görülen bütün cevaplar bu kararla bağlantılı. Durumlar değişse de rahatsızlığını gösterme biçimin benzer kaldı.",
     "where": "Karşında kim vardı",
     "love": "Sevgili, hoşlandığın kişi, eski",
     "friends": "Arkadaşlar",
@@ -325,10 +318,10 @@
     "clean": "Lehine olanlar",
     "cleanNone": "Lehine yazılacak bir cevap çıkmadı. En sert cevapları bilerek seçtiysen oyunculuk ödülü senin. Değilse yukarıdaki alternatiflerden yalnızca birini ödünç al.",
     "order": "Mahkemenin önerisi",
-    "more": "Diğer delilleri gör",
+    "more": "Alışkanlık görülen diğer cevapları gör",
     "moreClean": "Lehine olan diğer cevapları gör",
     "dims": "Alışkanlığa göre sayım",
-    "dimsNote": "Delil sayılan cevapların kaçında bu alışkanlığın göründüğünü saydık. Bir cevap iki alışkanlığa birden girebilir."
+    "dimsNote": "Bu cevapların kaçında hangi alışkanlığın göründüğünü saydık. Bir cevap iki alışkanlığa birden girebilir."
   },
   "pairs": {
     "puppeteer_ghost": "Hayal kırıklığında önce karşındakine suçluluk hissettiriyor, işe yaramazsa susuyorsun. O da neyi yanlış yaptığını iki kez tahmin etmek zorunda kalıyor.",

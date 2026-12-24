@@ -1,6 +1,6 @@
 {
   "meta": {
-    "title": "Tribunal de Rasgos Tóxicos | DopaBrain",
+    "title": "Test de rasgos tóxicos - lo que dicen tus mensajes | DopaBrain",
     "description": "Tus mensajes han sido citados. El Tribunal examinará tu comportamiento en mensajes para revelar tu rasgo tóxico."
   },
   "a11y": {
@@ -204,11 +204,11 @@
     },
     "acquitted": {
       "title": "Caso archivado",
-      "desc": "Ninguna de tus 12 respuestas se admitió como prueba. Preguntaste, felicitaste y dejaste pasar las cosas, hasta que la fiscalía cerró la carpeta en silencio."
+      "desc": "Ninguna de tus 12 respuestas mostró un hábito, así que no hay pruebas. Preguntaste, felicitaste y dejaste pasar las cosas, hasta que la fiscalía cerró la carpeta en silencio."
     },
     "insufficient": {
       "title": "Pruebas insuficientes",
-      "desc": "Solo una o dos respuestas se admitieron como prueba. Es muy poco para ponerte un nombre, así que el Tribunal te las devuelve y se va a almorzar."
+      "desc": "Solo una o dos respuestas mostraron un hábito y sirvieron de prueba. Es muy poco para ponerte un nombre, así que el Tribunal te las devuelve y se va a almorzar."
     },
     "hung": {
       "title": "Jurado dividido",
@@ -251,35 +251,27 @@
     "hspTest": "Test HSP"
   },
   "about": {
-    "summaryTitle": "Guía de Rasgos Tóxicos: Mecanismos de Defensa y FAQ",
-    "scienceDesc": "El conflicto interpersonal activa defensas subconscientes. Como describieron Anna Freud y George Vaillant, hábitos como el ghosting o la manipulación emocional surgen como protección ante la vulnerabilidad, manifestándose como toxicidad digital.",
-    "boundary": "Límite de autorreflexión: Esta prueba es un recurso educativo y satírico sobre hábitos de mensajería; no es un diagnóstico clínico.",
-    "archetypesHeading": "Ocho Arquetipos de Defensa Comunicativa",
-    "typePuppeteer": "El Titiritero:",
-    "descPuppeteer": "Manipulación sutil y generación de culpa para controlar la interacción.",
-    "typeGhost": "El Fantasma:",
-    "descGhost": "Evasión total, silencios prolongados y desaparición ante la mínima incomodidad.",
-    "typeVictim": "La Víctima:",
-    "descVictim": "Externalización de toda culpa, viéndose siempre perjudicado por los demás.",
-    "typeProsecutor": "El Fiscal:",
-    "descProsecutor": "Registro minucioso de agravios pasados para usarlos en cada desacuerdo.",
-    "typeSpy": "El Espía:",
-    "descSpy": "Vigilancia digital hipervigilante de conexiones, historias y seguidores.",
-    "typeSaboteur": "El Saboteador:",
-    "descSaboteur": "Destrucción anticipada de vínculos sanos por miedo al abandono.",
-    "typeMirror": "El Espejo:",
-    "descMirror": "Devolución inmediata de reproches con contracusaciones defensivas.",
-    "typeThermometer": "El Termómetro:",
-    "descThermometer": "Volatilidad emocional extrema que cambia el clima de la relación en segundos.",
-    "faqTitle": "Preguntas Frecuentes (FAQ)",
-    "faq1Q": "Q: ¿Por qué surgen estos rasgos defensivos?",
-    "faq1A": "A: Nacen como mecanismos de protección ante el temor al rechazo o la vulnerabilidad.",
-    "faq2Q": "Q: ¿Puede mejorar la comunicación al reconocerlos?",
-    "faq2A": "A: Sí. Identificar la evasión o la culpa permite sustituirlas por asertividad sana.",
-    "faq3Q": "Q: ¿Es una prueba clínica psiquiátrica?",
-    "faq3A": "A: No. Es un ejercicio de autoconocimiento sobre la mensajería diaria.",
-    "faq4Q": "Q: ¿Se transmiten mis datos?",
-    "faq4A": "A: Nunca. Todo se procesa de forma segura y local en su navegador.",
+    "summaryTitle": "Sobre el Tribunal: cómo se decide el veredicto y preguntas frecuentes",
+    "howItWorks": "El Tribunal lee tus 12 respuestas una por una: 8 chats y 4 publicaciones. Cuenta como prueba cada una que muestra un hábito fácil de malinterpretar. Las demás quedan a tu favor. Sin pruebas, el veredicto es inocente, y con una o dos no alcanza para nombrar un tipo. A partir de tres, cada prueba suma puntos a los hábitos que muestra y gana el tipo con más puntos. Si hay igualdad de puntos, decide qué tipo tiene más respuestas. Si también coinciden, lo decimos: empate.",
+    "boundary": "Es una forma divertida de mirar cómo escribes. No diagnostica tu personalidad ni tu salud mental. Son escenas inventadas, así que lo que envías de verdad puede ser distinto.",
+    "archetypesHeading": "Qué respuestas cuenta cada uno de los ocho veredictos",
+    "faqTitle": "Preguntas frecuentes",
+    "faq1Q": "Q: ¿Qué respuestas se convierten en prueba?",
+    "faq1A": "A: Las que la otra persona puede entender fácilmente de otro modo. Cada pregunta tiene una respuesta que nunca cuenta. Los puntos de cada respuesta son una regla que DopaBrain inventó para este juego, no una escala comprobada con estudios.",
+    "faq2Q": "Q: ¿Qué hago con el resultado?",
+    "faq2A": "A: Elige una respuesta de las pruebas y léela junto a la alternativa que aparece debajo. Tú conoces a la persona y la situación, así que lo que envíes de verdad lo decides tú.",
+    "faq3Q": "Q: ¿Un veredicto de culpable significa que soy una persona tóxica?",
+    "faq3A": "A: No. Significa que un tipo de hábito apareció más que los demás en las respuestas que elegiste esta vez. Tampoco es un diagnóstico médico.",
+    "faq4Q": "Q: ¿Se guardan mis respuestas?",
+    "faq4A": "A: No. Tus respuestas y el veredicto se calculan solo en este navegador y desaparecen al empezar de nuevo o cerrar la página. Las estadísticas de visitas y botones tampoco incluyen tus respuestas ni el veredicto.",
+    "descPuppeteer": "Cuenta las respuestas que lanzan indirectas o hacen sentir culpa y las que buscan la razón o la culpa en otra parte.",
+    "descGhost": "Cuenta las respuestas que dicen poco o se apartan y las que muestran el enfado de lado.",
+    "descVictim": "Cuenta las respuestas que buscan la razón o la culpa en otra parte y las que dejan que la emoción estalle.",
+    "descProsecutor": "Cuenta las respuestas que muestran el enfado de lado y las que devuelven la incomodidad como reproche.",
+    "descSpy": "Cuenta las respuestas que miran qué está haciendo la otra persona y las que comparan las noticias ajenas con lo propio.",
+    "descSaboteur": "Cuenta las respuestas que dicen poco o se apartan y las que dejan que la emoción estalle.",
+    "descMirror": "Cuenta las respuestas que devuelven la incomodidad como reproche y las que lanzan indirectas o hacen sentir culpa.",
+    "descThermometer": "Cuenta las respuestas que dejan que la emoción estalle y las que comparan las noticias ajenas con lo propio.",
     "reviewDate": "Última actualización: diciembre de 2026",
     "reviewTeam": "Redacción de DopaBrain"
   },
@@ -299,8 +291,8 @@
     }
   },
   "reading": {
-    "count": "Respuestas admitidas como prueba",
-    "countNote": "Es un simple recuento de las 12 respuestas que elegiste, no una nota de tu personalidad.",
+    "count": "Respuestas que mostraron un hábito",
+    "countNote": "De tus 12 respuestas, aquí cuentan todas las que mostraron algún hábito fácil de malinterpretar. No es una nota de tu personalidad.",
     "pair": "Lo que apareció junto",
     "clear": "Este veredicto quedó claramente por delante del siguiente.",
     "close": "El siguiente veredicto venía pegado. Con una o dos respuestas distintas, el nombre podría haber cambiado.",
@@ -309,12 +301,13 @@
     "second": "Segundo veredicto más cercano",
     "tied": "Veredictos con la misma puntuación",
     "secondMany": "Varios veredictos empataron en el segundo puesto, así que no se eligió ninguno.",
-    "evidence": "Tus respuestas como prueba",
+    "evidence": "Tus respuestas que mostraron un hábito",
     "mine": "Tu respuesta",
     "reads": "Cómo podría entenderse",
     "instead": "Qué podrías probar en su lugar",
-    "odd": "Una prueba que apunta a otro lado",
-    "oddNone": "Todas las respuestas admitidas tienen que ver con este veredicto. Cambiaron las situaciones, pero tu forma de mostrar la incomodidad fue parecida.",
+    "odd": "Una respuesta que mostró otro hábito",
+    "oddNote": "No es el hábito que decidió el veredicto, pero esta respuesta también está incluida en el número de arriba.",
+    "oddNone": "Todas las respuestas que mostraron un hábito tienen que ver con este veredicto. Cambiaron las situaciones, pero tu forma de mostrar la incomodidad fue parecida.",
     "where": "Quién estaba al otro lado",
     "love": "Pareja, crush, ex",
     "friends": "Amistades",
@@ -325,10 +318,10 @@
     "clean": "A tu favor",
     "cleanNone": "No hubo ninguna respuesta que anotar a tu favor. Si elegiste las más duras a propósito, mereces un premio de interpretación. Si no, toma prestada una sola de las alternativas de arriba.",
     "order": "El Tribunal recomienda",
-    "more": "Ver el resto de las pruebas",
+    "more": "Ver las demás respuestas con algún hábito",
     "moreClean": "Ver más respuestas a tu favor",
     "dims": "Recuento por hábito",
-    "dimsNote": "Cuántas de las respuestas admitidas mostraron cada hábito. Una misma respuesta puede contar en dos."
+    "dimsNote": "Cuántas de esas respuestas mostraron cada hábito. Una misma respuesta puede contar en dos."
   },
   "pairs": {
     "puppeteer_ghost": "Cuando algo te decepciona, primero dejas caer un poco de culpa y, si no funciona, callas. La otra persona tiene que adivinar dos veces.",

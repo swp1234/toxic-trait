@@ -1,6 +1,6 @@
 {
   "meta": {
-    "title": "Toxisches-Merkmal-Tribunal | DopaBrain",
+    "title": "Toxische-Eigenschaften-Test - Was deine Nachrichten verraten | DopaBrain",
     "description": "Deine Nachrichten wurden vorgeladen. Das Tribunal prüft dein Messaging-Verhalten und verkündet das Urteil."
   },
   "a11y": {
@@ -204,11 +204,11 @@
     },
     "acquitted": {
       "title": "Verfahren eingestellt",
-      "desc": "Keine deiner 12 Antworten wurde als Beweis zugelassen. Du hast nachgefragt, gratuliert und Dinge ruhen lassen, bis die Anklage leise die Akte schloss."
+      "desc": "In keiner deiner 12 Antworten zeigte sich eine Gewohnheit, also gibt es keine Beweise. Du hast nachgefragt, gratuliert und Dinge ruhen lassen, bis die Anklage leise die Akte schloss."
     },
     "insufficient": {
       "title": "Zu wenig Beweise",
-      "desc": "Nur ein oder zwei Antworten wurden als Beweis zugelassen. Das reicht nicht für einen Typnamen, also gibt das Tribunal sie dir zurück und geht in die Mittagspause."
+      "desc": "Nur in ein oder zwei Antworten zeigte sich eine Gewohnheit, und nur die wurden zu Beweisen. Das reicht nicht für einen Typnamen, also gibt das Tribunal sie dir zurück und geht in die Mittagspause."
     },
     "hung": {
       "title": "Jury uneinig",
@@ -251,35 +251,27 @@
     "hspTest": "HSP-Test"
   },
   "about": {
-    "summaryTitle": "Leitfaden für Toxische Muster: Beziehungsabwehr & FAQ",
-    "scienceDesc": "Zwischenmenschliche Spannungen wecken unbewusste Abwehrmechanismen. Nach Anna Freud und George Vaillant entspringen Ghosting, Projektion und Schuldzuweisungen dem Schutz vor Verletzlichkeit, wirken in Chats jedoch toxisch.",
-    "boundary": "Hinweis zur Selbsterkenntnis: Dieses Tool dient der spielerischen Reflexion alltäglicher Chat-Gewohnheiten und stellt keine psychiatrische Diagnose dar.",
-    "archetypesHeading": "Acht Archetypen der Kommunikationsabwehr",
-    "typePuppeteer": "Der Marionettenspieler:",
-    "descPuppeteer": "Subtile Manipulation und emotionale Schuldzuweisung zur Gesprächskontrolle.",
-    "typeGhost": "Der Geist (Ghoster):",
-    "descGhost": "Vollständiger Kontaktabbruch und Abtauchen bei Unstimmigkeiten.",
-    "typeVictim": "Das Opfer:",
-    "descVictim": "Abwälzung jeder Verantwortung und Inszenierung als ständiges Opfer.",
-    "typeProsecutor": "Der Ankläger:",
-    "descProsecutor": "Akribisches Führen mentaler Konten über vergangene Fehler des Gegenübers.",
-    "typeSpy": "Der Spion:",
-    "descSpy": "Zwanghafte Überwachung von Online-Status, Profilen und Kontakten.",
-    "typeSaboteur": "Der Saboteur:",
-    "descSaboteur": "Vorsorgliche Zerstörung funktionierender Beziehungen aus Angst vor Verlust.",
-    "typeMirror": "Der Spiegel:",
-    "descMirror": "Unmittelbares Zurückwerfen jeglicher Kritik auf den Sender.",
-    "typeThermometer": "Das Thermometer:",
-    "descThermometer": "Unberechenbare emotionale Schwankungen, die die Stimmung kippen lassen.",
-    "faqTitle": "Häufig gestellte Fragen (FAQ)",
-    "faq1Q": "Q: Was sind die Ursachen toxischer Reaktionsmuster?",
-    "faq1A": "A: Meist sind es unbewusste Abwehrmechanismen gegen Scham und Verlustängste.",
-    "faq2Q": "Q: Hilft das Erkennen dieser Muster Beziehungen?",
-    "faq2A": "A: Ja. Wer automatische Projektionen erkennt, kann offen und konstruktiv kommunizieren.",
-    "faq3Q": "Q: Handelt es sich um eine medizinische Diagnose?",
-    "faq3A": "A: Nein. Es ist ein edukativer Spiegel des eigenen Kommunikationsverhaltens.",
-    "faq4Q": "Q: Werden meine Chat-Entscheidungen gespeichert?",
-    "faq4A": "A: Niemals. Die Auswertung erfolgt vollkommen lokal im Webbrowser.",
+    "summaryTitle": "Über das Tribunal: So entsteht das Urteil und häufige Fragen",
+    "howItWorks": "Das Tribunal liest deine 12 Antworten einzeln: 8 Chats und 4 Beiträge. Als Beweis zählt jede Antwort, in der sich eine leicht missverständliche Gewohnheit zeigt. Alle anderen sprechen für dich. Ohne Beweis gibt es einen Freispruch, und ein oder zwei Beweise reichen nicht für einen Typnamen. Ab drei bringt jeder Beweis Punkte für die Gewohnheiten, die er zeigt, und der Typ mit den meisten Punkten wird zum Urteil. Bei gleicher Punktzahl entscheidet, für welchen Typ mehr Antworten sprechen. Ist auch das gleich, nennen wir es unentschieden.",
+    "boundary": "Das ist ein spielerischer Blick darauf, wie du schreibst. Der Test stellt keine Diagnose, weder zur Persönlichkeit noch zur Psyche. Die Szenen sind erfunden, deshalb schreibst du im echten Leben vielleicht etwas anderes.",
+    "archetypesHeading": "Welche Antworten die acht Urteile zählen",
+    "faqTitle": "Häufig gestellte Fragen",
+    "faq1Q": "Q: Welche Antworten werden zu Beweisen?",
+    "faq1A": "A: Die, die dein Gegenüber leicht anders verstehen kann. Zu jeder Frage gibt es eine Antwort, die nie zählt. Wie viele Punkte eine Antwort bringt, hat DopaBrain für dieses Spiel festgelegt. Es ist keine wissenschaftlich geprüfte Skala.",
+    "faq2Q": "Q: Was mache ich mit dem Ergebnis?",
+    "faq2A": "A: Nimm dir eine Antwort aus den Beweisen und lies sie neben dem Vorschlag darunter. Du kennst die Person und die Situation, also entscheidest du, was du wirklich schickst.",
+    "faq3Q": "Q: Heißt schuldig, dass ich ein toxischer Mensch bin?",
+    "faq3A": "A: Nein. Es heißt, dass eine Art von Gewohnheit in deinen Antworten diesmal am häufigsten vorkam. Eine medizinische Diagnose ist es auch nicht.",
+    "faq4Q": "Q: Werden meine Antworten gespeichert?",
+    "faq4A": "A: Nein. Antworten und Urteil werden nur in diesem Browser berechnet und verschwinden, wenn du neu startest oder die Seite schließt. Auch unsere Statistik zu Besuchen und Klicks enthält weder deine Antworten noch dein Urteil.",
+    "descPuppeteer": "Zählt Antworten, die Wünsche nur andeuten oder Schuldgefühle machen, und Antworten, die den Grund oder die Schuld woanders suchen.",
+    "descGhost": "Zählt Antworten, die einsilbig werden oder ausweichen, und Antworten, die Ärger durch die Blume zeigen.",
+    "descVictim": "Zählt Antworten, die den Grund oder die Schuld woanders suchen, und Antworten, die Gefühle plötzlich hochkochen lassen.",
+    "descProsecutor": "Zählt Antworten, die Ärger durch die Blume zeigen, und Antworten, die Unangenehmes als Vorwurf zurückgeben.",
+    "descSpy": "Zählt Antworten, die nachsehen, was andere gerade tun, und Antworten, die fremde Neuigkeiten mit dem eigenen Leben vergleichen.",
+    "descSaboteur": "Zählt Antworten, die einsilbig werden oder ausweichen, und Antworten, die Gefühle plötzlich hochkochen lassen.",
+    "descMirror": "Zählt Antworten, die Unangenehmes als Vorwurf zurückgeben, und Antworten, die Wünsche nur andeuten oder Schuldgefühle machen.",
+    "descThermometer": "Zählt Antworten, die Gefühle plötzlich hochkochen lassen, und Antworten, die fremde Neuigkeiten mit dem eigenen Leben vergleichen.",
     "reviewDate": "Zuletzt aktualisiert: Dezember 2026",
     "reviewTeam": "DopaBrain Redaktion"
   },
@@ -299,8 +291,8 @@
     }
   },
   "reading": {
-    "count": "Als Beweis zugelassene Antworten",
-    "countNote": "Das ist einfach gezählt, aus den 12 Antworten, die du gewählt hast. Es ist keine Note für deine Persönlichkeit.",
+    "count": "Antworten mit einer Gewohnheit",
+    "countNote": "Von deinen 12 Antworten zählt hier jede, in der sich irgendeine leicht missverständliche Gewohnheit zeigt. Es ist keine Note für deine Persönlichkeit.",
     "pair": "Was zusammen auftrat",
     "clear": "Dieses Urteil lag deutlich vor dem nächsten.",
     "close": "Das nächste Urteil lag dicht dahinter. Mit ein oder zwei anderen Antworten hätte hier ein anderer Name stehen können.",
@@ -309,12 +301,13 @@
     "second": "Zweitnächstes Urteil",
     "tied": "Urteile mit gleicher Punktzahl",
     "secondMany": "Auf Platz zwei lagen mehrere Urteile gleichauf, deshalb wurde keines ausgewählt.",
-    "evidence": "Deine Antworten als Beweis",
+    "evidence": "Deine Antworten mit einer Gewohnheit",
     "mine": "Deine Antwort",
     "reads": "So könnte es ankommen",
     "instead": "Das könntest du stattdessen versuchen",
-    "odd": "Ein Beweis in eine andere Richtung",
-    "oddNone": "Alle zugelassenen Antworten hängen mit diesem Urteil zusammen. Die Situationen wechselten, aber dein Unbehagen zeigte sich ähnlich.",
+    "odd": "Eine Antwort mit einer anderen Gewohnheit",
+    "oddNote": "Diese Gewohnheit hat das Urteil nicht bestimmt, aber die Antwort ist in der Zahl ganz oben mitgezählt.",
+    "oddNone": "Alle Antworten mit einer Gewohnheit hängen mit diesem Urteil zusammen. Die Situationen wechselten, aber dein Unbehagen zeigte sich ähnlich.",
     "where": "Wer am anderen Ende war",
     "love": "Beziehung, Schwarm, Ex",
     "friends": "Freundschaften",
@@ -325,10 +318,10 @@
     "clean": "Zu deinen Gunsten",
     "cleanNone": "Zu deinen Gunsten gab es nichts einzutragen. Falls du absichtlich das Härteste gewählt hast, verdienst du einen Schauspielpreis. Falls nicht, leih dir nur eine der Alternativen von oben.",
     "order": "Das Tribunal empfiehlt",
-    "more": "Übrige Beweise ansehen",
+    "more": "Übrige Antworten mit einer Gewohnheit ansehen",
     "moreClean": "Weitere Antworten zu deinen Gunsten",
     "dims": "Nach Gewohnheit gezählt",
-    "dimsNote": "So viele der zugelassenen Antworten zeigten die jeweilige Gewohnheit. Eine Antwort kann bei zweien mitzählen."
+    "dimsNote": "So viele dieser Antworten zeigten die jeweilige Gewohnheit. Eine Antwort kann bei zweien mitzählen."
   },
   "pairs": {
     "puppeteer_ghost": "Bei Enttäuschung kommt erst ein kleines schlechtes Gewissen für die anderen und, wenn es nicht wirkt, Stille. Dein Gegenüber muss zweimal raten.",
