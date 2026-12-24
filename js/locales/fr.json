@@ -1,23 +1,23 @@
 {
   "meta": {
     "title": "Test des traits toxiques - ce que disent vos messages | DopaBrain",
-    "description": "Vos messages ont été assignés. Le Tribunal examinera votre comportement de messagerie pour révéler votre trait toxique."
+    "description": "Tes messages ont été assignés. Le Tribunal examinera ton comportement de messagerie pour révéler ton trait toxique."
   },
   "a11y": {
     "skip": "Aller au contenu"
   },
   "app": {
-    "title": "Tribunal du Trait Toxique",
-    "subtitle": "Vos messages ont été assignés.",
+    "title": "Test des traits toxiques",
+    "subtitle": "Tes messages ont été assignés.",
     "loading": "CHARGEMENT DU TRIBUNAL..."
   },
   "start": {
     "notifApp": "TRIBUNAL",
-    "notifTitle": "Vos messages ont été assignés",
-    "notifBody": "Le Tribunal va examiner votre comportement de messagerie.",
+    "notifTitle": "Tes messages ont été assignés",
+    "notifBody": "Le Tribunal va examiner ton comportement de messagerie.",
     "notifTime": "maintenant",
     "desc": "8 conversations texte + 4 réactions réseaux sociaux. Le Tribunal rendra son verdict.",
-    "btn": "Débuter le Tribunal"
+    "btn": "Ouvrir l'audience"
   },
   "meter": {
     "label": "AVANCÉE DU PROCÈS",
@@ -33,18 +33,18 @@
   },
   "stamp": {
     "toxic": "PREUVE",
-    "clean": "CLEAN"
+    "clean": "RAS"
   },
   "scenarios": {
     "msg1": {
-      "name": "Meilleur/e Ami/e",
+      "name": "BFF",
       "messages": [
-        "Hé, je suis vraiment désolé/e mais je dois annuler ce soir",
+        "Hé, pardon, vraiment, mais je dois annuler ce soir",
         "J'ai eu un imprévu 😔"
       ],
       "options": [
         "Pas de souci ! Ça arrive, on replanifie 😊",
-        "Wow, encore ? Moi je fais toujours du temps pour toi...",
+        "Wow, encore ? Moi je trouve toujours du temps pour toi...",
         "..."
       ]
     },
@@ -85,13 +85,13 @@
       ]
     },
     "msg5": {
-      "name": "Ami/e Proche",
+      "name": "Pote proche",
       "messages": [
-        "J'AI ÉTÉ ACCEPTÉ/E !!! 🎉🎉🎉",
-        "J'ai été accepté/e dans le programme pour lequel on avait postulé !"
+        "C'EST OUI !!! 🎉🎉🎉",
+        "J'ai une place dans le programme pour lequel on avait postulé !"
       ],
       "options": [
-        "FÉLICITATIONS !! Je suis trop fier/fière !! 🥳",
+        "FÉLICITATIONS !! Quelle fierté !! 🥳",
         "Ah cool... en vrai je le voulais pas tant que ça",
         "C'est cool. J'ai entendu que c'est pas si bien que ça en fait"
       ]
@@ -111,12 +111,12 @@
       "name": "Groupe d'Amis",
       "messages": [
         "[Tu remarques qu'un nouveau groupe a été créé sans toi]",
-        "Ils ont posté des photos d'une sortie où tu n'étais pas invité/e"
+        "Ils ont posté des photos d'une sortie dont personne ne t'avait parlé"
       ],
       "options": [
-        "Hey, vous êtes sortis ! J'aimerais venir la prochaine fois 😊",
+        "Hey, j'ai vu que vous aviez fait une sortie ! J'aimerais venir la prochaine fois 😊",
         "*Crée un nouveau groupe sans eux* \"Qui veut faire un truc VRAIMENT cool ?\"",
-        "Personne ne se soucie de moi... je suis toujours exclu/e 😢"
+        "Personne ne se soucie de moi... on me laisse toujours de côté 😢"
       ]
     },
     "msg8": {
@@ -128,7 +128,7 @@
       "options": [
         "Bien sûr, je suis dispo là. Qu'est-ce qu'il y a ?",
         "Oh mon dieu qu'est-ce que j'ai fait ?? C'est à cause de mardi ? TU VAS ME QUITTER ?!",
-        "Désolé/e, super occupé/e là. *éteint le téléphone pendant 3 jours*"
+        "Pardon, trop de trucs à faire là. *éteint le téléphone pendant 3 jours*"
       ]
     },
     "social1": {
@@ -146,16 +146,16 @@
       "engagement": "1.2K j'aime · 89 commentaires"
     },
     "social3": {
-      "username": "Ami/e Mystérieux/se",
+      "username": "Pote mystère",
       "handle": "@cryptique",
-      "content": "Certaines personnes montrent leur vrai visage quand tu as le plus besoin d'eux 😒 Tu sais qui tu es. #fauxamis",
+      "content": "Certaines personnes montrent leur vrai visage quand tu as le plus besoin d'elles 😒 Tu sais qui tu es. #fauxamis",
       "engagement": "234 j'aime · 47 commentaires"
     },
     "social4": {
-      "username": "Ton Ami/e",
+      "username": "Pote",
       "handle": "@papillon_social",
       "image": "👫🎉",
-      "content": "Meilleure soirée avec mes gens PRÉFÉRÉS !! 🥰 Tellement reconnaissant/e ❤️ #squad #béni",
+      "content": "Meilleure soirée avec mes gens PRÉFÉRÉS !! 🥰 Merci la vie ❤️ #squad #béni",
       "engagement": "562 j'aime · 38 commentaires"
     }
   },
@@ -171,35 +171,35 @@
   },
   "archetypes": {
     "puppeteer": {
-      "title": "Le/La Marionnettiste",
+      "title": "Marionnettiste",
       "desc": "Parmi les preuves, on trouve surtout des réponses qui jouent sur les sentiments ou font glisser la faute, au lieu de dire ce que tu veux. Le Tribunal a relevé des empreintes sur les ficelles."
     },
     "ghost": {
-      "title": "Le/La Fantôme",
+      "title": "Le Fantôme",
       "desc": "Parmi les preuves, on trouve surtout le silence ou le départ dès que ça devient gênant, et l'agacement qui ressort de biais. Sur place, il ne restait qu'un « lu »."
     },
     "victim": {
       "title": "La Victime",
-      "desc": "Parmi les preuves, on trouve surtout un sentiment d'injustice qui arrive en premier et cherche la cause en face. Tu étais sur le banc des accusés et tu as signé comme plaignant·e."
+      "desc": "Parmi les preuves, on trouve surtout un sentiment d'injustice qui arrive en premier et cherche la cause en face. Tu étais sur le banc des accusés et tu as signé du côté des plaignants."
     },
     "prosecutor": {
-      "title": "Le/La Procureur/e",
+      "title": "L'Accusation",
       "desc": "Parmi les preuves, on trouve surtout des piques et des interrogatoires à la place d'un simple « ça m'a blessé ». L'audience a été suspendue un instant : tu occupais le siège de l'accusation."
     },
     "spy": {
-      "title": "L'Espion/ne",
+      "title": "L'Œil espion",
       "desc": "Parmi les preuves, on trouve surtout l'habitude de regarder la vie des autres et de t'y mesurer. La liste des preuves, c'est presque toi qui l'as préparée."
     },
     "saboteur": {
-      "title": "Le/La Saboteur/se",
+      "title": "Le Sabotage",
       "desc": "Parmi les preuves, on trouve surtout l'explosion ou la fuite quand la tension monte. Tu as demandé la sortie de secours avant la lecture du verdict."
     },
     "mirror": {
-      "title": "Le/La Miroir",
+      "title": "Le Miroir",
       "desc": "Parmi les preuves, on trouve surtout des réponses qui renvoient la gêne et le soupçon tels quels. Le greffe note que tu as répondu à la question du juge par une question."
     },
     "thermometer": {
-      "title": "Le/La Thermomètre",
+      "title": "Le Thermomètre",
       "desc": "Parmi les preuves, on trouve surtout des émotions qui chauffent vite ou tournent à la comparaison. La température de la salle a changé trois fois pendant l'audience."
     },
     "acquitted": {
@@ -227,7 +227,7 @@
     "moreTests": "Découvrir plus de tests"
   },
   "share": {
-    "text": "Le Tribunal m'a déclaré/e coupable : {trait} {emoji} Quel est ton verdict ?",
+    "text": "Verdict du Tribunal, coupable : {trait} {emoji} Quel est ton verdict ?",
     "copied": "Copié !",
     "twitter": "Partager sur X",
     "copyUrl": "Copier le lien",
@@ -312,7 +312,7 @@
     "love": "Couple, crush, ex",
     "friends": "Amitiés",
     "others": "Travail, connaissances",
-    "whereLove": "Les conversations amoureuses ont donné plus de preuves que les amitiés. Dans ces réponses, tes mots se sont aiguisés avec les personnes dont tu voulais être sûr·e.",
+    "whereLove": "Les conversations amoureuses ont donné plus de preuves que les amitiés. Dans ces réponses, tes mots se sont aiguisés avec les personnes dont tu voulais avoir la certitude.",
     "whereFriends": "Les amitiés ont donné plus de preuves que les conversations amoureuses. Dans ces réponses, la peine est sortie sans filtre là où tu es le plus à l'aise.",
     "whereEven": "Amour et amitié ont donné à peu près autant de preuves. Dans ces réponses, la situation a compté plus que la personne.",
     "clean": "En ta faveur",
@@ -324,7 +324,7 @@
     "dimsNote": "Combien de ces réponses montraient chaque habitude. Une même réponse peut compter pour deux."
   },
   "pairs": {
-    "puppeteer_ghost": "Quand tu es déçu·e, tu glisses d'abord un peu de culpabilité, puis tu te tais si ça ne marche pas. L'autre doit deviner deux fois.",
+    "puppeteer_ghost": "En cas de déception, tu glisses d'abord un peu de culpabilité, puis tu te tais si ça ne marche pas. L'autre doit deviner deux fois.",
     "puppeteer_victim": "Tu montres ta peine et tu attends que l'autre agisse. La peine est réelle, mais sans demande, elle peut sonner comme une pression.",
     "puppeteer_prosecutor": "Tu arranges les choses en coulisses et tu laisses une pique sur scène. Colère ou plaisanterie, on ne sait pas trop.",
     "puppeteer_spy": "Tu regardes d'abord, puis tu te sers discrètement de ce que tu as trouvé. Une question directe aurait peut-être réglé ça plus vite.",
@@ -355,10 +355,10 @@
   },
   "orders": {
     "manipulation": "Si tu attends quelque chose de quelqu'un aujourd'hui, saute l'allusion et écris : « J'aimerais bien que tu fasses ça. »",
-    "passive_aggression": "Choisis une phrase dite à demi-mot et réécris-la en « ça m'a fait de la peine ». Tu n'es pas obligé·e de l'envoyer.",
+    "passive_aggression": "Choisis une phrase dite à demi-mot et réécris-la en « ça m'a fait de la peine ». Rien ne t'oblige à l'envoyer.",
     "deflection": "La prochaine fois qu'on te pose une question, réponds d'abord en une phrase avant d'en poser une autre.",
     "avoidance": "Si tu dois une réponse, envoie au moins un horaire : « Là je ne peux pas, je te réponds ce soir. »",
-    "jealousy": "Quand la nouvelle de quelqu'un te rend jaloux·se, écris pour toi « moi aussi je veux ça », puis choisis ta réaction.",
+    "jealousy": "Quand la nouvelle de quelqu'un te fait envie, écris pour toi « moi aussi je veux ça », puis choisis ta réaction.",
     "volatility": "Écris d'abord la réponse à chaud dans tes notes. Relis-la dix minutes plus tard avant de l'envoyer.",
     "projection": "Quand une phrase commence par « pourquoi tu », essaie de la réécrire en commençant par « je ».",
     "surveillance": "Avant de vérifier encore ou de refaire une capture, pose une seule question directe à la personne.",
@@ -367,14 +367,14 @@
   "evidence": {
     "msg1": {
       "0": {
-        "read": "Tu as pris les excuses telles quelles et regardé vers un autre jour. Ton ami·e ne te doit rien."
+        "read": "Tu as pris les excuses telles quelles et regardé vers un autre jour. En face, personne ne se sent en dette."
       },
       "1": {
         "read": "« Encore » et « toujours » côte à côte, ça sonne plus comme un score que comme une déception.",
         "alt": "Oh, j'avais hâte. C'est toi qui choisis la prochaine date !"
       },
       "2": {
-        "read": "Trois points laissent le reste à l'imagination. On peut passer la soirée à deviner à quel point tu es fâché·e.",
+        "read": "Trois points laissent le reste à l'imagination. On peut passer la soirée à deviner à quel point tu en veux à l'autre.",
         "alt": "Ça me rend un peu triste, mais ça va. On en parle demain ?"
       }
     },
@@ -387,8 +387,8 @@
         "alt": "On m'a envoyé un truc drôle. Par contre, qu'on me demande à chaque fois, ça me pèse un peu."
       },
       "2": {
-        "read": "Au lieu de répondre, tu as renvoyé la question. La première reste ouverte, et maintenant vous vous sentez soupçonnés tous les deux.",
-        "alt": "Juste quelqu'un que je connais. Ça t'a gêné·e ? Moi aussi, je me posais des questions sur hier."
+        "read": "Au lieu de répondre, tu as renvoyé la question. La première reste ouverte, et maintenant le soupçon est des deux côtés.",
+        "alt": "Juste quelqu'un que je connais. Ça t'embête ? Moi aussi, je me posais des questions sur hier."
       }
     },
     "msg3": {
@@ -423,7 +423,7 @@
       },
       "1": {
         "read": "Tu as couvert la déception avec « je le voulais pas tant que ça ». L'autre peut se demander s'il a le droit d'être content.",
-        "alt": "Félicitations ! Franchement, je le voulais aussi, alors j'envie un peu. Mais je suis trop content·e pour toi."
+        "alt": "Félicitations ! Franchement, je le voulais aussi, alors j'envie un peu. Mais ça me fait trop plaisir pour toi."
       },
       "2": {
         "read": "Dit comme une info, mais dans un moment heureux, ça revient à baisser le prix de la victoire.",
@@ -436,7 +436,7 @@
       },
       "1": {
         "read": "Même par inquiétude, trois questions d'affilée peuvent donner l'impression de presser.",
-        "alt": "Tu as l'air bien pris·e. Réponds quand ça t'arrange."
+        "alt": "Tu as l'air d'avoir beaucoup à faire. Réponds quand ça t'arrange."
       },
       "2": {
         "read": "Tu as mis ses stories à côté de ton message sans réponse et monté un dossier. « J'avais envie de te parler » peut arriver comme un contrôle de présence.",
@@ -453,7 +453,7 @@
       },
       "2": {
         "read": "La peine passe, mais avec « personne » et « toujours », tes amis se précipitent pour consoler et la raison n'est jamais dite.",
-        "alt": "Je me suis senti·e à l'écart en vous voyant sans moi. Il s'est passé quelque chose ?"
+        "alt": "J'ai eu l'impression d'être à l'écart en vous voyant sans moi. Il s'est passé quelque chose ?"
       }
     },
     "msg8": {
@@ -465,8 +465,8 @@
         "alt": "Ça me stresse un peu. Tu peux me dire d'abord de quoi il s'agit ?"
       },
       "2": {
-        "read": "Trois jours de silence parlent plus fort que « super occupé ». Ça peut être pris pour un refus.",
-        "alt": "Je ne suis pas prêt·e à parler maintenant. Je t'appelle demain soir."
+        "read": "Trois jours de silence parlent plus fort que « trop de trucs à faire ». Ça peut être pris pour un refus.",
+        "alt": "Je n'arrive pas à en parler maintenant. Je t'appelle demain soir."
       }
     },
     "social1": {
@@ -479,7 +479,7 @@
       },
       "2": {
         "read": "Vos amis communs verront ces yeux au ciel avant ton ex. On comprend que tu as quelque chose à dire, pas quoi.",
-        "alt": "Dire à un·e proche : « cette publication m'a fait un petit quelque chose »"
+        "alt": "Dire à quelqu'un de proche : « cette publication m'a fait un petit quelque chose »"
       },
       "3": {
         "read": "Ça ressemble à un haussement d'épaules, avec un peu de distance et un peu de moquerie.",
@@ -491,7 +491,7 @@
         "read": "Ça se vantait un peu, et tu as choisi la partie qui mérite des félicitations. Le rythme des autres n'est pas ton bulletin de notes."
       },
       "1": {
-        "read": "Le mot « autre » t'a peut-être gêné·e plus que la promotion. En face, c'est une colère sans raison.",
+        "read": "Le mot « autre » passe peut-être moins bien que la promotion elle-même. En face, c'est une colère sans raison.",
         "alt": "Noter ce qui fait envie : la promotion, la voiture ou la reconnaissance"
       },
       "2": {
@@ -509,11 +509,11 @@
         "alt": "Demander en privé : « il s'est passé quelque chose ? »"
       },
       "1": {
-        "read": "Tu t'es senti·e visé·e et tu as répondu par la colère. Même si c'est vrai, en public, ça ressemble à un aveu.",
+        "read": "Tu as pris le message pour toi et tu as répondu par la colère. Même si c'est vrai, en public, ça ressemble à un aveu.",
         "alt": "Écrire : « si ça parle de moi, dis-le-moi directement »"
       },
       "2": {
-        "read": "Tu es resté·e en dehors d'une accusation sans nom. Tu n'as pas non plus cherché qui était visé."
+        "read": "Tu as laissé passer une accusation sans nom. Tu n'as pas non plus cherché qui était visé."
       },
       "3": {
         "read": "Le plaisir du spectacle est passé devant. On peut avoir l'impression qu'un moment dur a reçu un rire.",
@@ -522,7 +522,7 @@
     },
     "social4": {
       "0": {
-        "read": "Tu n'étais pas sur la photo et tu as quand même vu une belle soirée. Tu n'as pas cherché pourquoi on ne t'avait pas invité·e."
+        "read": "Tu n'étais pas sur la photo et tu as quand même vu une belle soirée. Tu n'as pas cherché pourquoi l'invitation n'est pas venue."
       },
       "1": {
         "read": "Tu as peut-être d'abord vu que tu ne faisais pas partie des « gens préférés ». Une publication joyeuse reçoit de la colère, sans explication.",

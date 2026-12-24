@@ -24,7 +24,7 @@
     { id: 'msg2', group: 'love', avatar: '\uD83D\uDC91', options: [
       { dims: {} },
       { dims: { deflection: 2, volatility: 1 } },
-      { dims: { projection: 2, deflection: 1 } }
+      { dims: { projection: 2, surveillance: 1 } }
     ] },
     { id: 'msg3', group: 'others', avatar: '\uD83D\uDCBC', options: [
       { dims: {} }, // saying plainly that it was your idea
@@ -43,8 +43,8 @@
     ] },
     { id: 'msg6', group: 'love', avatar: '\uD83D\uDCF1', options: [
       { dims: {} },
-      { dims: { surveillance: 1, volatility: 1 } },
-      { dims: { volatility: 2, projection: 1 } }
+      { dims: { surveillance: 2, volatility: 1 } },
+      { dims: { volatility: 2, surveillance: 1 } }
     ] },
     { id: 'msg7', group: 'friends', avatar: '\uD83D\uDCAC', options: [
       { dims: {} },

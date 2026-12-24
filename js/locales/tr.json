@@ -7,7 +7,7 @@
     "skip": "İçeriğe geç"
   },
   "app": {
-    "title": "Toksik Özellik Mahkemesi",
+    "title": "Toksik Özellik Testi",
     "subtitle": "Mesajlarına celp çıkarıldı.",
     "loading": "MAHKEME YÜKLENİYOR..."
   },
@@ -68,8 +68,8 @@
       ],
       "options": [
         "Dur, o benim fikrimdi. Konuşmamız lazım.",
-        "Tebrikler... *gruba screenshot* buna inanabiliyor musunuz??",
-        "Son e-postamda belirttiğim gibi, orijinal konsept işbirliğiydi 🙂"
+        "Tebrikler... *gruba ekran görüntüsü atar* buna inanabiliyor musunuz??",
+        "Son e-postamda belirttiğim gibi, asıl konsept ortak bir çalışmaydı 🙂"
       ]
     },
     "msg4": {
@@ -81,7 +81,7 @@
       "options": [
         "*cevap vermez*",
         "Haha ben de... ne yapıyorsun peki? 😏",
-        "*arkadaşlara screenshot* BAKIN KİM SÜRÜNEREK GERİ GELMİŞ"
+        "*arkadaşlara ekran görüntüsü atar* BAKIN KİM SÜRÜNEREK GERİ GELMİŞ"
       ]
     },
     "msg5": {
@@ -127,7 +127,7 @@
       ],
       "options": [
         "Tabii, şu an müsaitim. Ne oldu?",
-        "TANRIM ne yaptım?? Salı yüzünden mi? BENİ Mİ BIRAKIYORSUN?!",
+        "EYVAH ne yaptım?? Salı yüzünden mi? BENİ Mİ BIRAKIYORSUN?!",
         "Pardon, çok meşgulüm şu an. *telefonu 3 gün kapatır*"
       ]
     },
@@ -135,34 +135,34 @@
       "username": "Eski Sevgilin",
       "handle": "@en_iyi_hayatimi_yasiyorum",
       "image": "🏖️✨",
-      "content": "En iyi tatil! Sonunda hak ettiğim hayat ✨🌴 #mübarek #yenibölüm",
+      "content": "Hayatımın en iyi tatili! Sonunda hak ettiğim hayat ✨🌴 #şükür #yenibölüm",
       "engagement": "847 beğeni · 62 yorum"
     },
     "social2": {
       "username": "Tanıdık",
       "handle": "@alçakgönüllü_çalışkan",
       "image": "💪✨",
-      "content": "Bir terfi daha aldığımı alçakgönüllülükle duyuruyorum 😇 Emek karşılığını veriyor! (yeni BMW'de kutluyorum lol) #şükür",
+      "content": "Bir terfi daha aldığımı alçakgönüllülükle duyuruyorum 😇 Emek karşılığını veriyor! (yeni BMW'de kutluyorum haha) #şükür",
       "engagement": "1.2K beğeni · 89 yorum"
     },
     "social3": {
       "username": "Gizemli Arkadaş",
       "handle": "@kriptik_paylaşımcı",
-      "content": "Bazı insanlar en çok ihtiyacın olduğunda gerçek yüzünü gösteriyor 😒 Kim olduğunu biliyorsun. #sahtearkadaş",
+      "content": "Bazı insanlar en çok ihtiyacın olduğunda gerçek yüzünü gösteriyor 😒 O kendini biliyor. #sahtearkadaş",
       "engagement": "234 beğeni · 47 yorum"
     },
     "social4": {
       "username": "Arkadaşın",
       "handle": "@sosyal_kelebek",
       "image": "👫🎉",
-      "content": "EN SEVDİĞİM insanlarla en güzel gece!! 🥰 Bu arkadaşlara çok şükür ❤️ #ekip #mübarek",
+      "content": "EN SEVDİĞİM insanlarla en güzel gece!! 🥰 İyi ki varsınız ❤️ #ekip #dostluk",
       "engagement": "562 beğeni · 38 yorum"
     }
   },
   "dimensions": {
     "manipulation": "Manipülasyon",
     "passive_aggression": "Pasif Agresyon",
-    "deflection": "Saptırma",
+    "deflection": "Suçu Atma",
     "avoidance": "Kaçınma",
     "jealousy": "Kıskançlık",
     "volatility": "Duygusal Değişkenlik",
@@ -227,14 +227,14 @@
     "moreTests": "Daha fazla test keşfet"
   },
   "share": {
-    "text": "Mahkeme beni suçlu buldu: {trait} {emoji} Senin kararın ne?",
+    "text": "Mahkeme beni suçlu buldu: {trait} {emoji} Sana ne karar çıkacak?",
     "copied": "Kopyalandı!",
     "twitter": "X'te Paylaş",
-    "copyUrl": "Linki Kopyala",
-    "saveCard": "Hikaye Kartını Kaydet",
-    "acquitted": "Toksik Özellik Mahkemesi beni suçsuz buldu 🕊️ Senin kararın ne?",
-    "insufficient": "Mahkeme hakkımda yeterli delil bulamadı 🗂️ Senin kararın ne?",
-    "hung": "Jürim anlaşamadı, sonuç berabere ⚖️ Senin kararın ne?"
+    "copyUrl": "Bağlantıyı Kopyala",
+    "saveCard": "Hikâye Kartını Kaydet",
+    "acquitted": "Toksik Özellik Mahkemesi beni suçsuz buldu 🕊️ Sana ne karar çıkacak?",
+    "insufficient": "Mahkeme hakkımda yeterli delil bulamadı 🗂️ Sana ne karar çıkacak?",
+    "hung": "Jürim anlaşamadı, sonuç berabere ⚖️ Sana ne karar çıkacak?"
   },
   "nav": {
     "back": "DopaBrain Ana Sayfa"
@@ -256,14 +256,14 @@
     "boundary": "Bu, mesajlaşma alışkanlıklarına eğlenceli bir bakış. Kişiliğine ya da ruh sağlığına tanı koymaz. Sahneler kurgu olduğu için gerçekte göndereceğin mesaj farklı olabilir.",
     "archetypesHeading": "Sekiz kararın saydığı cevaplar",
     "faqTitle": "Sıkça Sorulan Sorular",
-    "faq1Q": "Q: Hangi cevaplar delil oluyor?",
-    "faq1A": "A: Karşındakinin kolayca başka türlü anlayabileceği cevaplar. Her soruda delil sayılmayan bir cevap var. Hangi cevabın kaç puan getireceği DopaBrain'in bu oyun için koyduğu bir kural; araştırmayla sınanmış bir ölçek değil.",
-    "faq2Q": "Q: Sonucu nasıl kullanabilirim?",
-    "faq2A": "A: Delillerden bir cevap seç ve altında önerilen cevapla yan yana oku. Kişiyi ve durumu bilen sensin, gerçekte ne göndereceğine de sen karar verirsin.",
-    "faq3Q": "Q: Suçlu çıkmam toksik biri olduğum anlamına mı geliyor?",
-    "faq3A": "A: Hayır. Bu sefer seçtiğin cevaplarda bir alışkanlığın diğerlerinden daha çok göründüğü anlamına geliyor. Tıbbi bir tanı da değil.",
-    "faq4Q": "Q: Cevaplarım kaydediliyor mu?",
-    "faq4A": "A: Hayır. Cevapların ve karar yalnızca bu tarayıcıda hesaplanır, yeniden başladığında ya da sayfayı kapattığında silinir. Ziyaret ve düğme istatistiklerinde de cevapların ve karar yer almaz.",
+    "faq1Q": "S: Hangi cevaplar delil oluyor?",
+    "faq1A": "C: Karşındakinin kolayca başka türlü anlayabileceği cevaplar. Her soruda delil sayılmayan bir cevap var. Hangi cevabın kaç puan getireceği DopaBrain'in bu oyun için koyduğu bir kural; araştırmayla sınanmış bir ölçek değil.",
+    "faq2Q": "S: Sonucu nasıl kullanabilirim?",
+    "faq2A": "C: Delillerden bir cevap seç ve altında önerilen cevapla yan yana oku. Kişiyi ve durumu bilen sensin, gerçekte ne göndereceğine de sen karar verirsin.",
+    "faq3Q": "S: Suçlu çıkmam toksik biri olduğum anlamına mı geliyor?",
+    "faq3A": "C: Hayır. Bu sefer seçtiğin cevaplarda bir alışkanlığın diğerlerinden daha çok göründüğü anlamına geliyor. Tıbbi bir tanı da değil.",
+    "faq4Q": "S: Cevaplarım kaydediliyor mu?",
+    "faq4A": "C: Hayır. Cevapların ve karar yalnızca bu tarayıcıda hesaplanır, yeniden başladığında ya da sayfayı kapattığında silinir. Ziyaret ve düğme istatistiklerinde de cevapların ve karar yer almaz.",
     "descPuppeteer": "Ne istediğini ima eden ya da karşındakini suçlu hissettiren cevaplarla sebebi ya da suçu başka yerde arayan cevapları sayar.",
     "descGhost": "Sözü kısa kesen ya da uzaklaşan cevaplarla kırgınlığı dolaylı yoldan gösteren cevapları sayar.",
     "descVictim": "Sebebi ya da suçu başka yerde arayan cevaplarla duyguların bir anda parladığı cevapları sayar.",
@@ -491,7 +491,7 @@
         "read": "Gönderide biraz övünme vardı, sen kutlanacak kısmı seçtin. Başkasının hızı senin karnen değil."
       },
       "1": {
-        "read": "Terfiden çok “bir daha” sözüne takılmış olabilirsin. Onun gözünde bu, nedensiz bir öfke.",
+        "read": "Terfinin kendisinden çok “daha” sözüne takılmış olabilirsin. Onun gözünde bu, nedensiz bir öfke.",
         "alt": "Neyi kıskandığını yazmak: terfi mi, araba mı, takdir mi"
       },
       "2": {

@@ -7,7 +7,7 @@
     "skip": "Langsung ke konten"
   },
   "app": {
-    "title": "Pengadilan Sifat Toksik",
+    "title": "Tes Sifat Toksik",
     "subtitle": "Pesanmu telah dipanggil.",
     "loading": "MEMUAT PENGADILAN..."
   },
@@ -39,11 +39,11 @@
     "msg1": {
       "name": "Sahabat",
       "messages": [
-        "Hei, maaf banget tapi aku harus batal malam ini",
+        "Hei, maaf banget tapi aku harus batalin janji malam ini",
         "Ada hal mendadak 😔"
       ],
       "options": [
-        "Gak apa-apa! Emang gitu kadang, kita reschedule 😊",
+        "Gak apa-apa! Kadang emang gitu, nanti kita atur lagi ya 😊",
         "Wow, lagi? Aku selalu nyediain waktu buat kamu...",
         "..."
       ]
@@ -81,7 +81,7 @@
       "options": [
         "*gak bales*",
         "Haha aku juga... lagi ngapain sekarang? 😏",
-        "*screenshot ke temen* LIAT SIAPA YANG BALIK MERANGKAK"
+        "*screenshot ke temen* LIAT SIAPA YANG MERANGKAK BALIK"
       ]
     },
     "msg5": {
@@ -102,7 +102,7 @@
         "*Dibaca 2 jam yang lalu*"
       ],
       "options": [
-        "*taruh HP dan lanjut hari*",
+        "*taruh HP, lanjut aktivitas*",
         "Kamu udah liat pesanku?\nHalo?\nKamu baik-baik aja?",
         "Sempet posting story tapi gak sempet bales? 😐"
       ]
@@ -142,13 +142,13 @@
       "username": "Kenalan",
       "handle": "@humble_hustle",
       "image": "💪✨",
-      "content": "Dengan rendah hati mengumumkan promosi lagi 😇 Kerja keras terbayar! (ngerayain di BMW baru lol) #bersyukur",
+      "content": "Dengan rendah hati mengumumkan promosi lagi 😇 Kerja keras terbayar! (ngerayain di BMW baru haha) #bersyukur",
       "engagement": "1.2K suka · 89 komentar"
     },
     "social3": {
       "username": "Teman Misterius",
       "handle": "@kriptik_poster",
-      "content": "Ada orang yang nunjukin wajah aslinya pas kamu paling butuh mereka 😒 Kamu tau siapa kamu. #temanpalsu",
+      "content": "Ada orang yang nunjukin wajah aslinya pas kamu paling butuh mereka 😒 Yang merasa pasti tau. #temanpalsu",
       "engagement": "234 suka · 47 komentar"
     },
     "social4": {
@@ -162,10 +162,10 @@
   "dimensions": {
     "manipulation": "Manipulasi",
     "passive_aggression": "Agresi Pasif",
-    "deflection": "Pengalihan",
+    "deflection": "Lempar Kesalahan",
     "avoidance": "Penghindaran",
     "jealousy": "Kecemburuan",
-    "volatility": "Volatilitas Emosional",
+    "volatility": "Emosi Naik Turun",
     "projection": "Proyeksi",
     "surveillance": "Pengawasan"
   },
@@ -227,17 +227,17 @@
     "moreTests": "Jelajahi tes lainnya"
   },
   "share": {
-    "text": "Pengadilan menyatakan aku bersalah: {trait} {emoji} Apa putusanmu?",
+    "text": "Pengadilan menyatakan aku bersalah: {trait} {emoji} Kalau kamu, apa putusannya?",
     "copied": "Tersalin!",
     "twitter": "Bagikan di X",
     "copyUrl": "Salin Link",
     "saveCard": "Simpan Kartu Story",
-    "acquitted": "Pengadilan Sifat Toksik membebaskanku 🕊️ Apa putusanmu?",
-    "insufficient": "Pengadilan tidak punya cukup bukti tentangku 🗂️ Apa putusanmu?",
-    "hung": "Juriku tidak sepakat, hasilnya seri ⚖️ Apa putusanmu?"
+    "acquitted": "Pengadilan Sifat Toksik membebaskanku 🕊️ Kalau kamu, apa putusannya?",
+    "insufficient": "Pengadilan tidak punya cukup bukti tentangku 🗂️ Kalau kamu, apa putusannya?",
+    "hung": "Juriku tidak sepakat, hasilnya seri ⚖️ Kalau kamu, apa putusannya?"
   },
   "nav": {
-    "back": "DopaBrain Beranda"
+    "back": "Beranda DopaBrain"
   },
   "related": {
     "darkCore": "Inti Gelap",
@@ -256,14 +256,14 @@
     "boundary": "Ini cara santai untuk melihat kebiasaanmu berkirim pesan. Tes ini tidak mendiagnosis kepribadian atau kesehatan mental. Adegannya rekaan, jadi pesan yang benar-benar kamu kirim bisa berbeda.",
     "archetypesHeading": "Jawaban yang dihitung oleh delapan vonis",
     "faqTitle": "Pertanyaan yang Sering Diajukan",
-    "faq1Q": "Q: Jawaban seperti apa yang jadi bukti?",
-    "faq1A": "A: Jawaban yang mudah ditangkap berbeda oleh lawan bicara. Setiap pertanyaan punya satu jawaban yang tidak dihitung. Besarnya poin adalah aturan buatan DopaBrain untuk permainan ini, bukan skala yang sudah diuji lewat penelitian.",
-    "faq2Q": "Q: Hasilnya bisa dipakai untuk apa?",
-    "faq2A": "A: Pilih satu jawaban dari daftar bukti, lalu baca bersama saran penggantinya. Kamu yang mengenal orang dan situasinya, jadi pesan yang benar-benar dikirim tetap keputusanmu.",
-    "faq3Q": "Q: Kalau bersalah, berarti aku orang yang toxic?",
-    "faq3A": "A: Tidak. Artinya satu jenis kebiasaan paling sering muncul di jawaban yang kamu pilih kali ini. Ini juga bukan diagnosis medis.",
-    "faq4Q": "Q: Apakah jawabanku disimpan?",
-    "faq4A": "A: Tidak. Jawaban dan vonis hanya dihitung di browser ini dan hilang saat kamu mulai lagi atau menutup halaman. Statistik kunjungan dan tombol juga tidak memuat jawaban atau vonismu.",
+    "faq1Q": "T: Jawaban seperti apa yang jadi bukti?",
+    "faq1A": "J: Jawaban yang mudah ditangkap berbeda oleh lawan bicara. Setiap pertanyaan punya satu jawaban yang tidak dihitung. Besarnya poin adalah aturan buatan DopaBrain untuk permainan ini, bukan skala yang sudah diuji lewat penelitian.",
+    "faq2Q": "T: Hasilnya bisa dipakai untuk apa?",
+    "faq2A": "J: Pilih satu jawaban dari daftar bukti, lalu baca bersama saran penggantinya. Kamu yang mengenal orang dan situasinya, jadi pesan yang benar-benar dikirim tetap keputusanmu.",
+    "faq3Q": "T: Kalau bersalah, berarti aku orang yang toxic?",
+    "faq3A": "J: Tidak. Artinya satu jenis kebiasaan paling sering muncul di jawaban yang kamu pilih kali ini. Ini juga bukan diagnosis medis.",
+    "faq4Q": "T: Apakah jawabanku disimpan?",
+    "faq4A": "J: Tidak. Jawaban dan vonis hanya dihitung di browser ini dan hilang saat kamu mulai lagi atau menutup halaman. Statistik kunjungan dan tombol juga tidak memuat jawaban atau vonismu.",
     "descPuppeteer": "Menghitung jawaban yang memancing lewat sindiran halus atau membuat orang lain merasa bersalah, dan jawaban yang mencari alasan atau kesalahan di tempat lain.",
     "descGhost": "Menghitung jawaban yang jadi irit bicara atau menjauh, dan jawaban yang menunjukkan rasa kesal secara tidak langsung.",
     "descVictim": "Menghitung jawaban yang mencari alasan atau kesalahan di tempat lain, dan jawaban yang membiarkan emosi langsung meledak.",
@@ -281,8 +281,8 @@
     "disclosure": "Pilihan terkurasi · Dapat memperoleh komisi kecil tanpa biaya tambahan",
     "crucialConversations": {
       "title": "Crucial Conversations",
-      "author": "Joseph Grenny, Kerry Patterson, et al.",
-      "why": "Panduan praktis mengganti sikap defensif dan silent treatment dengan dialog terbuka."
+      "author": "Joseph Grenny, Kerry Patterson, dkk.",
+      "why": "Panduan praktis mengganti sikap defensif dan aksi diam dengan dialog terbuka."
     },
     "attached": {
       "title": "Attached",

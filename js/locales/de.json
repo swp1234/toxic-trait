@@ -7,7 +7,7 @@
     "skip": "Zum Inhalt springen"
   },
   "app": {
-    "title": "Toxisches-Merkmal-Tribunal",
+    "title": "Toxische-Eigenschaften-Test",
     "subtitle": "Deine Nachrichten wurden vorgeladen.",
     "loading": "TRIBUNAL LÄDT..."
   },
@@ -93,7 +93,7 @@
       "options": [
         "HERZLICHEN GLÜCKWUNSCH!! Ich bin so stolz!! 🥳",
         "Ah schön... ich wollte das eh nicht so sehr",
-        "Cool. Ich hörte, es ist nicht so gut wie alle sagen"
+        "Cool. Hab gehört, es ist gar nicht so gut, wie alle sagen"
       ]
     },
     "msg6": {
@@ -104,7 +104,7 @@
       "options": [
         "*Legt das Handy weg, macht weiter*",
         "Hast du meine Nachricht gesehen?\nHallo?\nAlles ok?",
-        "Für Stories hast du Zeit aber nicht zum Antworten? 😐"
+        "Für Storys hast du Zeit, aber nicht zum Antworten? 😐"
       ]
     },
     "msg7": {
@@ -114,7 +114,7 @@
         "Sie haben Fotos von einem Treffen gepostet, zu dem du nicht eingeladen warst"
       ],
       "options": [
-        "Hey, ihr habt euch getroffen! Nächstes Mal bin ich dabei 😊",
+        "Hey, ich hab gesehen, dass ihr euch getroffen habt! Nächstes Mal wär ich gern dabei 😊",
         "*Erstellt neue Gruppe ohne sie* \"Wer will was WIRKLICH Cooles machen?\"",
         "Anscheinend ist niemandem was an mir gelegen... ich werde immer ausgeschlossen 😢"
       ]
@@ -171,11 +171,11 @@
   },
   "archetypes": {
     "puppeteer": {
-      "title": "Der/Die Puppenspieler/in",
+      "title": "Das Puppenspiel",
       "desc": "Unter den Beweisen sind vor allem Antworten, die Gefühle lenken oder die Schuld weiterreichen, statt zu sagen, was du möchtest. An den Fäden fanden sich Fingerabdrücke."
     },
     "ghost": {
-      "title": "Der/Die Geist",
+      "title": "Der Geist",
       "desc": "Unter den Beweisen sind vor allem Schweigen und Rückzug, sobald es unangenehm wird, und der Rest Ärger kommt über Umwege heraus. Am Tatort blieb nur eine Lesebestätigung."
     },
     "victim": {
@@ -183,19 +183,19 @@
       "desc": "Unter den Beweisen ist vor allem das Gefühl, ungerecht behandelt zu werden, und die Suche nach dem Grund beim Gegenüber. Du saßt auf der Anklagebank und hast als Klagepartei unterschrieben."
     },
     "prosecutor": {
-      "title": "Der/Die Staatsanwalt/ältin",
+      "title": "Die Anklage",
       "desc": "Unter den Beweisen sind vor allem spitze Bemerkungen und Verhöre statt eines schlichten „Das hat wehgetan“. Die Sitzung wurde kurz unterbrochen, weil du auf dem Stuhl der Anklage saßt."
     },
     "spy": {
-      "title": "Der/Die Spion/in",
+      "title": "Das Spionauge",
       "desc": "Unter den Beweisen ist vor allem das Nachsehen bei anderen und das Vergleichen mit dir selbst. Die Beweisliste hast du praktisch selbst zusammengestellt."
     },
     "saboteur": {
-      "title": "Der/Die Saboteur/in",
+      "title": "Die Sabotage",
       "desc": "Unter den Beweisen ist vor allem Explodieren oder Verschwinden, wenn die Spannung steigt. Nach dem Notausgang hast du schon vor dem Urteil gefragt."
     },
     "mirror": {
-      "title": "Der/Die Spiegel",
+      "title": "Der Spiegel",
       "desc": "Unter den Beweisen ist vor allem das direkte Zurückgeben von Unbehagen und Verdacht. Laut Protokoll hast du auch die Frage des Gerichts mit einer Frage beantwortet."
     },
     "thermometer": {
