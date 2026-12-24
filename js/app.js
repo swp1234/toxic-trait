@@ -268,6 +268,8 @@
   }
 
   function handleTextReply(chatDiv, body, replyDiv, btn, opt, roundIdx, optIdx) {
+    if (replyDiv.dataset.done) return; // a second Enter must not count twice
+    replyDiv.dataset.done = '1';
     // Disable all reply buttons
     var allBtns = replyDiv.querySelectorAll('.reply-option');
     allBtns.forEach(function(b) { b.classList.add('disabled'); });
@@ -289,6 +291,7 @@
 
     // Advance after delay
     setTimeout(function() {
+      if (currentRound !== roundIdx) return;
       if (currentRound < TOTAL_ROUNDS - 1) {
         renderRound(currentRound + 1);
         window.scrollTo({ top: 0, behavior: 'smooth' });
@@ -356,6 +359,8 @@
   }
 
   function handleReaction(postDiv, reactionBar, btn, reaction, roundIdx, optIdx) {
+    if (reactionBar.dataset.done) return; // a second Enter must not count twice
+    reactionBar.dataset.done = '1';
     // Disable all
     var allBtns = reactionBar.querySelectorAll('.reaction-btn');
     allBtns.forEach(function(b) { b.classList.add('disabled'); });
@@ -371,6 +376,7 @@
 
     // Advance
     setTimeout(function() {
+      if (currentRound !== roundIdx) return;
       if (currentRound < TOTAL_ROUNDS - 1) {
         renderRound(currentRound + 1);
         window.scrollTo({ top: 0, behavior: 'smooth' });
@@ -757,12 +763,7 @@
   function generateStoryCard() {
     if (!verdict) return;
     try {
-      var a = document.createElement('a');
-      a.download = 'toxic-trait.png';
-      a.href = drawStoryCard().toDataURL('image/png');
-      document.body.appendChild(a);
-      a.click();
-      a.remove();
+      SaveShare.download(SaveShare.png(drawStoryCard()), 'toxic-trait.png');
     } catch (e) {}
 
     if (typeof gtag !== 'undefined') {
@@ -804,13 +805,7 @@
     if (copyBtn) {
       copyBtn.addEventListener('click', function() {
         var url = getShareUrl();
-        if (navigator.clipboard && navigator.clipboard.writeText) {
-          navigator.clipboard.writeText(url).then(function() {
-            showCopiedMsg();
-          }).catch(function() {
-            showCopiedMsg();
-          });
-        }
+        SaveShare.copy(url).then(function(ok) { if (ok) showCopiedMsg(); });
         if (typeof gtag !== 'undefined') {
           gtag('event', 'share', {
             event_category: 'toxic_trait_tribunal',
