@@ -1,4 +1,4 @@
-const CACHE_NAME = 'toxic-trait-v18-send';
+const CACHE_NAME = 'toxic-trait-v19-dark';
 const ASSETS = [
   '/toxic-trait/',
   '/toxic-trait/index.html',
