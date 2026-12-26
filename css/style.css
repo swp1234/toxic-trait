@@ -826,3 +826,10 @@ footer a:hover { color: var(--primary); }
 }
 
 [data-domain="love"] main > header { padding-top: 60px; }
+
+/* Send and save, right under the result. */
+.send-row{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:20px 0 12px}
+.send-row.one{grid-template-columns:1fr}
+.send-row>*{width:100%;min-width:0;min-height:48px;margin:0;padding:12px;font-size:16px;line-height:1.3;text-align:center;justify-content:center;word-break:keep-all;overflow-wrap:anywhere}
+.send-row .send-main{background:var(--t-accent,var(--primary-color,var(--primary)));color:var(--t-on-accent,#fff);border-color:transparent}
+#result-screen .send-row .share-save{background:var(--t-surface,var(--surface))!important;color:var(--t-ink,var(--text))!important;border:1px solid var(--t-line,var(--border))!important}

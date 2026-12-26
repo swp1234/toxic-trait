@@ -805,7 +805,9 @@
     if (copyBtn) {
       copyBtn.addEventListener('click', function() {
         var url = getShareUrl();
-        SaveShare.copy(url).then(function(ok) { if (ok) showCopiedMsg(); });
+        // A phone opens its own list of apps to send to; elsewhere the address is copied.
+        if (navigator.share && matchMedia('(pointer: coarse)').matches) navigator.share({ title: document.title, url: url }).catch(function() {});
+        else SaveShare.copy(url).then(function(ok) { if (ok) showCopiedMsg(); });
         if (typeof gtag !== 'undefined') {
           gtag('event', 'share', {
             event_category: 'toxic_trait_tribunal',
